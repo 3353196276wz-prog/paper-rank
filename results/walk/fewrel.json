@@ -1,0 +1,7805 @@
+{
+ "status": "ready",
+ "topic": "The relation of each sentence is first recognized by distant supervision methods, and then filtered by crowdworkers. We adapt the most recent state-of-the-art few-shot learning methods for relation classification and conduct a thorough evaluation of these methods.",
+ "selected_count": 5,
+ "walk_probability": 0.75,
+ "restart_probability": 0.25,
+ "graph_share": 0.35,
+ "steps": 57,
+ "residual": 7.305150473251032e-11,
+ "nodes": [
+  {
+   "id": "102351185",
+   "title": "A Closer Look at Few-shot Classification",
+   "prior": 0.025503733098289964,
+   "stationary": 0.018052123470818995,
+   "source_rank": 1,
+   "text_rank": 21,
+   "fusion_rank": 2,
+   "final_rank": 9
+  },
+  {
+   "id": "71145737",
+   "title": "Meta-Dataset: A Dataset of Datasets for Learning to Learn from Few Examples",
+   "prior": 0.024650717081963935,
+   "stationary": 0.01914270957839699,
+   "source_rank": 2,
+   "text_rank": 18,
+   "fusion_rank": 3,
+   "final_rank": 10
+  },
+  {
+   "id": "4412459",
+   "title": "Learning to Compare: Relation Network for Few-Shot Learning",
+   "prior": 0.02389223347944197,
+   "stationary": 0.033070028561250756,
+   "source_rank": 3,
+   "text_rank": 16,
+   "fusion_rank": 4,
+   "final_rank": 2
+  },
+  {
+   "id": "29162291",
+   "title": "Diverse Few-Shot Text Classification with Multiple Metrics",
+   "prior": 0.018624986239706084,
+   "stationary": 0.014738439628272317,
+   "source_rank": 4,
+   "text_rank": 44,
+   "fusion_rank": 9,
+   "final_rank": 15
+  },
+  {
+   "id": "13751202",
+   "title": "Exploring the Limits of Weakly Supervised Pretraining",
+   "prior": 0.015895977560733108,
+   "stationary": 0.010449605551648476,
+   "source_rank": 5,
+   "text_rank": 89,
+   "fusion_rank": 16,
+   "final_rank": 26
+  },
+  {
+   "id": "128345548",
+   "title": "Few-Shot NLG with Pre-Trained Language Model",
+   "prior": 0.015192344114645165,
+   "stationary": 0.0057029935586896535,
+   "source_rank": 6,
+   "text_rank": 82,
+   "fusion_rank": 20,
+   "final_rank": 20
+  },
+  {
+   "id": "102352238",
+   "title": "Semi-Supervised Few-Shot Learning for Dual Question-Answer Extraction",
+   "prior": 0.02253365549727762,
+   "stationary": 0.008458819204261255,
+   "source_rank": 7,
+   "text_rank": 10,
+   "fusion_rank": 6,
+   "final_rank": 6
+  },
+  {
+   "id": "53211033",
+   "title": "Few-shot learning with attention-based sequence-to-sequence models",
+   "prior": 0.0145046248337353,
+   "stationary": 0.008536994391142187,
+   "source_rank": 8,
+   "text_rank": 59,
+   "fusion_rank": 22,
+   "final_rank": 35
+  },
+  {
+   "id": "44144625",
+   "title": "Robust Distant Supervision Relation Extraction via Deep Reinforcement Learning",
+   "prior": 0.02815371371992723,
+   "stationary": 0.02337771927342912,
+   "source_rank": 9,
+   "text_rank": 2,
+   "fusion_rank": 1,
+   "final_rank": 3
+  },
+  {
+   "id": "202542497",
+   "title": "PARN: Position-Aware Relation Networks for Few-Shot Learning",
+   "prior": 0.018981052153112233,
+   "stationary": 0.007125221581967814,
+   "source_rank": 10,
+   "text_rank": 14,
+   "fusion_rank": 8,
+   "final_rank": 8
+  },
+  {
+   "id": "3507990",
+   "title": "Meta-Learning for Semi-Supervised Few-Shot Classification",
+   "prior": 0.013842325746025903,
+   "stationary": 0.020604377344053383,
+   "source_rank": 11,
+   "text_rank": 42,
+   "fusion_rank": 25,
+   "final_rank": 18
+  },
+  {
+   "id": "201667738",
+   "title": "Neural Snowball for Few-Shot Relation Learning",
+   "prior": 0.01568681996124978,
+   "stationary": 0.005888612877659351,
+   "source_rank": 12,
+   "text_rank": 23,
+   "fusion_rank": 17,
+   "final_rank": 17
+  },
+  {
+   "id": "201645140",
+   "title": "Improving Few-shot Text Classification via Pretrained Language Representations",
+   "prior": 0.017285511525996278,
+   "stationary": 0.006488739337886895,
+   "source_rank": 13,
+   "text_rank": 15,
+   "fusion_rank": 11,
+   "final_rank": 11
+  },
+  {
+   "id": "166228405",
+   "title": "Finding Task-Relevant Features for Few-Shot Learning by Category Traversal",
+   "prior": 0.012197854831937327,
+   "stationary": 0.0045789041514213225,
+   "source_rank": 14,
+   "text_rank": 48,
+   "fusion_rank": 28,
+   "final_rank": 28
+  },
+  {
+   "id": "44061218",
+   "title": "TADAM: Task dependent adaptive metric for improved few-shot learning",
+   "prior": 0.01151804755654765,
+   "stationary": 0.016257024423972557,
+   "source_rank": 15,
+   "text_rank": 54,
+   "fusion_rank": 31,
+   "final_rank": 33
+  },
+  {
+   "id": "195833540",
+   "title": "Revisiting Metric Learning for Few-Shot Image Classification",
+   "prior": 0.013880249926152001,
+   "stationary": 0.005210451746254186,
+   "source_rank": 16,
+   "text_rank": 25,
+   "fusion_rank": 24,
+   "final_rank": 24
+  },
+  {
+   "id": "202540839",
+   "title": "Benchmarking Zero-shot Text Classification: Datasets, Evaluation and Entailment Approach",
+   "prior": 0.010759649645062866,
+   "stationary": 0.005092121802197304,
+   "source_rank": 17,
+   "text_rank": 57,
+   "fusion_rank": 33,
+   "final_rank": 56
+  },
+  {
+   "id": "309759",
+   "title": "Prototypical Networks for Few-shot Learning",
+   "prior": 0.015064327105644627,
+   "stationary": 0.044369404176054866,
+   "source_rank": 18,
+   "text_rank": 17,
+   "fusion_rank": 21,
+   "final_rank": 4
+  },
+  {
+   "id": "67749964",
+   "title": "Adaptive Cross-Modal Few-Shot Learning",
+   "prior": 0.01154586778072324,
+   "stationary": 0.017435013343792907,
+   "source_rank": 19,
+   "text_rank": 37,
+   "fusion_rank": 30,
+   "final_rank": 30
+  },
+  {
+   "id": "186206588",
+   "title": "Boosting Few-Shot Visual Learning with Self-Supervision",
+   "prior": 0.01631429275969977,
+   "stationary": 0.006124157392765724,
+   "source_rank": 20,
+   "text_rank": 12,
+   "fusion_rank": 14,
+   "final_rank": 14
+  },
+  {
+   "id": "25691390",
+   "title": "Few-Shot Learning Through an Information Retrieval Lens",
+   "prior": 0.00944042945797019,
+   "stationary": 0.019509437990678554,
+   "source_rank": 21,
+   "text_rank": 65,
+   "fusion_rank": 39,
+   "final_rank": 34
+  },
+  {
+   "id": "4797043",
+   "title": "A Large-scale Attribute Dataset for Zero-shot Learning",
+   "prior": 0.008906884098586088,
+   "stationary": 0.003343519753035699,
+   "source_rank": 22,
+   "text_rank": 75,
+   "fusion_rank": 42,
+   "final_rank": 42
+  },
+  {
+   "id": "53038426",
+   "title": "Fast Parameter Adaptation for Few-shot Image Captioning and Visual Question Answering",
+   "prior": 0.00862775097868738,
+   "stationary": 0.00931919159324668,
+   "source_rank": 23,
+   "text_rank": 78,
+   "fusion_rank": 43,
+   "final_rank": 54
+  },
+  {
+   "id": "49653712",
+   "title": "Large Margin Few-Shot Learning",
+   "prior": 0.013230384867926282,
+   "stationary": 0.014166878837568862,
+   "source_rank": 24,
+   "text_rank": 19,
+   "fusion_rank": 26,
+   "final_rank": 31
+  },
+  {
+   "id": "173990853",
+   "title": "Learning to Self-Train for Semi-Supervised Few-Shot Classification",
+   "prior": 0.009425765718120448,
+   "stationary": 0.01132732017816487,
+   "source_rank": 25,
+   "text_rank": 49,
+   "fusion_rank": 40,
+   "final_rank": 43
+  },
+  {
+   "id": "49873046",
+   "title": "Few-Shot Adaptation for Multimedia Semantic Indexing",
+   "prior": 0.01184201114721797,
+   "stationary": 0.011460622508626343,
+   "source_rank": 26,
+   "text_rank": 24,
+   "fusion_rank": 29,
+   "final_rank": 38
+  },
+  {
+   "id": "198147625",
+   "title": "TARN: Temporal Attentive Relation Network for Few-Shot and Zero-Shot Action Recognition",
+   "prior": 0.010646769829995236,
+   "stationary": 0.012912870900901856,
+   "source_rank": 27,
+   "text_rank": 31,
+   "fusion_rank": 34,
+   "final_rank": 39
+  },
+  {
+   "id": "202565610",
+   "title": "Frustratingly Easy Natural Question Answering",
+   "prior": 0.007421163247833353,
+   "stationary": 0.005783690853098563,
+   "source_rank": 28,
+   "text_rank": 95,
+   "fusion_rank": 50,
+   "final_rank": 71
+  },
+  {
+   "id": "3485252",
+   "title": "Exploiting Feature and Class Relationships in Video Categorization with Regularized Deep Neural Networks",
+   "prior": 0.007339444271462566,
+   "stationary": 0.004887608174345079,
+   "source_rank": 29,
+   "text_rank": 92,
+   "fusion_rank": 51,
+   "final_rank": 72
+  },
+  {
+   "id": "44098963",
+   "title": "Object-Level Representation Learning for Few-Shot Image Classification",
+   "prior": 0.009778117775845694,
+   "stationary": 0.013580118235994651,
+   "source_rank": 30,
+   "text_rank": 35,
+   "fusion_rank": 37,
+   "final_rank": 41
+  },
+  {
+   "id": "2386383",
+   "title": "Modeling relations and their mentions without labeled text",
+   "prior": 0.020978546469753924,
+   "stationary": 0.04011136445438662,
+   "source_rank": 31,
+   "text_rank": 3,
+   "fusion_rank": 7,
+   "final_rank": 1
+  },
+  {
+   "id": "53716898",
+   "title": "Deep Comparison: Relation Columns for Few-Shot Learning",
+   "prior": 0.011400956650408321,
+   "stationary": 0.0042797597164417065,
+   "source_rank": 32,
+   "text_rank": 22,
+   "fusion_rank": 32,
+   "final_rank": 32
+  },
+  {
+   "id": "195218732",
+   "title": "Few-Shot Sequence Labeling with Label Dependency Transfer and Pair-wise Embedding",
+   "prior": 0.009745632334729928,
+   "stationary": 0.009700156004981515,
+   "source_rank": 33,
+   "text_rank": 32,
+   "fusion_rank": 38,
+   "final_rank": 50
+  },
+  {
+   "id": "397533",
+   "title": "Neural Relation Extraction with Selective Attention over Instances",
+   "prior": 0.015604257750927412,
+   "stationary": 0.03351804090768544,
+   "source_rank": 34,
+   "text_rank": 9,
+   "fusion_rank": 18,
+   "final_rank": 13
+  },
+  {
+   "id": "3406403",
+   "title": "Few-shot learning for short text classification",
+   "prior": 0.01610513516021644,
+   "stationary": 0.0096469773559757,
+   "source_rank": 35,
+   "text_rank": 8,
+   "fusion_rank": 15,
+   "final_rank": 29
+  },
+  {
+   "id": "8909022",
+   "title": "Matching Networks for One Shot Learning",
+   "prior": 0.009950541174504435,
+   "stationary": 0.05285412241503427,
+   "source_rank": 36,
+   "text_rank": 28,
+   "fusion_rank": 35,
+   "final_rank": 7
+  },
+  {
+   "id": "174799547",
+   "title": "Baby steps towards few-shot learning with multiple semantics",
+   "prior": 0.008038397328407502,
+   "stationary": 0.003017501962840895,
+   "source_rank": 37,
+   "text_rank": 47,
+   "fusion_rank": 46,
+   "final_rank": 46
+  },
+  {
+   "id": "2778800",
+   "title": "Distant Supervision for Relation Extraction via Piecewise Convolutional Neural Networks",
+   "prior": 0.017255501957374755,
+   "stationary": 0.032235939122757365,
+   "source_rank": 38,
+   "text_rank": 6,
+   "fusion_rank": 12,
+   "final_rank": 12
+  },
+  {
+   "id": "5288798",
+   "title": "Label Embedding for Zero-shot Fine-grained Named Entity Typing",
+   "prior": 0.008367157683820901,
+   "stationary": 0.003140914003479689,
+   "source_rank": 39,
+   "text_rank": 40,
+   "fusion_rank": 44,
+   "final_rank": 44
+  },
+  {
+   "id": "189928148",
+   "title": "Multi-Level Matching and Aggregation Network for Few-Shot Relation Classification",
+   "prior": 0.014001607302555516,
+   "stationary": 0.017315562848243957,
+   "source_rank": 40,
+   "text_rank": 11,
+   "fusion_rank": 23,
+   "final_rank": 22
+  },
+  {
+   "id": "10098085",
+   "title": "ATR4S: Toolkit with State-of-the-art Automatic Terms Recognition Methods in Scala",
+   "prior": 0.00936950332527136,
+   "stationary": 0.003883392662610177,
+   "source_rank": 41,
+   "text_rank": 29,
+   "fusion_rank": 41,
+   "final_rank": 68
+  },
+  {
+   "id": "19100390",
+   "title": "Reinforcement Learning for Relation Classification from Noisy Data",
+   "prior": 0.022806222866740063,
+   "stationary": 0.008561137183673979,
+   "source_rank": 42,
+   "text_rank": 1,
+   "fusion_rank": 5,
+   "final_rank": 5
+  },
+  {
+   "id": "3782112",
+   "title": "Position-aware Attention and Supervised Data Improve Slot Filling",
+   "prior": 0.00695199468426974,
+   "stationary": 0.011502721055127844,
+   "source_rank": 43,
+   "text_rank": 58,
+   "fusion_rank": 56,
+   "final_rank": 57
+  },
+  {
+   "id": "102351194",
+   "title": "Meta-Learning with Differentiable Convex Optimization",
+   "prior": 0.0067926420403633956,
+   "stationary": 0.002549862846072176,
+   "source_rank": 44,
+   "text_rank": 60,
+   "fusion_rank": 58,
+   "final_rank": 58
+  },
+  {
+   "id": "201070109",
+   "title": "PANet: Few-Shot Image Semantic Segmentation with Prototype Alignment",
+   "prior": 0.006385925695617631,
+   "stationary": 0.0023971872170319582,
+   "source_rank": 45,
+   "text_rank": 69,
+   "fusion_rank": 61,
+   "final_rank": 61
+  },
+  {
+   "id": "5869747",
+   "title": "Multi-instance Multi-label Learning for Relation Extraction",
+   "prior": 0.012700478148750985,
+   "stationary": 0.004767581916788176,
+   "source_rank": 46,
+   "text_rank": 13,
+   "fusion_rank": 27,
+   "final_rank": 27
+  },
+  {
+   "id": "35417796",
+   "title": "Make SVM great again with Siamese kernel for few-shot learning",
+   "prior": 0.0070838376456591095,
+   "stationary": 0.002659173604753538,
+   "source_rank": 47,
+   "text_rank": 50,
+   "fusion_rank": 53,
+   "final_rank": 53
+  },
+  {
+   "id": "8317437",
+   "title": "LSUN: Construction of a Large-scale Image Dataset using Deep Learning with Humans in the Loop",
+   "prior": 0.005561123309870113,
+   "stationary": 0.022244348174984812,
+   "source_rank": 48,
+   "text_rank": 94,
+   "fusion_rank": 68,
+   "final_rank": 40
+  },
+  {
+   "id": "199442384",
+   "title": "Beyond English-Only Reading Comprehension: Experiments in Zero-Shot Multilingual Transfer for Bulgarian",
+   "prior": 0.00551994336105587,
+   "stationary": 0.002072109556950264,
+   "source_rank": 49,
+   "text_rank": 93,
+   "fusion_rank": 69,
+   "final_rank": 69
+  },
+  {
+   "id": "65161700",
+   "title": "An Analysis of Feature Regularization for Low-shot Learning",
+   "prior": 0.006140269527689199,
+   "stationary": 0.002304971326398089,
+   "source_rank": 50,
+   "text_rank": 67,
+   "fusion_rank": 64,
+   "final_rank": 64
+  },
+  {
+   "id": "10538587",
+   "title": "A Large-Scale Pseudoword-Based Evaluation Framework for State-of-the-Art Word Sense Disambiguation",
+   "prior": 0.007301431078777812,
+   "stationary": 0.0027408551371177823,
+   "source_rank": 51,
+   "text_rank": 43,
+   "fusion_rank": 52,
+   "final_rank": 52
+  },
+  {
+   "id": "16483125",
+   "title": "Knowledge-Based Weak Supervision for Information Extraction of Overlapping Relations",
+   "prior": 0.007841209865623311,
+   "stationary": 0.0029434805464204662,
+   "source_rank": 52,
+   "text_rank": 36,
+   "fusion_rank": 48,
+   "final_rank": 48
+  },
+  {
+   "id": "27410115",
+   "title": "Learning with Noise: Enhance Distantly Supervised Relation Extraction with Dynamic Transition Matrix",
+   "prior": 0.017091163843494996,
+   "stationary": 0.01383422529945399,
+   "source_rank": 53,
+   "text_rank": 5,
+   "fusion_rank": 13,
+   "final_rank": 21
+  },
+  {
+   "id": "13746427",
+   "title": "Dynamic Few-Shot Visual Learning without Forgetting",
+   "prior": 0.006575181189402881,
+   "stationary": 0.02320846665306643,
+   "source_rank": 54,
+   "text_rank": 52,
+   "fusion_rank": 59,
+   "final_rank": 37
+  },
+  {
+   "id": "53215378",
+   "title": "AttentionXML: Extreme Multi-Label Text Classification with Multi-Label Attention Based Recurrent Neural Networks",
+   "prior": 0.006102053996627433,
+   "stationary": 0.002290625750373579,
+   "source_rank": 55,
+   "text_rank": 61,
+   "fusion_rank": 65,
+   "final_rank": 65
+  },
+  {
+   "id": "12873739",
+   "title": "Relation Classification via Convolutional Deep Neural Network",
+   "prior": 0.015317718315102724,
+   "stationary": 0.005750057280537954,
+   "source_rank": 56,
+   "text_rank": 7,
+   "fusion_rank": 19,
+   "final_rank": 19
+  },
+  {
+   "id": "67855846",
+   "title": "DROP: A Reading Comprehension Benchmark Requiring Discrete Reasoning Over Paragraphs",
+   "prior": 0.005270180016517914,
+   "stationary": 0.005944295302938115,
+   "source_rank": 57,
+   "text_rank": 85,
+   "fusion_rank": 74,
+   "final_rank": 79
+  },
+  {
+   "id": "247735",
+   "title": "Improved Relation Extraction with Feature-Rich Compositional Embedding Models",
+   "prior": 0.007860577499050335,
+   "stationary": 0.009448300946839246,
+   "source_rank": 58,
+   "text_rank": 33,
+   "fusion_rank": 47,
+   "final_rank": 59
+  },
+  {
+   "id": "1325997",
+   "title": "Fine-grained Categorization and Dataset Bootstrapping using Deep Metric Learning with Humans in the Loop",
+   "prior": 0.005276407669718034,
+   "stationary": 0.012219970889406375,
+   "source_rank": 59,
+   "text_rank": 81,
+   "fusion_rank": 72,
+   "final_rank": 67
+  },
+  {
+   "id": "2746158",
+   "title": "A survey of noise reduction methods for distant supervision",
+   "prior": 0.017748516299014035,
+   "stationary": 0.009469763881048893,
+   "source_rank": 60,
+   "text_rank": 4,
+   "fusion_rank": 10,
+   "final_rank": 23
+  },
+  {
+   "id": "75135497",
+   "title": "Dense Classification and Implanting for Few-Shot Learning",
+   "prior": 0.009818623648985073,
+   "stationary": 0.0036857740321574865,
+   "source_rank": 61,
+   "text_rank": 20,
+   "fusion_rank": 36,
+   "final_rank": 36
+  },
+  {
+   "id": "10084087",
+   "title": "Coupling Semi-Supervised Learning of Categories and Relations",
+   "prior": 0.004946577227780764,
+   "stationary": 0.00401146374913588,
+   "source_rank": 62,
+   "text_rank": 90,
+   "fusion_rank": 82,
+   "final_rank": 84
+  },
+  {
+   "id": "6161478",
+   "title": "DeCAF: A Deep Convolutional Activation Feature for Generic Visual Recognition",
+   "prior": 0.007062358083756399,
+   "stationary": 0.034137385142018285,
+   "source_rank": 63,
+   "text_rank": 39,
+   "fusion_rank": 54,
+   "final_rank": 16
+  },
+  {
+   "id": "14168099",
+   "title": "Large-scale Classification of Fine-Art Paintings: Learning The Right Metric on The Right Feature",
+   "prior": 0.005001019543712983,
+   "stationary": 0.008755609127854825,
+   "source_rank": 64,
+   "text_rank": 84,
+   "fusion_rank": 79,
+   "final_rank": 74
+  },
+  {
+   "id": "48360450",
+   "title": "Neural Network Models for Paraphrase Identification, Semantic Textual Similarity, Natural Language Inference, and Question Answering",
+   "prior": 0.005140949548679928,
+   "stationary": 0.008441407135464285,
+   "source_rank": 65,
+   "text_rank": 77,
+   "fusion_rank": 76,
+   "final_rank": 75
+  },
+  {
+   "id": "67855702",
+   "title": "Centroid Networks for Few-Shot Clustering and Unsupervised Few-Shot Classification",
+   "prior": 0.008320931953840743,
+   "stationary": 0.0031235615107811834,
+   "source_rank": 66,
+   "text_rank": 27,
+   "fusion_rank": 45,
+   "final_rank": 45
+  },
+  {
+   "id": "5476",
+   "title": "Incorporating Relation Paths in Neural Relation Extraction",
+   "prior": 0.006454005926914194,
+   "stationary": 0.016784728083658336,
+   "source_rank": 67,
+   "text_rank": 45,
+   "fusion_rank": 60,
+   "final_rank": 47
+  },
+  {
+   "id": "11790493",
+   "title": "Human-level concept learning through probabilistic program induction",
+   "prior": 0.005062437067995456,
+   "stationary": 0.011737247664860805,
+   "source_rank": 68,
+   "text_rank": 76,
+   "fusion_rank": 78,
+   "final_rank": 70
+  },
+  {
+   "id": "10680010",
+   "title": "Automatic sports genre categorization and view-type classification over large-scale dataset",
+   "prior": 0.0052757815137445705,
+   "stationary": 0.00198045461338222,
+   "source_rank": 69,
+   "text_rank": 68,
+   "fusion_rank": 73,
+   "final_rank": 73
+  },
+  {
+   "id": "17055842",
+   "title": "Weakly-supervised DCNN for RGB-D Object Recognition in Real-World Applications Which Lack Large-scale Annotated Training Data",
+   "prior": 0.004914909827184832,
+   "stationary": 0.001844988428017202,
+   "source_rank": 70,
+   "text_rank": 79,
+   "fusion_rank": 83,
+   "final_rank": 83
+  },
+  {
+   "id": "10902413",
+   "title": "Fine-Grained Classification of Pedestrians in Video: Benchmark and State of the Art",
+   "prior": 0.0048571042546684505,
+   "stationary": 0.005177182604971804,
+   "source_rank": 71,
+   "text_rank": 80,
+   "fusion_rank": 84,
+   "final_rank": 82
+  },
+  {
+   "id": "53080998",
+   "title": "Put It Back: Entity Typing with Language Model Enhancement",
+   "prior": 0.005081566068748122,
+   "stationary": 0.003310978828361965,
+   "source_rank": 72,
+   "text_rank": 71,
+   "fusion_rank": 77,
+   "final_rank": 95
+  },
+  {
+   "id": "3179925",
+   "title": "A Large Contextual Dataset for Classification, Detection and Counting of Cars with Deep Learning",
+   "prior": 0.004429967848532197,
+   "stationary": 0.0033225334895860435,
+   "source_rank": 73,
+   "text_rank": 97,
+   "fusion_rank": 92,
+   "final_rank": 99
+  },
+  {
+   "id": "18702258",
+   "title": "Meta Networks",
+   "prior": 0.004297514393935306,
+   "stationary": 0.015903797671225472,
+   "source_rank": 74,
+   "text_rank": 103,
+   "fusion_rank": 95,
+   "final_rank": 60
+  },
+  {
+   "id": "6719686",
+   "title": "Model-Agnostic Meta-Learning for Fast Adaptation of Deep Networks",
+   "prior": 0.0056217019951628165,
+   "stationary": 0.03193334697903819,
+   "source_rank": 75,
+   "text_rank": 55,
+   "fusion_rank": 67,
+   "final_rank": 25
+  },
+  {
+   "id": "6430506",
+   "title": "2D Human Pose Estimation: New Benchmark and State of the Art Analysis",
+   "prior": 0.0045206630661940505,
+   "stationary": 0.004400074732289329,
+   "source_rank": 76,
+   "text_rank": 88,
+   "fusion_rank": 89,
+   "final_rank": 92
+  },
+  {
+   "id": "1447435",
+   "title": "Comparison and Combination of State-of-the-art Techniques for Handwritten Character Recognition: Topping the MNIST Benchmark",
+   "prior": 0.0043335222872782405,
+   "stationary": 0.0016267436745960703,
+   "source_rank": 77,
+   "text_rank": 96,
+   "fusion_rank": 94,
+   "final_rank": 94
+  },
+  {
+   "id": "34190303",
+   "title": "Adversarial Training for Relation Extraction",
+   "prior": 0.006050630556482057,
+   "stationary": 0.014125063371843332,
+   "source_rank": 78,
+   "text_rank": 46,
+   "fusion_rank": 66,
+   "final_rank": 51
+  },
+  {
+   "id": "1996180",
+   "title": "Supervised learning and evaluation of KITTI's cars detector with DPM",
+   "prior": 0.004791656241775012,
+   "stationary": 0.0017987207554070214,
+   "source_rank": 79,
+   "text_rank": 74,
+   "fusion_rank": 85,
+   "final_rank": 85
+  },
+  {
+   "id": "202537280",
+   "title": "Snowball: Iterative Model Evolution and Confident Sample Discovery for Semi-Supervised Learning on Very Small Labeled Datasets",
+   "prior": 0.004183151989666607,
+   "stationary": 0.0015702967673758266,
+   "source_rank": 80,
+   "text_rank": 100,
+   "fusion_rank": 97,
+   "final_rank": 97
+  },
+  {
+   "id": "1511800",
+   "title": "Unsupervised Category Discovery via Looped Deep Pseudo-Task Optimization Using a Large Scale Radiology Image Database",
+   "prior": 0.004140910478633443,
+   "stationary": 0.008788306959804811,
+   "source_rank": 81,
+   "text_rank": 101,
+   "fusion_rank": 99,
+   "final_rank": 77
+  },
+  {
+   "id": "13654422",
+   "title": "Explore Efficient Local Features from RGB-D Data for One-Shot Learning Gesture Recognition",
+   "prior": 0.005388081638864054,
+   "stationary": 0.0028823554168827645,
+   "source_rank": 82,
+   "text_rank": 56,
+   "fusion_rank": 70,
+   "final_rank": 89
+  },
+  {
+   "id": "52195410",
+   "title": "Using the Tsetlin Machine to Learn Human-Interpretable Rules for High-Accuracy Text Categorization with Medical Applications",
+   "prior": 0.004276675029997704,
+   "stationary": 0.0016054040090610097,
+   "source_rank": 83,
+   "text_rank": 91,
+   "fusion_rank": 96,
+   "final_rank": 96
+  },
+  {
+   "id": "7548895",
+   "title": "Large Scale Relation Detection",
+   "prior": 0.006262948144729261,
+   "stationary": 0.002351023163921568,
+   "source_rank": 84,
+   "text_rank": 41,
+   "fusion_rank": 63,
+   "final_rank": 63
+  },
+  {
+   "id": "7427287",
+   "title": "Extracting microRNA-gene relations from biomedical literature using distant supervision",
+   "prior": 0.0068856883408854284,
+   "stationary": 0.009438742408974984,
+   "source_rank": 85,
+   "text_rank": 34,
+   "fusion_rank": 57,
+   "final_rank": 66
+  },
+  {
+   "id": "4662035",
+   "title": "BigHand2.2M Benchmark: Hand Pose Dataset and State of the Art Analysis",
+   "prior": 0.004383454126268588,
+   "stationary": 0.0016454873887975527,
+   "source_rank": 86,
+   "text_rank": 83,
+   "fusion_rank": 93,
+   "final_rank": 93
+  },
+  {
+   "id": "201646434",
+   "title": "Large-Scale Historical Watermark Recognition: dataset and a new consistency-based approach",
+   "prior": 0.004659896681473596,
+   "stationary": 0.0017492600587545278,
+   "source_rank": 87,
+   "text_rank": 72,
+   "fusion_rank": 87,
+   "final_rank": 87
+  },
+  {
+   "id": "6641909",
+   "title": "WILDCAT: Weakly Supervised Learning of Deep ConvNets for Image Classification, Pointwise Localization and Segmentation",
+   "prior": 0.0049494394767309186,
+   "stationary": 0.00769675387513478,
+   "source_rank": 88,
+   "text_rank": 63,
+   "fusion_rank": 81,
+   "final_rank": 76
+  },
+  {
+   "id": "118078438",
+   "title": "Characteristic concept representations",
+   "prior": 0.004967492987729097,
+   "stationary": 0.0018647274112587944,
+   "source_rank": 89,
+   "text_rank": 62,
+   "fusion_rank": 80,
+   "final_rank": 80
+  },
+  {
+   "id": "36117198",
+   "title": "DeepMind_Commentary",
+   "prior": 0.0038870288619770508,
+   "stationary": 0.0014591362856852751,
+   "source_rank": 90,
+   "text_rank": 104,
+   "fusion_rank": 102,
+   "final_rank": 102
+  },
+  {
+   "id": "51723509",
+   "title": "General-purpose Tagging of Freesound Audio with AudioSet Labels: Task Description, Dataset, and Baseline",
+   "prior": 0.00385073276569224,
+   "stationary": 0.0014455112386381696,
+   "source_rank": 91,
+   "text_rank": 105,
+   "fusion_rank": 103,
+   "final_rank": 103
+  },
+  {
+   "id": "689719",
+   "title": "Active learning-based information structure analysis of full scientific articles and two applications for biomedical literature review.",
+   "prior": 0.004164760326886084,
+   "stationary": 0.0015633927943233862,
+   "source_rank": 92,
+   "text_rank": 87,
+   "fusion_rank": 98,
+   "final_rank": 98
+  },
+  {
+   "id": "3945803",
+   "title": "Weakly Supervised Object Localization on grocery shelves using simple FCN and Synthetic Dataset",
+   "prior": 0.0039276277378706296,
+   "stationary": 0.0014743765360353133,
+   "source_rank": 93,
+   "text_rank": 98,
+   "fusion_rank": 101,
+   "final_rank": 101
+  },
+  {
+   "id": "53233708",
+   "title": "Large-Scale Semantic Classification: Outcome of the First Year of Inria Aerial Image Labeling Benchmark",
+   "prior": 0.006304894945963853,
+   "stationary": 0.0023667694065977007,
+   "source_rank": 94,
+   "text_rank": 38,
+   "fusion_rank": 62,
+   "final_rank": 62
+  },
+  {
+   "id": "16188142",
+   "title": "A Comprehensive Benchmark of Kernel Methods to Extract Protein–Protein Interactions from Literature",
+   "prior": 0.005366582341778379,
+   "stationary": 0.005454566563091021,
+   "source_rank": 95,
+   "text_rank": 51,
+   "fusion_rank": 71,
+   "final_rank": 81
+  },
+  {
+   "id": "5708782",
+   "title": "Chinese Zero Pronoun Resolution: A Joint Unsupervised Discourse-Aware Model Rivaling State-of-the-Art Resolvers",
+   "prior": 0.0044482244191095645,
+   "stationary": 0.001669801251100767,
+   "source_rank": 96,
+   "text_rank": 73,
+   "fusion_rank": 91,
+   "final_rank": 91
+  },
+  {
+   "id": "2818758",
+   "title": "All-paths graph kernel for protein-protein interaction extraction with evaluation of cross-corpus learning",
+   "prior": 0.0052219587587960985,
+   "stationary": 0.006660256083774289,
+   "source_rank": 97,
+   "text_rank": 53,
+   "fusion_rank": 75,
+   "final_rank": 78
+  },
+  {
+   "id": "32156360",
+   "title": "Linguistic Resources and Evaluation Techniques for Evaluation of Cross-Document Automatic Content Extraction",
+   "prior": 0.004505603288870075,
+   "stationary": 0.0016913404765277135,
+   "source_rank": 98,
+   "text_rank": 70,
+   "fusion_rank": 90,
+   "final_rank": 90
+  },
+  {
+   "id": "54461705",
+   "title": "A Deep Analysis of the Existing Datasets for Traffic Light State Recognition",
+   "prior": 0.004056626033557139,
+   "stationary": 0.002515732827949035,
+   "source_rank": 99,
+   "text_rank": 86,
+   "fusion_rank": 100,
+   "final_rank": 100
+  },
+  {
+   "id": "27101089",
+   "title": "Evaluation of the deep nonlinear metric learning based speaker identification on the large scale of voiceprint corpus",
+   "prior": 0.004606971335988093,
+   "stationary": 0.001729392624070483,
+   "source_rank": 100,
+   "text_rank": 66,
+   "fusion_rank": 88,
+   "final_rank": 88
+  },
+  {
+   "id": "16508014",
+   "title": "Hierarchical, Multi-Sensor Based Classification of Daily Life Activities: Comparison with State-of-the-Art Algorithms Using a Benchmark Dataset",
+   "prior": 0.0046636491776688525,
+   "stationary": 0.001750668693358185,
+   "source_rank": 101,
+   "text_rank": 64,
+   "fusion_rank": 86,
+   "final_rank": 86
+  },
+  {
+   "id": "195717148",
+   "title": "Kernel methods for relation extraction",
+   "prior": 0.007600637766938879,
+   "stationary": 0.0028531731442944705,
+   "source_rank": 102,
+   "text_rank": 26,
+   "fusion_rank": 49,
+   "final_rank": 49
+  },
+  {
+   "id": "43937873",
+   "title": "Quantum classification of the MNIST dataset via Slow Feature Analysis",
+   "prior": 0.0037321309746242066,
+   "stationary": 0.0014009897845817132,
+   "source_rank": 103,
+   "text_rank": 99,
+   "fusion_rank": 104,
+   "final_rank": 104
+  },
+  {
+   "id": "119425731",
+   "title": "Unzerlegbare Darstellungen I",
+   "prior": 0.0036651724082393746,
+   "stationary": 0.0013758544749869497,
+   "source_rank": 104,
+   "text_rank": 102,
+   "fusion_rank": 105,
+   "final_rank": 105
+  },
+  {
+   "id": "12479002",
+   "title": "Large-scale evaluation of multimodal biometric authentication using state-of-the-art systems",
+   "prior": 0.006977224704503706,
+   "stationary": 0.0026191525973241372,
+   "source_rank": 105,
+   "text_rank": 30,
+   "fusion_rank": 55,
+   "final_rank": 55
+  },
+  {
+   "id": "118988729",
+   "title": "A Microphotonic Astrocomb",
+   "prior": 0.0035701038532499492,
+   "stationary": 0.0013401670687086798,
+   "source_rank": 106,
+   "text_rank": 106,
+   "fusion_rank": 106,
+   "final_rank": 106
+  },
+  {
+   "id": "82456167",
+   "title": "Janeway's Immunobiology",
+   "prior": 0.003539590145102514,
+   "stationary": 0.0013287126493180075,
+   "source_rank": 107,
+   "text_rank": 107,
+   "fusion_rank": 107,
+   "final_rank": 107
+  }
+ ],
+ "edges": [
+  {
+   "i": 0,
+   "j": 1,
+   "probability": 0.04549331180699988,
+   "weight": 0.4068381021724862,
+   "direct": false,
+   "shared": 12
+  },
+  {
+   "i": 0,
+   "j": 2,
+   "probability": 0.13197853934759307,
+   "weight": 1.1802591709186117,
+   "direct": true,
+   "shared": 7
+  },
+  {
+   "i": 0,
+   "j": 3,
+   "probability": 0.015984720401594453,
+   "weight": 0.14294833797837264,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 0,
+   "j": 4,
+   "probability": 0.005651452095669196,
+   "weight": 0.050539869571926896,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 0,
+   "j": 7,
+   "probability": 0.014291288588620976,
+   "weight": 0.12780429685269148,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 0,
+   "j": 10,
+   "probability": 0.024917713092309945,
+   "weight": 0.22283440581246225,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 0,
+   "j": 14,
+   "probability": 0.026106228083604962,
+   "weight": 0.23346307108777453,
+   "direct": false,
+   "shared": 7
+  },
+  {
+   "i": 0,
+   "j": 17,
+   "probability": 0.12338941758067326,
+   "weight": 1.103448275862069,
+   "direct": true,
+   "shared": 3
+  },
+  {
+   "i": 0,
+   "j": 18,
+   "probability": 0.030799117689512132,
+   "weight": 0.2754306972098739,
+   "direct": false,
+   "shared": 11
+  },
+  {
+   "i": 0,
+   "j": 20,
+   "probability": 0.023545025743825124,
+   "weight": 0.21055872190307892,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 0,
+   "j": 22,
+   "probability": 0.015307984838486121,
+   "weight": 0.13689641954834839,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 0,
+   "j": 23,
+   "probability": 0.02270037578250759,
+   "weight": 0.20300517669800955,
+   "direct": false,
+   "shared": 7
+  },
+  {
+   "i": 0,
+   "j": 24,
+   "probability": 0.030723350987558982,
+   "weight": 0.2747531298926986,
+   "direct": false,
+   "shared": 9
+  },
+  {
+   "i": 0,
+   "j": 25,
+   "probability": 0.007667896140819176,
+   "weight": 0.06857254813237416,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 0,
+   "j": 26,
+   "probability": 0.014831972078755919,
+   "weight": 0.13263952726932277,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 0,
+   "j": 29,
+   "probability": 0.02518097133049754,
+   "weight": 0.2251886745555225,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 0,
+   "j": 32,
+   "probability": 0.01137332795174997,
+   "weight": 0.10170952554312156,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 0,
+   "j": 34,
+   "probability": 0.009086555020891915,
+   "weight": 0.08125934677318297,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 0,
+   "j": 35,
+   "probability": 0.11182165968248516,
+   "weight": 1.0,
+   "direct": true,
+   "shared": 1
+  },
+  {
+   "i": 0,
+   "j": 39,
+   "probability": 0.014458723622953062,
+   "weight": 0.1293016367670472,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 0,
+   "j": 53,
+   "probability": 0.1465249333770495,
+   "weight": 1.3103448275862069,
+   "direct": true,
+   "shared": 9
+  },
+  {
+   "i": 0,
+   "j": 58,
+   "probability": 0.005599839579911297,
+   "weight": 0.05007830858361344,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 0,
+   "j": 70,
+   "probability": 0.006260810981887763,
+   "weight": 0.05598925109558543,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 0,
+   "j": 73,
+   "probability": 0.007711838598792079,
+   "weight": 0.06896551724137931,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 0,
+   "j": 74,
+   "probability": 0.12283383711950589,
+   "weight": 1.098479824644792,
+   "direct": true,
+   "shared": 3
+  },
+  {
+   "i": 0,
+   "j": 80,
+   "probability": 0.005759108475745119,
+   "weight": 0.051502620262460476,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 1,
+   "j": 0,
+   "probability": 0.10270271890146049,
+   "weight": 1.4068381021724863,
+   "direct": true,
+   "shared": 12
+  },
+  {
+   "i": 1,
+   "j": 2,
+   "probability": 0.08224407950000853,
+   "weight": 1.1265924208854583,
+   "direct": true,
+   "shared": 5
+  },
+  {
+   "i": 1,
+   "j": 3,
+   "probability": 0.01795532827072596,
+   "weight": 0.24595492912420727,
+   "direct": false,
+   "shared": 7
+  },
+  {
+   "i": 1,
+   "j": 4,
+   "probability": 0.0036275241081888147,
+   "weight": 0.049690399499995326,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 1,
+   "j": 7,
+   "probability": 0.00917321654943049,
+   "weight": 0.12565617248750865,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 1,
+   "j": 10,
+   "probability": 0.08899656403383836,
+   "weight": 1.2190890230020663,
+   "direct": true,
+   "shared": 6
+  },
+  {
+   "i": 1,
+   "j": 14,
+   "probability": 0.09694098199449878,
+   "weight": 1.3279129178919764,
+   "direct": true,
+   "shared": 10
+  },
+  {
+   "i": 1,
+   "j": 17,
+   "probability": 0.08042756557288919,
+   "weight": 1.1017095255431215,
+   "direct": true,
+   "shared": 3
+  },
+  {
+   "i": 1,
+   "j": 18,
+   "probability": 0.021566372041286284,
+   "weight": 0.29541957835039856,
+   "direct": false,
+   "shared": 12
+  },
+  {
+   "i": 1,
+   "j": 20,
+   "probability": 0.01511295629296817,
+   "weight": 0.20701966780270628,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 1,
+   "j": 22,
+   "probability": 0.009825808147953852,
+   "weight": 0.13459547551454137,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 1,
+   "j": 23,
+   "probability": 0.016652339261690702,
+   "weight": 0.22810637940488043,
+   "direct": false,
+   "shared": 8
+  },
+  {
+   "i": 1,
+   "j": 24,
+   "probability": 0.026294055522974383,
+   "weight": 0.3601801351125985,
+   "direct": false,
+   "shared": 12
+  },
+  {
+   "i": 1,
+   "j": 25,
+   "probability": 0.008203047535111968,
+   "weight": 0.11236664374387369,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 1,
+   "j": 26,
+   "probability": 0.015232428162355196,
+   "weight": 0.20865621238292043,
+   "direct": false,
+   "shared": 8
+  },
+  {
+   "i": 1,
+   "j": 29,
+   "probability": 0.019395634047183755,
+   "weight": 0.2656844656620286,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 1,
+   "j": 32,
+   "probability": 0.012167085743894235,
+   "weight": 0.16666666666666666,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 1,
+   "j": 34,
+   "probability": 0.005832429761534854,
+   "weight": 0.07989354619369612,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 1,
+   "j": 35,
+   "probability": 0.07833386432018974,
+   "weight": 1.0730296743340222,
+   "direct": true,
+   "shared": 2
+  },
+  {
+   "i": 1,
+   "j": 39,
+   "probability": 0.011600861076946531,
+   "weight": 0.15891043154093204,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 1,
+   "j": 53,
+   "probability": 0.09527766779193672,
+   "weight": 1.3051285766293648,
+   "direct": true,
+   "shared": 9
+  },
+  {
+   "i": 1,
+   "j": 58,
+   "probability": 0.0035943953402143808,
+   "weight": 0.04923659639173309,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 1,
+   "j": 67,
+   "probability": 0.07300251446336542,
+   "weight": 1.0,
+   "direct": true,
+   "shared": 0
+  },
+  {
+   "i": 1,
+   "j": 70,
+   "probability": 0.008037312318727839,
+   "weight": 0.11009637651263607,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 1,
+   "j": 73,
+   "probability": 0.00990006814603169,
+   "weight": 0.1356127007241621,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 1,
+   "j": 74,
+   "probability": 0.08478324457786043,
+   "weight": 1.1613743060919757,
+   "direct": true,
+   "shared": 5
+  },
+  {
+   "i": 1,
+   "j": 87,
+   "probability": 0.003119936516733223,
+   "weight": 0.04273738431706882,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 2,
+   "j": 0,
+   "probability": 0.02431770129161248,
+   "weight": 0.18025917091861166,
+   "direct": false,
+   "shared": 7
+  },
+  {
+   "i": 2,
+   "j": 1,
+   "probability": 0.01707783665700203,
+   "weight": 0.12659242088545833,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 2,
+   "j": 3,
+   "probability": 0.021601944537776866,
+   "weight": 0.16012815380508716,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 2,
+   "j": 7,
+   "probability": 0.00858374235474298,
+   "weight": 0.06362847629757777,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 2,
+   "j": 10,
+   "probability": 0.02619096583720016,
+   "weight": 0.1941450686788302,
+   "direct": false,
+   "shared": 7
+  },
+  {
+   "i": 2,
+   "j": 14,
+   "probability": 0.026880207597504445,
+   "weight": 0.19925419255468715,
+   "direct": false,
+   "shared": 8
+  },
+  {
+   "i": 2,
+   "j": 17,
+   "probability": 0.17311763100103505,
+   "weight": 1.2832644114435325,
+   "direct": true,
+   "shared": 11
+  },
+  {
+   "i": 2,
+   "j": 18,
+   "probability": 0.03531589113043964,
+   "weight": 0.261785157202368,
+   "direct": false,
+   "shared": 14
+  },
+  {
+   "i": 2,
+   "j": 20,
+   "probability": 0.0353544807152144,
+   "weight": 0.2620712091804796,
+   "direct": false,
+   "shared": 10
+  },
+  {
+   "i": 2,
+   "j": 22,
+   "probability": 0.013791597273653125,
+   "weight": 0.10223260251369135,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 2,
+   "j": 23,
+   "probability": 0.03506007139107012,
+   "weight": 0.259888849094526,
+   "direct": false,
+   "shared": 12
+  },
+  {
+   "i": 2,
+   "j": 24,
+   "probability": 0.021528841300924577,
+   "weight": 0.1595862634056436,
+   "direct": false,
+   "shared": 7
+  },
+  {
+   "i": 2,
+   "j": 25,
+   "probability": 0.029936075325833256,
+   "weight": 0.22190634114964863,
+   "direct": false,
+   "shared": 13
+  },
+  {
+   "i": 2,
+   "j": 26,
+   "probability": 0.029398022878489975,
+   "weight": 0.21791793423134,
+   "direct": false,
+   "shared": 11
+  },
+  {
+   "i": 2,
+   "j": 28,
+   "probability": 0.00429187117737149,
+   "weight": 0.031814238148788886,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 2,
+   "j": 29,
+   "probability": 0.03629852725503191,
+   "weight": 0.269069117598525,
+   "direct": false,
+   "shared": 8
+  },
+  {
+   "i": 2,
+   "j": 32,
+   "probability": 0.013662269325601625,
+   "weight": 0.10127393670836667,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 2,
+   "j": 34,
+   "probability": 0.008186453591067533,
+   "weight": 0.06068350455470512,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 2,
+   "j": 35,
+   "probability": 0.16109506623712988,
+   "weight": 1.1941450686788302,
+   "direct": true,
+   "shared": 7
+  },
+  {
+   "i": 2,
+   "j": 39,
+   "probability": 0.019539694029238136,
+   "weight": 0.14484136487558028,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 2,
+   "j": 47,
+   "probability": 0.01170255834671283,
+   "weight": 0.08674723979493604,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 2,
+   "j": 53,
+   "probability": 0.03821353060110532,
+   "weight": 0.2832644114435326,
+   "direct": false,
+   "shared": 11
+  },
+  {
+   "i": 2,
+   "j": 58,
+   "probability": 0.01009025460869704,
+   "weight": 0.07479575920067658,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 2,
+   "j": 72,
+   "probability": 0.00780170556447522,
+   "weight": 0.05783149319662402,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 2,
+   "j": 73,
+   "probability": 0.020843743964239266,
+   "weight": 0.1545078607873814,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 2,
+   "j": 74,
+   "probability": 0.1613609711846575,
+   "weight": 1.1961161351381842,
+   "direct": true,
+   "shared": 8
+  },
+  {
+   "i": 2,
+   "j": 87,
+   "probability": 0.00875834482217306,
+   "weight": 0.06492274731611955,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 3,
+   "j": 0,
+   "probability": 0.014840413618027013,
+   "weight": 0.14294833797837264,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 3,
+   "j": 1,
+   "probability": 0.02553420998954176,
+   "weight": 0.24595492912420727,
+   "direct": false,
+   "shared": 7
+  },
+  {
+   "i": 3,
+   "j": 2,
+   "probability": 0.016623964069579264,
+   "weight": 0.16012815380508716,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 3,
+   "j": 7,
+   "probability": 0.009167231699366075,
+   "weight": 0.08830215713766959,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 3,
+   "j": 10,
+   "probability": 0.023975421941735613,
+   "weight": 0.2309401076758503,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 3,
+   "j": 14,
+   "probability": 0.02511899191121128,
+   "weight": 0.24195539543709924,
+   "direct": false,
+   "shared": 7
+  },
+  {
+   "i": 3,
+   "j": 17,
+   "probability": 0.11494693255348963,
+   "weight": 1.1072112534837795,
+   "direct": true,
+   "shared": 3
+  },
+  {
+   "i": 3,
+   "j": 18,
+   "probability": 0.016164226175616345,
+   "weight": 0.1556997888323046,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 3,
+   "j": 20,
+   "probability": 0.12269549258868179,
+   "weight": 1.181848241863327,
+   "direct": true,
+   "shared": 5
+  },
+  {
+   "i": 3,
+   "j": 22,
+   "probability": 0.011783277035761805,
+   "weight": 0.11350087076783316,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 3,
+   "j": 23,
+   "probability": 0.018721659187537393,
+   "weight": 0.18033392693348646,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 3,
+   "j": 24,
+   "probability": 0.01642306286433324,
+   "weight": 0.15819299929208316,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 3,
+   "j": 26,
+   "probability": 0.01712530138695401,
+   "weight": 0.1649572197684645,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 3,
+   "j": 29,
+   "probability": 0.03392021468586718,
+   "weight": 0.32673201960653564,
+   "direct": false,
+   "shared": 7
+  },
+  {
+   "i": 3,
+   "j": 32,
+   "probability": 0.02188646570532151,
+   "weight": 0.21081851067789195,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 3,
+   "j": 34,
+   "probability": 0.011657249058965665,
+   "weight": 0.11228692280886919,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 3,
+   "j": 35,
+   "probability": 0.10381662233996937,
+   "weight": 1.0,
+   "direct": true,
+   "shared": 0
+  },
+  {
+   "i": 3,
+   "j": 39,
+   "probability": 0.027823901681107602,
+   "weight": 0.2680100840691232,
+   "direct": false,
+   "shared": 8
+  },
+  {
+   "i": 3,
+   "j": 53,
+   "probability": 0.025970723831547277,
+   "weight": 0.25015959146215216,
+   "direct": false,
+   "shared": 7
+  },
+  {
+   "i": 3,
+   "j": 67,
+   "probability": 0.10381662233996937,
+   "weight": 1.0,
+   "direct": true,
+   "shared": 0
+  },
+  {
+   "i": 3,
+   "j": 73,
+   "probability": 0.11865703595799638,
+   "weight": 1.1429483379783727,
+   "direct": true,
+   "shared": 4
+  },
+  {
+   "i": 3,
+   "j": 74,
+   "probability": 0.11441236198797562,
+   "weight": 1.1020620726159658,
+   "direct": true,
+   "shared": 3
+  },
+  {
+   "i": 3,
+   "j": 81,
+   "probability": 0.004918617389444741,
+   "weight": 0.047377936967913425,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 4,
+   "j": 0,
+   "probability": 0.023620622448433718,
+   "weight": 0.050539869571926896,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 4,
+   "j": 1,
+   "probability": 0.023223608921879527,
+   "weight": 0.049690399499995326,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 4,
+   "j": 10,
+   "probability": 0.025440188946383297,
+   "weight": 0.05443310539518173,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 4,
+   "j": 14,
+   "probability": 0.03426894614500045,
+   "weight": 0.07332355751067665,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 4,
+   "j": 18,
+   "probability": 0.017151771888690513,
+   "weight": 0.03669879217087869,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 4,
+   "j": 20,
+   "probability": 0.02403871902093733,
+   "weight": 0.05143444998736397,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 4,
+   "j": 22,
+   "probability": 0.03750951223204946,
+   "weight": 0.08025723539051281,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 4,
+   "j": 23,
+   "probability": 0.019865450054568065,
+   "weight": 0.04250511420422255,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 4,
+   "j": 24,
+   "probability": 0.020911706498211793,
+   "weight": 0.04474373701426829,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 4,
+   "j": 25,
+   "probability": 0.03914338485257825,
+   "weight": 0.083753151271601,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 4,
+   "j": 26,
+   "probability": 0.018171563533130927,
+   "weight": 0.038880789567986955,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 4,
+   "j": 35,
+   "probability": 0.025440188946383297,
+   "weight": 0.05443310539518173,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 4,
+   "j": 47,
+   "probability": 0.03978484568742288,
+   "weight": 0.08512565307587487,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 4,
+   "j": 52,
+   "probability": 0.027757521795423887,
+   "weight": 0.059391387091649865,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 4,
+   "j": 53,
+   "probability": 0.023620622448433718,
+   "weight": 0.050539869571926896,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 4,
+   "j": 58,
+   "probability": 0.025727657833035766,
+   "weight": 0.05504818825631803,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 4,
+   "j": 62,
+   "probability": 0.46736611408973905,
+   "weight": 1.0,
+   "direct": true,
+   "shared": 1
+  },
+  {
+   "i": 4,
+   "j": 70,
+   "probability": 0.01917626393884097,
+   "weight": 0.041030496993110906,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 4,
+   "j": 72,
+   "probability": 0.02652323045828192,
+   "weight": 0.05675043538391658,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 4,
+   "j": 87,
+   "probability": 0.03721936123963777,
+   "weight": 0.07963641376124943,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 4,
+   "j": 98,
+   "probability": 0.02403871902093733,
+   "weight": 0.05143444998736397,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 7,
+   "j": 0,
+   "probability": 0.03348581405364408,
+   "weight": 0.12780429685269148,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 7,
+   "j": 1,
+   "probability": 0.03292298717827287,
+   "weight": 0.12565617248750865,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 7,
+   "j": 2,
+   "probability": 0.27867971779159634,
+   "weight": 1.0636284762975778,
+   "direct": true,
+   "shared": 2
+  },
+  {
+   "i": 7,
+   "j": 3,
+   "probability": 0.023135917079969398,
+   "weight": 0.08830215713766959,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 7,
+   "j": 10,
+   "probability": 0.024043550317324542,
+   "weight": 0.0917662935482247,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 7,
+   "j": 14,
+   "probability": 0.032387618374042755,
+   "weight": 0.12361284651454937,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 7,
+   "j": 17,
+   "probability": 0.26200851519288243,
+   "weight": 1.0,
+   "direct": true,
+   "shared": 1
+  },
+  {
+   "i": 7,
+   "j": 18,
+   "probability": 0.02431523747560237,
+   "weight": 0.09280323373346189,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 7,
+   "j": 20,
+   "probability": 0.022719019562396022,
+   "weight": 0.086710996952412,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 7,
+   "j": 22,
+   "probability": 0.017725140458475144,
+   "weight": 0.06765100914917384,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 7,
+   "j": 23,
+   "probability": 0.028162287766609215,
+   "weight": 0.10748615458500278,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 7,
+   "j": 24,
+   "probability": 0.02964551492545168,
+   "weight": 0.11314714296070713,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 7,
+   "j": 26,
+   "probability": 0.03434792902474935,
+   "weight": 0.13109470506889243,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 7,
+   "j": 29,
+   "probability": 0.04373563128228623,
+   "weight": 0.16692446522239718,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 7,
+   "j": 32,
+   "probability": 0.021948658118848576,
+   "weight": 0.0837707816583391,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 7,
+   "j": 33,
+   "probability": 0.026233664120147437,
+   "weight": 0.10012523486435178,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 7,
+   "j": 39,
+   "probability": 0.020927224400463657,
+   "weight": 0.07987230638308716,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 7,
+   "j": 53,
+   "probability": 0.02232387603576272,
+   "weight": 0.08520286456846099,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 7,
+   "j": 74,
+   "probability": 0.021251696841475192,
+   "weight": 0.08111071056538127,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 8,
+   "j": 30,
+   "probability": 0.17346187574490005,
+   "weight": 1.08340576562283,
+   "direct": true,
+   "shared": 2
+  },
+  {
+   "i": 8,
+   "j": 33,
+   "probability": 0.21110409735168364,
+   "weight": 1.318511028635303,
+   "direct": true,
+   "shared": 7
+  },
+  {
+   "i": 8,
+   "j": 37,
+   "probability": 0.21352365410702187,
+   "weight": 1.3336230624913197,
+   "direct": true,
+   "shared": 8
+  },
+  {
+   "i": 8,
+   "j": 39,
+   "probability": 0.011623100784491441,
+   "weight": 0.07259540086406277,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 8,
+   "j": 42,
+   "probability": 0.03657123283784416,
+   "weight": 0.22841609628806428,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 8,
+   "j": 52,
+   "probability": 0.04371098376642078,
+   "weight": 0.273009453115974,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 8,
+   "j": 57,
+   "probability": 0.023606629288540706,
+   "weight": 0.14744195615489714,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 8,
+   "j": 59,
+   "probability": 0.16010794962419275,
+   "weight": 1.0,
+   "direct": true,
+   "shared": 0
+  },
+  {
+   "i": 8,
+   "j": 66,
+   "probability": 0.04721325857708141,
+   "weight": 0.29488391230979427,
+   "direct": false,
+   "shared": 8
+  },
+  {
+   "i": 8,
+   "j": 71,
+   "probability": 0.01531800380517662,
+   "weight": 0.09567297464698797,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 8,
+   "j": 77,
+   "probability": 0.04959523653952209,
+   "weight": 0.3097612370649465,
+   "direct": false,
+   "shared": 8
+  },
+  {
+   "i": 8,
+   "j": 84,
+   "probability": 0.014163977573124424,
+   "weight": 0.08846517369293828,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 10,
+   "j": 0,
+   "probability": 0.03054851155740781,
+   "weight": 0.22283440581246225,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 10,
+   "j": 1,
+   "probability": 0.030035054626674298,
+   "weight": 0.21908902300206642,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 10,
+   "j": 2,
+   "probability": 0.026615471936323798,
+   "weight": 0.1941450686788302,
+   "direct": false,
+   "shared": 7
+  },
+  {
+   "i": 10,
+   "j": 3,
+   "probability": 0.03165972742262302,
+   "weight": 0.2309401076758503,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 10,
+   "j": 4,
+   "probability": 0.007462269317018144,
+   "weight": 0.05443310539518173,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 10,
+   "j": 7,
+   "probability": 0.012580300016137101,
+   "weight": 0.0917662935482247,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 10,
+   "j": 14,
+   "probability": 0.029546647205033034,
+   "weight": 0.2155263624321299,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 10,
+   "j": 17,
+   "probability": 0.16763915268181964,
+   "weight": 1.2228344058124623,
+   "direct": true,
+   "shared": 6
+  },
+  {
+   "i": 10,
+   "j": 18,
+   "probability": 0.029576477245144363,
+   "weight": 0.21574395598823748,
+   "direct": false,
+   "shared": 8
+  },
+  {
+   "i": 10,
+   "j": 20,
+   "probability": 0.041452313541668326,
+   "weight": 0.30237157840738177,
+   "direct": false,
+   "shared": 8
+  },
+  {
+   "i": 10,
+   "j": 22,
+   "probability": 0.016170329838329812,
+   "weight": 0.1179535649239177,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 10,
+   "j": 23,
+   "probability": 0.029973945601768335,
+   "weight": 0.21864326664404848,
+   "direct": false,
+   "shared": 7
+  },
+  {
+   "i": 10,
+   "j": 24,
+   "probability": 0.027045075083874565,
+   "weight": 0.19727878476642874,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 10,
+   "j": 25,
+   "probability": 0.006749876566126592,
+   "weight": 0.04923659639173309,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 10,
+   "j": 26,
+   "probability": 0.027418128224882366,
+   "weight": 0.2,
+   "direct": false,
+   "shared": 7
+  },
+  {
+   "i": 10,
+   "j": 29,
+   "probability": 0.04654911006443717,
+   "weight": 0.33954987505086615,
+   "direct": false,
+   "shared": 7
+  },
+  {
+   "i": 10,
+   "j": 32,
+   "probability": 0.015017527313337149,
+   "weight": 0.10954451150103321,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 10,
+   "j": 34,
+   "probability": 0.007998690080821297,
+   "weight": 0.05834599659915782,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 10,
+   "j": 35,
+   "probability": 0.1480578924143648,
+   "weight": 1.08,
+   "direct": true,
+   "shared": 2
+  },
+  {
+   "i": 10,
+   "j": 39,
+   "probability": 0.023864417460401407,
+   "weight": 0.17407765595569785,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 10,
+   "j": 47,
+   "probability": 0.01143414988270618,
+   "weight": 0.0834057656228299,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 10,
+   "j": 53,
+   "probability": 0.045822767336111715,
+   "weight": 0.33425160871869336,
+   "direct": false,
+   "shared": 9
+  },
+  {
+   "i": 10,
+   "j": 73,
+   "probability": 0.025457092964506507,
+   "weight": 0.18569533817705186,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 10,
+   "j": 74,
+   "probability": 0.16132507161848259,
+   "weight": 1.176776695296637,
+   "direct": true,
+   "shared": 5
+  },
+  {
+   "i": 14,
+   "j": 0,
+   "probability": 0.02223787147942318,
+   "weight": 0.23346307108777453,
+   "direct": false,
+   "shared": 7
+  },
+  {
+   "i": 14,
+   "j": 1,
+   "probability": 0.031234427314557302,
+   "weight": 0.32791291789197646,
+   "direct": false,
+   "shared": 10
+  },
+  {
+   "i": 14,
+   "j": 2,
+   "probability": 0.11423160194429176,
+   "weight": 1.1992541925546871,
+   "direct": true,
+   "shared": 8
+  },
+  {
+   "i": 14,
+   "j": 3,
+   "probability": 0.023046784069161438,
+   "weight": 0.24195539543709924,
+   "direct": false,
+   "shared": 7
+  },
+  {
+   "i": 14,
+   "j": 4,
+   "probability": 0.006984230271362635,
+   "weight": 0.07332355751067665,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 14,
+   "j": 7,
+   "probability": 0.011774395758559692,
+   "weight": 0.12361284651454937,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 14,
+   "j": 10,
+   "probability": 0.11578156194755869,
+   "weight": 1.21552636243213,
+   "direct": true,
+   "shared": 6
+  },
+  {
+   "i": 14,
+   "j": 17,
+   "probability": 0.10478271780275665,
+   "weight": 1.1000556018947605,
+   "direct": true,
+   "shared": 3
+  },
+  {
+   "i": 14,
+   "j": 18,
+   "probability": 0.029988599378668747,
+   "weight": 0.3148336618027138,
+   "direct": false,
+   "shared": 13
+  },
+  {
+   "i": 14,
+   "j": 20,
+   "probability": 0.019398422300002285,
+   "weight": 0.2036532699906392,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 14,
+   "j": 22,
+   "probability": 0.015134445348577994,
+   "weight": 0.15888814239971283,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 14,
+   "j": 23,
+   "probability": 0.029389685025972848,
+   "weight": 0.30854599239926794,
+   "direct": false,
+   "shared": 11
+  },
+  {
+   "i": 14,
+   "j": 24,
+   "probability": 0.030937555688385195,
+   "weight": 0.32479622744662096,
+   "direct": false,
+   "shared": 11
+  },
+  {
+   "i": 14,
+   "j": 25,
+   "probability": 0.0063174739798778,
+   "weight": 0.06632365324280728,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 14,
+   "j": 26,
+   "probability": 0.017107800410938546,
+   "weight": 0.1796053020267749,
+   "direct": false,
+   "shared": 7
+  },
+  {
+   "i": 14,
+   "j": 29,
+   "probability": 0.024895506393982886,
+   "weight": 0.2613641051214193,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 14,
+   "j": 32,
+   "probability": 0.018740656388734383,
+   "weight": 0.19674775073518588,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 14,
+   "j": 34,
+   "probability": 0.009981716645956911,
+   "weight": 0.10479250341244921,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 14,
+   "j": 35,
+   "probability": 0.09525220145443243,
+   "weight": 1.0,
+   "direct": true,
+   "shared": 1
+  },
+  {
+   "i": 14,
+   "j": 39,
+   "probability": 0.01489042897047053,
+   "weight": 0.1563263498701806,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 14,
+   "j": 53,
+   "probability": 0.028591549044972662,
+   "weight": 0.30016680568428156,
+   "direct": false,
+   "shared": 9
+  },
+  {
+   "i": 14,
+   "j": 58,
+   "probability": 0.0046136306736413455,
+   "weight": 0.04843594796964828,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 14,
+   "j": 67,
+   "probability": 0.09525220145443243,
+   "weight": 1.0,
+   "direct": true,
+   "shared": 0
+  },
+  {
+   "i": 14,
+   "j": 73,
+   "probability": 0.01906103269664844,
+   "weight": 0.20011120378952102,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 14,
+   "j": 74,
+   "probability": 0.11037350355663325,
+   "weight": 1.1587501587502382,
+   "direct": true,
+   "shared": 5
+  },
+  {
+   "i": 16,
+   "j": 64,
+   "probability": 1.0,
+   "weight": 0.0944911182523068,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 17,
+   "j": 0,
+   "probability": 0.022876098150838357,
+   "weight": 0.10344827586206896,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 17,
+   "j": 1,
+   "probability": 0.022491598528929947,
+   "weight": 0.10170952554312156,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 17,
+   "j": 2,
+   "probability": 0.06263984996194322,
+   "weight": 0.2832644114435326,
+   "direct": false,
+   "shared": 11
+  },
+  {
+   "i": 17,
+   "j": 3,
+   "probability": 0.023708226523170388,
+   "weight": 0.1072112534837795,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 17,
+   "j": 10,
+   "probability": 0.04927662347457978,
+   "weight": 0.22283440581246225,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 17,
+   "j": 14,
+   "probability": 0.022125857105028915,
+   "weight": 0.10005560189476051,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 17,
+   "j": 18,
+   "probability": 0.033222292769214644,
+   "weight": 0.1502349257508403,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 17,
+   "j": 20,
+   "probability": 0.09312406511621829,
+   "weight": 0.42111744380615784,
+   "direct": false,
+   "shared": 12
+  },
+  {
+   "i": 17,
+   "j": 22,
+   "probability": 0.018163604394500914,
+   "weight": 0.08213785172900903,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 17,
+   "j": 23,
+   "probability": 0.038478578305967584,
+   "weight": 0.17400443716972247,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 17,
+   "j": 24,
+   "probability": 0.020252567492620777,
+   "weight": 0.09158437663089954,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 17,
+   "j": 25,
+   "probability": 0.02021844351304404,
+   "weight": 0.09143006417649889,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 17,
+   "j": 26,
+   "probability": 0.03519758819612841,
+   "weight": 0.1591674327231873,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 17,
+   "j": 29,
+   "probability": 0.04979723614203018,
+   "weight": 0.2251886745555225,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 17,
+   "j": 32,
+   "probability": 0.022491598528929947,
+   "weight": 0.10170952554312156,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 17,
+   "j": 34,
+   "probability": 0.017969335660411322,
+   "weight": 0.08125934677318297,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 17,
+   "j": 35,
+   "probability": 0.27862500951178054,
+   "weight": 1.2599734734478727,
+   "direct": true,
+   "shared": 7
+  },
+  {
+   "i": 17,
+   "j": 39,
+   "probability": 0.028593197026221207,
+   "weight": 0.1293016367670472,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 17,
+   "j": 47,
+   "probability": 0.01712481045085516,
+   "weight": 0.07744030926623663,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 17,
+   "j": 53,
+   "probability": 0.04575219630167671,
+   "weight": 0.20689655172413793,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 17,
+   "j": 58,
+   "probability": 0.011074097589738216,
+   "weight": 0.05007830858361344,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 17,
+   "j": 73,
+   "probability": 0.03050146420111781,
+   "weight": 0.13793103448275862,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 17,
+   "j": 74,
+   "probability": 0.03629566105505371,
+   "weight": 0.16413304107465318,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 18,
+   "j": 0,
+   "probability": 0.026456182112373373,
+   "weight": 0.2754306972098739,
+   "direct": false,
+   "shared": 11
+  },
+  {
+   "i": 18,
+   "j": 1,
+   "probability": 0.02837619133804565,
+   "weight": 0.29541957835039856,
+   "direct": false,
+   "shared": 12
+  },
+  {
+   "i": 18,
+   "j": 2,
+   "probability": 0.121199337052104,
+   "weight": 1.261785157202368,
+   "direct": true,
+   "shared": 14
+  },
+  {
+   "i": 18,
+   "j": 3,
+   "probability": 0.014955565991494205,
+   "weight": 0.1556997888323046,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 18,
+   "j": 4,
+   "probability": 0.003525060709689488,
+   "weight": 0.03669879217087869,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 18,
+   "j": 7,
+   "probability": 0.008914108983280032,
+   "weight": 0.09280323373346189,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 18,
+   "j": 10,
+   "probability": 0.11677690187573256,
+   "weight": 1.2157439559882375,
+   "direct": true,
+   "shared": 8
+  },
+  {
+   "i": 18,
+   "j": 14,
+   "probability": 0.12629485077919744,
+   "weight": 1.3148336618027139,
+   "direct": true,
+   "shared": 13
+  },
+  {
+   "i": 18,
+   "j": 17,
+   "probability": 0.11048450654172609,
+   "weight": 1.1502349257508402,
+   "direct": true,
+   "shared": 6
+  },
+  {
+   "i": 18,
+   "j": 20,
+   "probability": 0.014686074260770605,
+   "weight": 0.15289415743128767,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 18,
+   "j": 22,
+   "probability": 0.009548267416089662,
+   "weight": 0.09940534656094302,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 18,
+   "j": 23,
+   "probability": 0.024272963502831455,
+   "weight": 0.25270158908559676,
+   "direct": false,
+   "shared": 12
+  },
+  {
+   "i": 18,
+   "j": 24,
+   "probability": 0.0340684681003941,
+   "weight": 0.35468087881717814,
+   "direct": false,
+   "shared": 16
+  },
+  {
+   "i": 18,
+   "j": 25,
+   "probability": 0.012754149531560679,
+   "weight": 0.13278122606185844,
+   "direct": false,
+   "shared": 8
+  },
+  {
+   "i": 18,
+   "j": 26,
+   "probability": 0.018502714395155124,
+   "weight": 0.19262853213235487,
+   "direct": false,
+   "shared": 10
+  },
+  {
+   "i": 18,
+   "j": 29,
+   "probability": 0.015706485902441964,
+   "weight": 0.16351748504193214,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 18,
+   "j": 32,
+   "probability": 0.016552778280526627,
+   "weight": 0.1723280873710658,
+   "direct": false,
+   "shared": 7
+  },
+  {
+   "i": 18,
+   "j": 34,
+   "probability": 0.003778457589112183,
+   "weight": 0.039336862882432995,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 18,
+   "j": 35,
+   "probability": 0.10900576182976739,
+   "weight": 1.1348399724926483,
+   "direct": true,
+   "shared": 5
+  },
+  {
+   "i": 18,
+   "j": 39,
+   "probability": 0.015782454838559123,
+   "weight": 0.16430838438455708,
+   "direct": false,
+   "shared": 7
+  },
+  {
+   "i": 18,
+   "j": 42,
+   "probability": 0.004729365223007608,
+   "weight": 0.04923659639173309,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 18,
+   "j": 47,
+   "probability": 0.005401315710799643,
+   "weight": 0.05623215571155333,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 18,
+   "j": 53,
+   "probability": 0.021645967182850938,
+   "weight": 0.22535238862626045,
+   "direct": false,
+   "shared": 9
+  },
+  {
+   "i": 18,
+   "j": 67,
+   "probability": 0.006923081799200071,
+   "weight": 0.07207499701564471,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 18,
+   "j": 73,
+   "probability": 0.012025537323806077,
+   "weight": 0.12519577145903357,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 18,
+   "j": 74,
+   "probability": 0.10979142631328956,
+   "weight": 1.143019388386839,
+   "direct": true,
+   "shared": 6
+  },
+  {
+   "i": 18,
+   "j": 77,
+   "probability": 0.004810214929522431,
+   "weight": 0.05007830858361344,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 18,
+   "j": 87,
+   "probability": 0.003031810486671841,
+   "weight": 0.03156365013686852,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 20,
+   "j": 0,
+   "probability": 0.028094622265919106,
+   "weight": 0.21055872190307892,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 20,
+   "j": 1,
+   "probability": 0.027622410109471893,
+   "weight": 0.20701966780270628,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 20,
+   "j": 2,
+   "probability": 0.034967877664490055,
+   "weight": 0.2620712091804796,
+   "direct": false,
+   "shared": 10
+  },
+  {
+   "i": 20,
+   "j": 3,
+   "probability": 0.02426381400255338,
+   "weight": 0.181848241863327,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 20,
+   "j": 4,
+   "probability": 0.00686284296746184,
+   "weight": 0.05143444998736397,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 20,
+   "j": 7,
+   "probability": 0.011569754430788342,
+   "weight": 0.086710996952412,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 20,
+   "j": 10,
+   "probability": 0.040345112292310664,
+   "weight": 0.30237157840738177,
+   "direct": false,
+   "shared": 8
+  },
+  {
+   "i": 20,
+   "j": 14,
+   "probability": 0.027173235294617275,
+   "weight": 0.2036532699906392,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 20,
+   "j": 17,
+   "probability": 0.18961816170987456,
+   "weight": 1.4211174438061578,
+   "direct": true,
+   "shared": 12
+  },
+  {
+   "i": 20,
+   "j": 18,
+   "probability": 0.020400501868904932,
+   "weight": 0.15289415743128767,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 20,
+   "j": 22,
+   "probability": 0.014871405694168177,
+   "weight": 0.11145564251507056,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 20,
+   "j": 23,
+   "probability": 0.03938029975317749,
+   "weight": 0.2951406680504776,
+   "direct": false,
+   "shared": 10
+  },
+  {
+   "i": 20,
+   "j": 24,
+   "probability": 0.020727173761177487,
+   "weight": 0.15534244150030002,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 20,
+   "j": 25,
+   "probability": 0.006207675032236406,
+   "weight": 0.046524210519923545,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 20,
+   "j": 26,
+   "probability": 0.025215695182694165,
+   "weight": 0.1889822365046136,
+   "direct": false,
+   "shared": 7
+  },
+  {
+   "i": 20,
+   "j": 29,
+   "probability": 0.04280993074302267,
+   "weight": 0.320844473959874,
+   "direct": false,
+   "shared": 7
+  },
+  {
+   "i": 20,
+   "j": 32,
+   "probability": 0.013811205054735947,
+   "weight": 0.10350983390135314,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 20,
+   "j": 34,
+   "probability": 0.014712348653748741,
+   "weight": 0.11026356928399425,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 20,
+   "j": 35,
+   "probability": 0.1536014733241917,
+   "weight": 1.151185789203691,
+   "direct": true,
+   "shared": 4
+  },
+  {
+   "i": 20,
+   "j": 39,
+   "probability": 0.021947445553483914,
+   "weight": 0.16448792373994225,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 20,
+   "j": 47,
+   "probability": 0.010515671812122554,
+   "weight": 0.07881104062391006,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 20,
+   "j": 53,
+   "probability": 0.028094622265919106,
+   "weight": 0.21055872190307892,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 20,
+   "j": 58,
+   "probability": 0.013600334579269955,
+   "weight": 0.10192943828752511,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 20,
+   "j": 73,
+   "probability": 0.023412185221599255,
+   "weight": 0.1754656015858991,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 20,
+   "j": 74,
+   "probability": 0.16017420076206035,
+   "weight": 1.2004459314343183,
+   "direct": true,
+   "shared": 6
+  },
+  {
+   "i": 22,
+   "j": 0,
+   "probability": 0.02425784200460592,
+   "weight": 0.13689641954834839,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 22,
+   "j": 1,
+   "probability": 0.02385011814288857,
+   "weight": 0.13459547551454137,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 22,
+   "j": 2,
+   "probability": 0.018115465164674736,
+   "weight": 0.10223260251369135,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 22,
+   "j": 3,
+   "probability": 0.02011218554550216,
+   "weight": 0.11350087076783316,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 22,
+   "j": 4,
+   "probability": 0.014221462783706638,
+   "weight": 0.08025723539051281,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 22,
+   "j": 7,
+   "probability": 0.011987658236841064,
+   "weight": 0.06765100914917384,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 22,
+   "j": 10,
+   "probability": 0.020901196329637266,
+   "weight": 0.1179535649239177,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 22,
+   "j": 14,
+   "probability": 0.028154742596290652,
+   "weight": 0.15888814239971283,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 22,
+   "j": 17,
+   "probability": 0.19175321838987183,
+   "weight": 1.082137851729009,
+   "direct": true,
+   "shared": 3
+  },
+  {
+   "i": 22,
+   "j": 18,
+   "probability": 0.017614479613448333,
+   "weight": 0.09940534656094302,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 22,
+   "j": 20,
+   "probability": 0.01974977413998436,
+   "weight": 0.11145564251507056,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 22,
+   "j": 23,
+   "probability": 0.02448163844078833,
+   "weight": 0.1381593897175512,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 22,
+   "j": 24,
+   "probability": 0.021475846937892607,
+   "weight": 0.1211965413909299,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 22,
+   "j": 25,
+   "probability": 0.01286379709733404,
+   "weight": 0.07259540086406277,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 22,
+   "j": 26,
+   "probability": 0.01866178243717613,
+   "weight": 0.10531568296778367,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 22,
+   "j": 29,
+   "probability": 0.03801963536861762,
+   "weight": 0.21455956195564546,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 22,
+   "j": 32,
+   "probability": 0.014310070885733142,
+   "weight": 0.08075728530872482,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 22,
+   "j": 34,
+   "probability": 0.0076218820622959114,
+   "weight": 0.043013239361934026,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 22,
+   "j": 35,
+   "probability": 0.17719851318710828,
+   "weight": 1.0,
+   "direct": true,
+   "shared": 1
+  },
+  {
+   "i": 22,
+   "j": 39,
+   "probability": 0.022740195398331813,
+   "weight": 0.12833175058483634,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 22,
+   "j": 47,
+   "probability": 0.01089550176441549,
+   "weight": 0.061487546190134565,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 22,
+   "j": 53,
+   "probability": 0.033960978806448286,
+   "weight": 0.19165498736768774,
+   "direct": false,
+   "shared": 7
+  },
+  {
+   "i": 22,
+   "j": 73,
+   "probability": 0.009703136801842368,
+   "weight": 0.054758567819339354,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 22,
+   "j": 74,
+   "probability": 0.1910541797429813,
+   "weight": 1.078192905271403,
+   "direct": true,
+   "shared": 3
+  },
+  {
+   "i": 22,
+   "j": 80,
+   "probability": 0.007246186065869894,
+   "weight": 0.040893041005476534,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 22,
+   "j": 87,
+   "probability": 0.009173624985721123,
+   "weight": 0.051770327079632236,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 22,
+   "j": 98,
+   "probability": 0.00987488706999218,
+   "weight": 0.05572782125753528,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 23,
+   "j": 0,
+   "probability": 0.021700216333274028,
+   "weight": 0.20300517669800955,
+   "direct": false,
+   "shared": 7
+  },
+  {
+   "i": 23,
+   "j": 1,
+   "probability": 0.024383406672674877,
+   "weight": 0.22810637940488043,
+   "direct": false,
+   "shared": 8
+  },
+  {
+   "i": 23,
+   "j": 2,
+   "probability": 0.1346756818024479,
+   "weight": 1.259888849094526,
+   "direct": true,
+   "shared": 12
+  },
+  {
+   "i": 23,
+   "j": 3,
+   "probability": 0.01927677554995009,
+   "weight": 0.18033392693348646,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 23,
+   "j": 4,
+   "probability": 0.004543579570260249,
+   "weight": 0.04250511420422255,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 23,
+   "j": 7,
+   "probability": 0.011489720830105138,
+   "weight": 0.10748615458500278,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 23,
+   "j": 10,
+   "probability": 0.1302667397423215,
+   "weight": 1.2186432666440485,
+   "direct": true,
+   "shared": 7
+  },
+  {
+   "i": 23,
+   "j": 14,
+   "probability": 0.03298199037450698,
+   "weight": 0.30854599239926794,
+   "direct": false,
+   "shared": 11
+  },
+  {
+   "i": 23,
+   "j": 17,
+   "probability": 0.12549507690981157,
+   "weight": 1.1740044371697225,
+   "direct": true,
+   "shared": 6
+  },
+  {
+   "i": 23,
+   "j": 18,
+   "probability": 0.027012508942454647,
+   "weight": 0.25270158908559676,
+   "direct": false,
+   "shared": 12
+  },
+  {
+   "i": 23,
+   "j": 20,
+   "probability": 0.031549029682971526,
+   "weight": 0.2951406680504776,
+   "direct": false,
+   "shared": 10
+  },
+  {
+   "i": 23,
+   "j": 22,
+   "probability": 0.014768532970979024,
+   "weight": 0.1381593897175512,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 23,
+   "j": 24,
+   "probability": 0.03018956431517631,
+   "weight": 0.2824228912797032,
+   "direct": false,
+   "shared": 11
+  },
+  {
+   "i": 23,
+   "j": 25,
+   "probability": 0.00821964471255135,
+   "weight": 0.07689464481087924,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 23,
+   "j": 26,
+   "probability": 0.02146394228053824,
+   "weight": 0.2007948367139221,
+   "direct": false,
+   "shared": 9
+  },
+  {
+   "i": 23,
+   "j": 29,
+   "probability": 0.03644039459727882,
+   "weight": 0.3408993085853566,
+   "direct": false,
+   "shared": 9
+  },
+  {
+   "i": 23,
+   "j": 32,
+   "probability": 0.012191703336337439,
+   "weight": 0.11405318970244022,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 23,
+   "j": 34,
+   "probability": 0.012175480171018925,
+   "weight": 0.11390142225037865,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 23,
+   "j": 35,
+   "probability": 0.11357256241301397,
+   "weight": 1.0624695047554424,
+   "direct": true,
+   "shared": 2
+  },
+  {
+   "i": 23,
+   "j": 39,
+   "probability": 0.020342582803162236,
+   "weight": 0.1903045367394629,
+   "direct": false,
+   "shared": 7
+  },
+  {
+   "i": 23,
+   "j": 53,
+   "probability": 0.021700216333274028,
+   "weight": 0.20300517669800955,
+   "direct": false,
+   "shared": 7
+  },
+  {
+   "i": 23,
+   "j": 58,
+   "probability": 0.004502084823742441,
+   "weight": 0.042116931514266126,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 23,
+   "j": 73,
+   "probability": 0.015500154523767164,
+   "weight": 0.1450036976414354,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 23,
+   "j": 74,
+   "probability": 0.12165059897614607,
+   "weight": 1.1380394075935583,
+   "direct": true,
+   "shared": 5
+  },
+  {
+   "i": 23,
+   "j": 87,
+   "probability": 0.003907811332235575,
+   "weight": 0.036557512506755575,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 24,
+   "j": 0,
+   "probability": 0.027484985778454294,
+   "weight": 0.2747531298926986,
+   "direct": false,
+   "shared": 9
+  },
+  {
+   "i": 24,
+   "j": 1,
+   "probability": 0.0360306937908866,
+   "weight": 0.3601801351125985,
+   "direct": false,
+   "shared": 12
+  },
+  {
+   "i": 24,
+   "j": 2,
+   "probability": 0.11599945001915708,
+   "weight": 1.1595862634056435,
+   "direct": true,
+   "shared": 7
+  },
+  {
+   "i": 24,
+   "j": 3,
+   "probability": 0.01582486917434559,
+   "weight": 0.15819299929208316,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 24,
+   "j": 4,
+   "probability": 0.0044759489218278905,
+   "weight": 0.04474373701426829,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 24,
+   "j": 7,
+   "probability": 0.011318697684580634,
+   "weight": 0.11314714296070713,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 24,
+   "j": 10,
+   "probability": 0.11977002913488856,
+   "weight": 1.1972787847664288,
+   "direct": true,
+   "shared": 6
+  },
+  {
+   "i": 24,
+   "j": 14,
+   "probability": 0.132526262703324,
+   "weight": 1.324796227446621,
+   "direct": true,
+   "shared": 11
+  },
+  {
+   "i": 24,
+   "j": 17,
+   "probability": 0.10919686730921006,
+   "weight": 1.0915843766308995,
+   "direct": true,
+   "shared": 3
+  },
+  {
+   "i": 24,
+   "j": 18,
+   "probability": 0.03548057455792015,
+   "weight": 0.35468087881717814,
+   "direct": false,
+   "shared": 16
+  },
+  {
+   "i": 24,
+   "j": 20,
+   "probability": 0.015539713040188283,
+   "weight": 0.15534244150030002,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 24,
+   "j": 22,
+   "probability": 0.01212392090975804,
+   "weight": 0.1211965413909299,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 24,
+   "j": 23,
+   "probability": 0.02825223193404235,
+   "weight": 0.2824228912797032,
+   "direct": false,
+   "shared": 11
+  },
+  {
+   "i": 24,
+   "j": 25,
+   "probability": 0.008097296266090313,
+   "weight": 0.0809444658516353,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 24,
+   "j": 26,
+   "probability": 0.021144454019817772,
+   "weight": 0.2113701265354594,
+   "direct": false,
+   "shared": 9
+  },
+  {
+   "i": 24,
+   "j": 29,
+   "probability": 0.01994332422346641,
+   "weight": 0.19936305570722498,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 24,
+   "j": 32,
+   "probability": 0.015012789079536083,
+   "weight": 0.15007505629691603,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 24,
+   "j": 34,
+   "probability": 0.004797699831288531,
+   "weight": 0.04796011377111683,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 24,
+   "j": 35,
+   "probability": 0.10661347996700195,
+   "weight": 1.065759594922143,
+   "direct": true,
+   "shared": 2
+  },
+  {
+   "i": 24,
+   "j": 39,
+   "probability": 0.01431413274757243,
+   "weight": 0.14309095175803563,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 24,
+   "j": 53,
+   "probability": 0.021377211161020006,
+   "weight": 0.21369687880543226,
+   "direct": false,
+   "shared": 7
+  },
+  {
+   "i": 24,
+   "j": 73,
+   "probability": 0.009161661926151431,
+   "weight": 0.09158437663089954,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 24,
+   "j": 74,
+   "probability": 0.11166406180009221,
+   "weight": 1.1162476387438194,
+   "direct": true,
+   "shared": 4
+  },
+  {
+   "i": 24,
+   "j": 87,
+   "probability": 0.0038496440193793655,
+   "weight": 0.038482892144202245,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 25,
+   "j": 0,
+   "probability": 0.02238841117257744,
+   "weight": 0.06857254813237416,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 25,
+   "j": 1,
+   "probability": 0.03668684759043779,
+   "weight": 0.11236664374387369,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 25,
+   "j": 2,
+   "probability": 0.07245071887761806,
+   "weight": 0.22190634114964863,
+   "direct": false,
+   "shared": 13
+  },
+  {
+   "i": 25,
+   "j": 4,
+   "probability": 0.027344761697464418,
+   "weight": 0.083753151271601,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 25,
+   "j": 10,
+   "probability": 0.01607537119122946,
+   "weight": 0.04923659639173309,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 25,
+   "j": 14,
+   "probability": 0.021654164234949626,
+   "weight": 0.06632365324280728,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 25,
+   "j": 17,
+   "probability": 0.02985121489676992,
+   "weight": 0.09143006417649889,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 25,
+   "j": 18,
+   "probability": 0.04335205218468986,
+   "weight": 0.13278122606185844,
+   "direct": false,
+   "shared": 8
+  },
+  {
+   "i": 25,
+   "j": 20,
+   "probability": 0.015189798001801891,
+   "weight": 0.046524210519923545,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 25,
+   "j": 22,
+   "probability": 0.023701841743509505,
+   "weight": 0.07259540086406277,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 25,
+   "j": 23,
+   "probability": 0.025105511926900272,
+   "weight": 0.07689464481087924,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 25,
+   "j": 24,
+   "probability": 0.026427747443958385,
+   "weight": 0.0809444658516353,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 25,
+   "j": 26,
+   "probability": 0.045929631974941314,
+   "weight": 0.14067598969066597,
+   "direct": false,
+   "shared": 8
+  },
+  {
+   "i": 25,
+   "j": 28,
+   "probability": 0.018439715395387964,
+   "weight": 0.0564782494724905,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 25,
+   "j": 29,
+   "probability": 0.01949425099777949,
+   "weight": 0.059708143402653215,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 25,
+   "j": 34,
+   "probability": 0.01172416941067092,
+   "weight": 0.035909478570327065,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 25,
+   "j": 35,
+   "probability": 0.36668076029389035,
+   "weight": 1.1230914909793328,
+   "direct": true,
+   "shared": 5
+  },
+  {
+   "i": 25,
+   "j": 39,
+   "probability": 0.013991814677934892,
+   "weight": 0.04285495643554833,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 25,
+   "j": 47,
+   "probability": 0.025139599535168932,
+   "weight": 0.07699905035090181,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 25,
+   "j": 53,
+   "probability": 0.05223962606934736,
+   "weight": 0.16000261230887305,
+   "direct": false,
+   "shared": 7
+  },
+  {
+   "i": 25,
+   "j": 72,
+   "probability": 0.016759733023445952,
+   "weight": 0.05133270023393453,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 25,
+   "j": 73,
+   "probability": 0.01492560744838496,
+   "weight": 0.045715032088249445,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 25,
+   "j": 74,
+   "probability": 0.014208754974261526,
+   "weight": 0.04351941398892446,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 25,
+   "j": 80,
+   "probability": 0.016719396664065706,
+   "weight": 0.05120915564991892,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 25,
+   "j": 87,
+   "probability": 0.023518498572814052,
+   "weight": 0.0720338465715163,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 26,
+   "j": 0,
+   "probability": 0.01733076028892081,
+   "weight": 0.13263952726932277,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 26,
+   "j": 1,
+   "probability": 0.027263146017249884,
+   "weight": 0.20865621238292043,
+   "direct": false,
+   "shared": 8
+  },
+  {
+   "i": 26,
+   "j": 2,
+   "probability": 0.15913388870033138,
+   "weight": 1.21791793423134,
+   "direct": true,
+   "shared": 11
+  },
+  {
+   "i": 26,
+   "j": 3,
+   "probability": 0.021553409399064458,
+   "weight": 0.1649572197684645,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 26,
+   "j": 4,
+   "probability": 0.00508018731458945,
+   "weight": 0.038880789567986955,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 26,
+   "j": 7,
+   "probability": 0.017128912892478428,
+   "weight": 0.13109470506889243,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 26,
+   "j": 10,
+   "probability": 0.02613212010885856,
+   "weight": 0.2,
+   "direct": false,
+   "shared": 7
+  },
+  {
+   "i": 26,
+   "j": 14,
+   "probability": 0.023467336623757495,
+   "weight": 0.1796053020267749,
+   "direct": false,
+   "shared": 7
+  },
+  {
+   "i": 26,
+   "j": 17,
+   "probability": 0.15145751289099776,
+   "weight": 1.1591674327231873,
+   "direct": true,
+   "shared": 6
+  },
+  {
+   "i": 26,
+   "j": 18,
+   "probability": 0.02516895969037909,
+   "weight": 0.19262853213235487,
+   "direct": false,
+   "shared": 10
+  },
+  {
+   "i": 26,
+   "j": 20,
+   "probability": 0.024692532513896383,
+   "weight": 0.1889822365046136,
+   "direct": false,
+   "shared": 7
+  },
+  {
+   "i": 26,
+   "j": 22,
+   "probability": 0.013760610383302962,
+   "weight": 0.10531568296778367,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 26,
+   "j": 23,
+   "probability": 0.02623597395123427,
+   "weight": 0.2007948367139221,
+   "direct": false,
+   "shared": 9
+  },
+  {
+   "i": 26,
+   "j": 24,
+   "probability": 0.02761774767024628,
+   "weight": 0.2113701265354594,
+   "direct": false,
+   "shared": 9
+  },
+  {
+   "i": 26,
+   "j": 25,
+   "probability": 0.018380809295145156,
+   "weight": 0.14067598969066597,
+   "direct": false,
+   "shared": 8
+  },
+  {
+   "i": 26,
+   "j": 28,
+   "probability": 0.006423342334679411,
+   "weight": 0.049160514400834666,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 26,
+   "j": 29,
+   "probability": 0.03168985042063268,
+   "weight": 0.24253562503633297,
+   "direct": false,
+   "shared": 7
+  },
+  {
+   "i": 26,
+   "j": 32,
+   "probability": 0.01703946626078118,
+   "weight": 0.13041013273932528,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 26,
+   "j": 34,
+   "probability": 0.005445373539286591,
+   "weight": 0.04167571185654131,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 26,
+   "j": 35,
+   "probability": 0.13812692057539525,
+   "weight": 1.0571428571428572,
+   "direct": true,
+   "shared": 2
+  },
+  {
+   "i": 26,
+   "j": 39,
+   "probability": 0.0194957923444408,
+   "weight": 0.14920941939059815,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 26,
+   "j": 53,
+   "probability": 0.020796912346704974,
+   "weight": 0.1591674327231873,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 26,
+   "j": 64,
+   "probability": 0.015554833398130094,
+   "weight": 0.11904761904761904,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 26,
+   "j": 73,
+   "probability": 0.013864608231136649,
+   "weight": 0.1061116218154582,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 26,
+   "j": 74,
+   "probability": 0.14715899280835995,
+   "weight": 1.1262690680690264,
+   "direct": true,
+   "shared": 5
+  },
+  {
+   "i": 27,
+   "j": 56,
+   "probability": 0.7120222213762017,
+   "weight": 0.1682316462276133,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 27,
+   "j": 64,
+   "probability": 0.28797777862379825,
+   "weight": 0.06804138174397717,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 28,
+   "j": 2,
+   "probability": 0.023459726565932853,
+   "weight": 0.031814238148788886,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 28,
+   "j": 25,
+   "probability": 0.041646896692938966,
+   "weight": 0.0564782494724905,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 28,
+   "j": 26,
+   "probability": 0.036250820160786706,
+   "weight": 0.049160514400834666,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 28,
+   "j": 53,
+   "probability": 0.04712125816266943,
+   "weight": 0.06390214842634574,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 28,
+   "j": 58,
+   "probability": 0.03421641715321496,
+   "weight": 0.046401616866730944,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 28,
+   "j": 62,
+   "probability": 0.026748203710022032,
+   "weight": 0.03627381250550058,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 28,
+   "j": 75,
+   "probability": 0.7373970879395685,
+   "weight": 1.0,
+   "direct": true,
+   "shared": 0
+  },
+  {
+   "i": 28,
+   "j": 80,
+   "probability": 0.023459726565932853,
+   "weight": 0.031814238148788886,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 28,
+   "j": 87,
+   "probability": 0.02969986304893366,
+   "weight": 0.040276621015579106,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 29,
+   "j": 0,
+   "probability": 0.020290905383585932,
+   "weight": 0.2251886745555225,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 29,
+   "j": 1,
+   "probability": 0.023939828969096792,
+   "weight": 0.2656844656620286,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 29,
+   "j": 2,
+   "probability": 0.1143510500305978,
+   "weight": 1.269069117598525,
+   "direct": true,
+   "shared": 8
+  },
+  {
+   "i": 29,
+   "j": 3,
+   "probability": 0.029440594686699233,
+   "weight": 0.32673201960653564,
+   "direct": false,
+   "shared": 7
+  },
+  {
+   "i": 29,
+   "j": 7,
+   "probability": 0.015040936391311417,
+   "weight": 0.16692446522239718,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 29,
+   "j": 10,
+   "probability": 0.03059556348144324,
+   "weight": 0.33954987505086615,
+   "direct": false,
+   "shared": 7
+  },
+  {
+   "i": 29,
+   "j": 14,
+   "probability": 0.02355053751327419,
+   "weight": 0.2613641051214193,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 29,
+   "j": 17,
+   "probability": 0.11039714817592942,
+   "weight": 1.2251886745555225,
+   "direct": true,
+   "shared": 5
+  },
+  {
+   "i": 29,
+   "j": 18,
+   "probability": 0.014733946207981732,
+   "weight": 0.16351748504193214,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 29,
+   "j": 20,
+   "probability": 0.028910090069210134,
+   "weight": 0.320844473959874,
+   "direct": false,
+   "shared": 7
+  },
+  {
+   "i": 29,
+   "j": 22,
+   "probability": 0.019333155982994257,
+   "weight": 0.21455956195564546,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 29,
+   "j": 23,
+   "probability": 0.030717155867134166,
+   "weight": 0.3408993085853566,
+   "direct": false,
+   "shared": 9
+  },
+  {
+   "i": 29,
+   "j": 24,
+   "probability": 0.017963855901378716,
+   "weight": 0.19936305570722498,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 29,
+   "j": 25,
+   "probability": 0.005380076466119533,
+   "weight": 0.059708143402653215,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 29,
+   "j": 26,
+   "probability": 0.0218539739153166,
+   "weight": 0.24253562503633297,
+   "direct": false,
+   "shared": 7
+  },
+  {
+   "i": 29,
+   "j": 32,
+   "probability": 0.023939828969096792,
+   "weight": 0.2656844656620286,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 29,
+   "j": 34,
+   "probability": 0.006375459438705731,
+   "weight": 0.0707549137677225,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 29,
+   "j": 35,
+   "probability": 0.09010624279234349,
+   "weight": 1.0,
+   "direct": true,
+   "shared": 1
+  },
+  {
+   "i": 29,
+   "j": 39,
+   "probability": 0.026630019867466947,
+   "weight": 0.29554023164452436,
+   "direct": false,
+   "shared": 7
+  },
+  {
+   "i": 29,
+   "j": 53,
+   "probability": 0.036523629690454675,
+   "weight": 0.40533961419994047,
+   "direct": false,
+   "shared": 9
+  },
+  {
+   "i": 29,
+   "j": 67,
+   "probability": 0.09010624279234349,
+   "weight": 1.0,
+   "direct": true,
+   "shared": 0
+  },
+  {
+   "i": 29,
+   "j": 73,
+   "probability": 0.11039714817592942,
+   "weight": 1.2251886745555225,
+   "direct": true,
+   "shared": 5
+  },
+  {
+   "i": 29,
+   "j": 74,
+   "probability": 0.10942260923158634,
+   "weight": 1.214373231428136,
+   "direct": true,
+   "shared": 5
+  },
+  {
+   "i": 30,
+   "j": 8,
+   "probability": 0.13827742028995557,
+   "weight": 0.0834057656228299,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 30,
+   "j": 33,
+   "probability": 0.28942466216930485,
+   "weight": 0.1745743121887939,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 30,
+   "j": 37,
+   "probability": 0.13263104223778616,
+   "weight": 0.08,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 30,
+   "j": 66,
+   "probability": 0.17584558005408374,
+   "weight": 0.10606601717798213,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 30,
+   "j": 77,
+   "probability": 0.12314483120560275,
+   "weight": 0.07427813527082075,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 30,
+   "j": 84,
+   "probability": 0.14067646404326697,
+   "weight": 0.0848528137423857,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 32,
+   "j": 0,
+   "probability": 0.010472449424387355,
+   "weight": 0.10170952554312156,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 32,
+   "j": 1,
+   "probability": 0.017160715558130254,
+   "weight": 0.16666666666666666,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 32,
+   "j": 2,
+   "probability": 0.11339189267660771,
+   "weight": 1.1012739367083666,
+   "direct": true,
+   "shared": 4
+  },
+  {
+   "i": 32,
+   "j": 3,
+   "probability": 0.12467107232557322,
+   "weight": 1.210818510677892,
+   "direct": true,
+   "shared": 6
+  },
+  {
+   "i": 32,
+   "j": 7,
+   "probability": 0.008625399336725953,
+   "weight": 0.0837707816583391,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 32,
+   "j": 10,
+   "probability": 0.011279173216941355,
+   "weight": 0.10954451150103321,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 32,
+   "j": 14,
+   "probability": 0.12322228647119214,
+   "weight": 1.1967477507351858,
+   "direct": true,
+   "shared": 6
+  },
+  {
+   "i": 32,
+   "j": 17,
+   "probability": 0.11343674277316887,
+   "weight": 1.1017095255431215,
+   "direct": true,
+   "shared": 3
+  },
+  {
+   "i": 32,
+   "j": 18,
+   "probability": 0.017743639740308872,
+   "weight": 0.1723280873710658,
+   "direct": false,
+   "shared": 7
+  },
+  {
+   "i": 32,
+   "j": 20,
+   "probability": 0.010657816902302575,
+   "weight": 0.10350983390135314,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 32,
+   "j": 22,
+   "probability": 0.008315116814578787,
+   "weight": 0.08075728530872482,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 32,
+   "j": 23,
+   "probability": 0.011743406081886282,
+   "weight": 0.11405318970244022,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 32,
+   "j": 24,
+   "probability": 0.015452372120890564,
+   "weight": 0.15007505629691603,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 32,
+   "j": 26,
+   "probability": 0.013427587163025424,
+   "weight": 0.13041013273932528,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 32,
+   "j": 29,
+   "probability": 0.02735601326063938,
+   "weight": 0.2656844656620286,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 32,
+   "j": 34,
+   "probability": 0.10296429334878152,
+   "weight": 1.0,
+   "direct": true,
+   "shared": 1
+  },
+  {
+   "i": 32,
+   "j": 35,
+   "probability": 0.10296429334878152,
+   "weight": 1.0,
+   "direct": true,
+   "shared": 1
+  },
+  {
+   "i": 32,
+   "j": 39,
+   "probability": 0.013089680231489592,
+   "weight": 0.12712834523274563,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 32,
+   "j": 42,
+   "probability": 0.0068642862232521015,
+   "weight": 0.06666666666666667,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 32,
+   "j": 53,
+   "probability": 0.010472449424387355,
+   "weight": 0.10170952554312156,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 32,
+   "j": 56,
+   "probability": 0.005164378646513379,
+   "weight": 0.05015698625755192,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 32,
+   "j": 67,
+   "probability": 0.10296429334878152,
+   "weight": 1.0,
+   "direct": true,
+   "shared": 1
+  },
+  {
+   "i": 32,
+   "j": 73,
+   "probability": 0.006981632949591571,
+   "weight": 0.06780635036208105,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 32,
+   "j": 74,
+   "probability": 0.009969474834846148,
+   "weight": 0.09682458365518543,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 32,
+   "j": 77,
+   "probability": 0.006981632949591571,
+   "weight": 0.06780635036208105,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 32,
+   "j": 81,
+   "probability": 0.004627900827624895,
+   "weight": 0.044946657497549475,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 33,
+   "j": 7,
+   "probability": 0.021949160286210554,
+   "weight": 0.10012523486435178,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 33,
+   "j": 8,
+   "probability": 0.06982305339821115,
+   "weight": 0.31851102863530306,
+   "direct": false,
+   "shared": 7
+  },
+  {
+   "i": 33,
+   "j": 30,
+   "probability": 0.25748673529929766,
+   "weight": 1.174574312188794,
+   "direct": true,
+   "shared": 4
+  },
+  {
+   "i": 33,
+   "j": 37,
+   "probability": 0.2861889867742481,
+   "weight": 1.3055050463303894,
+   "direct": true,
+   "shared": 7
+  },
+  {
+   "i": 33,
+   "j": 39,
+   "probability": 0.016654735524701137,
+   "weight": 0.07597371763975863,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 33,
+   "j": 42,
+   "probability": 0.04366908495560076,
+   "weight": 0.19920476822239894,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 33,
+   "j": 52,
+   "probability": 0.052194539682388186,
+   "weight": 0.23809523809523808,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 33,
+   "j": 57,
+   "probability": 0.03382592775543172,
+   "weight": 0.1543033499620919,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 33,
+   "j": 66,
+   "probability": 0.12684722908286897,
+   "weight": 0.5786375623578447,
+   "direct": false,
+   "shared": 15
+  },
+  {
+   "i": 33,
+   "j": 77,
+   "probability": 0.07106499058778273,
+   "weight": 0.3241763593892431,
+   "direct": false,
+   "shared": 8
+  },
+  {
+   "i": 33,
+   "j": 84,
+   "probability": 0.020295556653259036,
+   "weight": 0.09258200997725516,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 34,
+   "j": 0,
+   "probability": 0.023918187782699475,
+   "weight": 0.08125934677318297,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 34,
+   "j": 1,
+   "probability": 0.02351617280188662,
+   "weight": 0.07989354619369612,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 34,
+   "j": 2,
+   "probability": 0.017861815469709594,
+   "weight": 0.06068350455470512,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 34,
+   "j": 3,
+   "probability": 0.03305096351291791,
+   "weight": 0.11228692280886919,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 34,
+   "j": 10,
+   "probability": 0.017173784413043687,
+   "weight": 0.05834599659915782,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 34,
+   "j": 14,
+   "probability": 0.030845027364474305,
+   "weight": 0.10479250341244921,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 34,
+   "j": 17,
+   "probability": 0.023918187782699475,
+   "weight": 0.08125934677318297,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 34,
+   "j": 18,
+   "probability": 0.011578563089247425,
+   "weight": 0.039336862882432995,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 34,
+   "j": 20,
+   "probability": 0.32679923717019743,
+   "weight": 1.1102635692839942,
+   "direct": true,
+   "shared": 4
+  },
+  {
+   "i": 34,
+   "j": 22,
+   "probability": 0.012660681842208218,
+   "weight": 0.043013239361934026,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 34,
+   "j": 23,
+   "probability": 0.03352618147061174,
+   "weight": 0.11390142225037865,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 34,
+   "j": 24,
+   "probability": 0.01411676382852456,
+   "weight": 0.04796011377111683,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 34,
+   "j": 25,
+   "probability": 0.01056973364579586,
+   "weight": 0.035909478570327065,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 34,
+   "j": 26,
+   "probability": 0.01226698886645978,
+   "weight": 0.04167571185654131,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 34,
+   "j": 29,
+   "probability": 0.020826272684283918,
+   "weight": 0.0707549137677225,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 34,
+   "j": 35,
+   "probability": 0.2943438352939468,
+   "weight": 1.0,
+   "direct": true,
+   "shared": 1
+  },
+  {
+   "i": 34,
+   "j": 39,
+   "probability": 0.022421791008833594,
+   "weight": 0.07617550741785384,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 34,
+   "j": 53,
+   "probability": 0.023918187782699475,
+   "weight": 0.08125934677318297,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 34,
+   "j": 73,
+   "probability": 0.023918187782699475,
+   "weight": 0.08125934677318297,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 34,
+   "j": 74,
+   "probability": 0.02276943640706067,
+   "weight": 0.0773565934694095,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 35,
+   "j": 1,
+   "probability": 0.023557671727486757,
+   "weight": 0.07302967433402215,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 35,
+   "j": 2,
+   "probability": 0.06262667658255679,
+   "weight": 0.1941450686788302,
+   "direct": false,
+   "shared": 7
+  },
+  {
+   "i": 35,
+   "j": 4,
+   "probability": 0.01755885179142843,
+   "weight": 0.05443310539518173,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 35,
+   "j": 10,
+   "probability": 0.025806136414892385,
+   "weight": 0.08,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 35,
+   "j": 17,
+   "probability": 0.08386138650061506,
+   "weight": 0.25997347344787264,
+   "direct": false,
+   "shared": 7
+  },
+  {
+   "i": 35,
+   "j": 18,
+   "probability": 0.04349623405407027,
+   "weight": 0.13483997249264842,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 35,
+   "j": 20,
+   "probability": 0.04876901375229514,
+   "weight": 0.15118578920369088,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 35,
+   "j": 23,
+   "probability": 0.020151207018621446,
+   "weight": 0.062469504755442426,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 35,
+   "j": 24,
+   "probability": 0.021212513464361055,
+   "weight": 0.06575959492214291,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 35,
+   "j": 25,
+   "probability": 0.03970644759656444,
+   "weight": 0.12309149097933272,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 35,
+   "j": 26,
+   "probability": 0.018432954582065987,
+   "weight": 0.05714285714285714,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 35,
+   "j": 39,
+   "probability": 0.02246135868188721,
+   "weight": 0.06963106238227913,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 35,
+   "j": 42,
+   "probability": 0.023557671727486757,
+   "weight": 0.07302967433402215,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 35,
+   "j": 47,
+   "probability": 0.040357135602211686,
+   "weight": 0.12510864843424485,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 35,
+   "j": 53,
+   "probability": 0.05990099035758217,
+   "weight": 0.18569533817705186,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 35,
+   "j": 58,
+   "probability": 0.03479698724325622,
+   "weight": 0.10787197799411874,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 35,
+   "j": 62,
+   "probability": 0.3225767051861548,
+   "weight": 1.0,
+   "direct": true,
+   "shared": 0
+  },
+  {
+   "i": 35,
+   "j": 73,
+   "probability": 0.023960396143032872,
+   "weight": 0.07427813527082075,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 35,
+   "j": 74,
+   "probability": 0.03421442635349157,
+   "weight": 0.10606601717798213,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 35,
+   "j": 80,
+   "probability": 0.017893336166444795,
+   "weight": 0.05547001962252291,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 35,
+   "j": 87,
+   "probability": 0.015101899053494223,
+   "weight": 0.046816458878452226,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 37,
+   "j": 8,
+   "probability": 0.11225345101465309,
+   "weight": 0.3336230624913196,
+   "direct": false,
+   "shared": 8
+  },
+  {
+   "i": 37,
+   "j": 30,
+   "probability": 0.36338533130928163,
+   "weight": 1.08,
+   "direct": true,
+   "shared": 2
+  },
+  {
+   "i": 37,
+   "j": 33,
+   "probability": 0.10279264118280183,
+   "weight": 0.3055050463303894,
+   "direct": false,
+   "shared": 7
+  },
+  {
+   "i": 37,
+   "j": 39,
+   "probability": 0.04685723458000326,
+   "weight": 0.13926212476455826,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 37,
+   "j": 42,
+   "probability": 0.0737164233424377,
+   "weight": 0.21908902300206642,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 37,
+   "j": 52,
+   "probability": 0.05873865210445818,
+   "weight": 0.1745743121887939,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 37,
+   "j": 57,
+   "probability": 0.04758374665787283,
+   "weight": 0.1414213562373095,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 37,
+   "j": 66,
+   "probability": 0.07137561998680923,
+   "weight": 0.21213203435596426,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 37,
+   "j": 77,
+   "probability": 0.06248052035746026,
+   "weight": 0.18569533817705186,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 37,
+   "j": 84,
+   "probability": 0.038066997326298264,
+   "weight": 0.1131370849898476,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 37,
+   "j": 96,
+   "probability": 0.02274938213792378,
+   "weight": 0.06761234037828133,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 39,
+   "j": 0,
+   "probability": 0.015478414790332557,
+   "weight": 0.1293016367670472,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 39,
+   "j": 1,
+   "probability": 0.019022818545852676,
+   "weight": 0.15891043154093204,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 39,
+   "j": 2,
+   "probability": 0.01733864149284685,
+   "weight": 0.14484136487558028,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 39,
+   "j": 3,
+   "probability": 0.03208289819785955,
+   "weight": 0.2680100840691232,
+   "direct": false,
+   "shared": 8
+  },
+  {
+   "i": 39,
+   "j": 7,
+   "probability": 0.00956133827358497,
+   "weight": 0.07987230638308716,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 39,
+   "j": 8,
+   "probability": 0.008690235905279722,
+   "weight": 0.07259540086406277,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 39,
+   "j": 10,
+   "probability": 0.02083845364978227,
+   "weight": 0.17407765595569785,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 39,
+   "j": 14,
+   "probability": 0.01871348380770047,
+   "weight": 0.1563263498701806,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 39,
+   "j": 17,
+   "probability": 0.13518621723848584,
+   "weight": 1.1293016367670472,
+   "direct": true,
+   "shared": 4
+  },
+  {
+   "i": 39,
+   "j": 18,
+   "probability": 0.01966899561848179,
+   "weight": 0.16430838438455708,
+   "direct": false,
+   "shared": 7
+  },
+  {
+   "i": 39,
+   "j": 20,
+   "probability": 0.019690487880167907,
+   "weight": 0.16448792373994225,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 39,
+   "j": 22,
+   "probability": 0.015362311846835267,
+   "weight": 0.12833175058483634,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 39,
+   "j": 23,
+   "probability": 0.02278093788899495,
+   "weight": 0.1903045367394629,
+   "direct": false,
+   "shared": 7
+  },
+  {
+   "i": 39,
+   "j": 24,
+   "probability": 0.01712910338516916,
+   "weight": 0.14309095175803563,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 39,
+   "j": 25,
+   "probability": 0.005130072658910834,
+   "weight": 0.04285495643554833,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 39,
+   "j": 26,
+   "probability": 0.017861531699813374,
+   "weight": 0.14920941939059815,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 39,
+   "j": 29,
+   "probability": 0.03537847166518418,
+   "weight": 0.29554023164452436,
+   "direct": false,
+   "shared": 7
+  },
+  {
+   "i": 39,
+   "j": 32,
+   "probability": 0.01521825483668214,
+   "weight": 0.12712834523274563,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 39,
+   "j": 33,
+   "probability": 0.009094646782472003,
+   "weight": 0.07597371763975863,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 39,
+   "j": 34,
+   "probability": 0.009118802593364282,
+   "weight": 0.07617550741785384,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 39,
+   "j": 35,
+   "probability": 0.12804318390806618,
+   "weight": 1.0696310623822791,
+   "direct": true,
+   "shared": 2
+  },
+  {
+   "i": 39,
+   "j": 37,
+   "probability": 0.016670762919825815,
+   "weight": 0.13926212476455826,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 39,
+   "j": 42,
+   "probability": 0.019022818545852676,
+   "weight": 0.15891043154093204,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 39,
+   "j": 52,
+   "probability": 0.009094646782472003,
+   "weight": 0.07597371763975863,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 39,
+   "j": 53,
+   "probability": 0.030956829580665115,
+   "weight": 0.2586032735340944,
+   "direct": false,
+   "shared": 8
+  },
+  {
+   "i": 39,
+   "j": 56,
+   "probability": 0.005724763490305419,
+   "weight": 0.047822809985881044,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 39,
+   "j": 64,
+   "probability": 0.017365378041485226,
+   "weight": 0.14506471329641488,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 39,
+   "j": 66,
+   "probability": 0.007367505942601301,
+   "weight": 0.06154574548966636,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 39,
+   "j": 71,
+   "probability": 0.00956133827358497,
+   "weight": 0.07987230638308716,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 39,
+   "j": 73,
+   "probability": 0.13518621723848584,
+   "weight": 1.1293016367670472,
+   "direct": true,
+   "shared": 4
+  },
+  {
+   "i": 39,
+   "j": 74,
+   "probability": 0.1344428143333559,
+   "weight": 1.1230914909793328,
+   "direct": true,
+   "shared": 4
+  },
+  {
+   "i": 39,
+   "j": 77,
+   "probability": 0.023217622185498832,
+   "weight": 0.19395245515057077,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 40,
+   "j": 57,
+   "probability": 1.0,
+   "weight": 0.051031036307982884,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 42,
+   "j": 8,
+   "probability": 0.07318834135378843,
+   "weight": 0.22841609628806428,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 42,
+   "j": 18,
+   "probability": 0.015776229794560104,
+   "weight": 0.04923659639173309,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 42,
+   "j": 30,
+   "probability": 0.32041674182842095,
+   "weight": 1.0,
+   "direct": true,
+   "shared": 1
+  },
+  {
+   "i": 42,
+   "j": 32,
+   "probability": 0.02136111612189473,
+   "weight": 0.06666666666666667,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 42,
+   "j": 33,
+   "probability": 0.06382854279050684,
+   "weight": 0.19920476822239894,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 42,
+   "j": 35,
+   "probability": 0.023399930306898034,
+   "weight": 0.07302967433402215,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 42,
+   "j": 37,
+   "probability": 0.0701997909206941,
+   "weight": 0.21908902300206642,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 42,
+   "j": 39,
+   "probability": 0.05091756271689379,
+   "weight": 0.15891043154093204,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 42,
+   "j": 52,
+   "probability": 0.05106283423240547,
+   "weight": 0.15936381457791915,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 42,
+   "j": 57,
+   "probability": 0.05170702937281316,
+   "weight": 0.1613743060919757,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 42,
+   "j": 66,
+   "probability": 0.07238984112193841,
+   "weight": 0.22592402852876597,
+   "direct": false,
+   "shared": 7
+  },
+  {
+   "i": 42,
+   "j": 71,
+   "probability": 0.026841560919385058,
+   "weight": 0.0837707816583391,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 42,
+   "j": 77,
+   "probability": 0.09776830436232471,
+   "weight": 0.3051285766293647,
+   "direct": false,
+   "shared": 9
+  },
+  {
+   "i": 42,
+   "j": 84,
+   "probability": 0.041365623498250535,
+   "weight": 0.12909944487358058,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 42,
+   "j": 96,
+   "probability": 0.01977655065922564,
+   "weight": 0.06172133998483677,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 47,
+   "j": 2,
+   "probability": 0.05361265279212454,
+   "weight": 0.08674723979493604,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 47,
+   "j": 4,
+   "probability": 0.05261045876327866,
+   "weight": 0.08512565307587487,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 47,
+   "j": 10,
+   "probability": 0.05154751164150737,
+   "weight": 0.0834057656228299,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 47,
+   "j": 17,
+   "probability": 0.047860663032276145,
+   "weight": 0.07744030926623663,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 47,
+   "j": 18,
+   "probability": 0.03475332525902664,
+   "weight": 0.05623215571155333,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 47,
+   "j": 20,
+   "probability": 0.04870782018129834,
+   "weight": 0.07881104062391006,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 47,
+   "j": 22,
+   "probability": 0.03800132975670589,
+   "weight": 0.061487546190134565,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 47,
+   "j": 25,
+   "probability": 0.0475879504817074,
+   "weight": 0.07699905035090181,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 47,
+   "j": 35,
+   "probability": 0.07732126746226105,
+   "weight": 0.12510864843424485,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 47,
+   "j": 53,
+   "probability": 0.11965165758069038,
+   "weight": 0.1936007731655916,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 47,
+   "j": 58,
+   "probability": 0.06950665051805328,
+   "weight": 0.11246431142310666,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 47,
+   "j": 62,
+   "probability": 0.10187971531325513,
+   "weight": 0.16484511834894675,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 47,
+   "j": 63,
+   "probability": 0.05054649379561487,
+   "weight": 0.08178608201095307,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 47,
+   "j": 70,
+   "probability": 0.038855398861672025,
+   "weight": 0.06286946134619315,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 47,
+   "j": 80,
+   "probability": 0.10722530558424909,
+   "weight": 0.17349447958987207,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 47,
+   "j": 87,
+   "probability": 0.060331798976279175,
+   "weight": 0.09761906491267601,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 52,
+   "j": 4,
+   "probability": 0.012026831119973871,
+   "weight": 0.059391387091649865,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 52,
+   "j": 8,
+   "probability": 0.05528476009013568,
+   "weight": 0.273009453115974,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 52,
+   "j": 30,
+   "probability": 0.20250126674789826,
+   "weight": 1.0,
+   "direct": true,
+   "shared": 1
+  },
+  {
+   "i": 52,
+   "j": 33,
+   "probability": 0.2507158540688264,
+   "weight": 1.2380952380952381,
+   "direct": true,
+   "shared": 5
+  },
+  {
+   "i": 52,
+   "j": 37,
+   "probability": 0.23785278610777208,
+   "weight": 1.174574312188794,
+   "direct": true,
+   "shared": 4
+  },
+  {
+   "i": 52,
+   "j": 39,
+   "probability": 0.015384774061598265,
+   "weight": 0.07597371763975863,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 52,
+   "j": 42,
+   "probability": 0.032271374325805804,
+   "weight": 0.15936381457791915,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 52,
+   "j": 57,
+   "probability": 0.015623311915383936,
+   "weight": 0.07715167498104596,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 52,
+   "j": 64,
+   "probability": 0.014729799733280759,
+   "weight": 0.07273929674533079,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 52,
+   "j": 66,
+   "probability": 0.0468699357461518,
+   "weight": 0.23145502494313785,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 52,
+   "j": 71,
+   "probability": 0.04055097378692413,
+   "weight": 0.20025046972870356,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 52,
+   "j": 77,
+   "probability": 0.05744035799778819,
+   "weight": 0.2836543144655877,
+   "direct": false,
+   "shared": 7
+  },
+  {
+   "i": 52,
+   "j": 84,
+   "probability": 0.018747974298460725,
+   "weight": 0.09258200997725516,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 53,
+   "j": 0,
+   "probability": 0.03252915107882158,
+   "weight": 0.3103448275862069,
+   "direct": false,
+   "shared": 9
+  },
+  {
+   "i": 53,
+   "j": 1,
+   "probability": 0.03198240371795882,
+   "weight": 0.3051285766293647,
+   "direct": false,
+   "shared": 9
+  },
+  {
+   "i": 53,
+   "j": 2,
+   "probability": 0.02969068602421159,
+   "weight": 0.2832644114435326,
+   "direct": false,
+   "shared": 11
+  },
+  {
+   "i": 53,
+   "j": 3,
+   "probability": 0.026220766132241148,
+   "weight": 0.25015959146215216,
+   "direct": false,
+   "shared": 7
+  },
+  {
+   "i": 53,
+   "j": 4,
+   "probability": 0.005297394725718364,
+   "weight": 0.050539869571926896,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 53,
+   "j": 7,
+   "probability": 0.008930636529219934,
+   "weight": 0.08520286456846099,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 53,
+   "j": 10,
+   "probability": 0.03503496791912627,
+   "weight": 0.33425160871869336,
+   "direct": false,
+   "shared": 9
+  },
+  {
+   "i": 53,
+   "j": 14,
+   "probability": 0.031462329973065216,
+   "weight": 0.30016680568428156,
+   "direct": false,
+   "shared": 9
+  },
+  {
+   "i": 53,
+   "j": 17,
+   "probability": 0.12650225419541725,
+   "weight": 1.206896551724138,
+   "direct": true,
+   "shared": 6
+  },
+  {
+   "i": 53,
+   "j": 18,
+   "probability": 0.023620570552479028,
+   "weight": 0.22535238862626045,
+   "direct": false,
+   "shared": 9
+  },
+  {
+   "i": 53,
+   "j": 20,
+   "probability": 0.022069955310746237,
+   "weight": 0.21055872190307892,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 53,
+   "j": 22,
+   "probability": 0.02008853857041128,
+   "weight": 0.19165498736768774,
+   "direct": false,
+   "shared": 7
+  },
+  {
+   "i": 53,
+   "j": 23,
+   "probability": 0.02127822175724225,
+   "weight": 0.20300517669800955,
+   "direct": false,
+   "shared": 7
+  },
+  {
+   "i": 53,
+   "j": 24,
+   "probability": 0.02239888484625571,
+   "weight": 0.21369687880543226,
+   "direct": false,
+   "shared": 7
+  },
+  {
+   "i": 53,
+   "j": 25,
+   "probability": 0.016770858368360224,
+   "weight": 0.16000261230887305,
+   "direct": false,
+   "shared": 7
+  },
+  {
+   "i": 53,
+   "j": 26,
+   "probability": 0.016683318056726796,
+   "weight": 0.1591674327231873,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 53,
+   "j": 28,
+   "probability": 0.0066979773969149505,
+   "weight": 0.06390214842634574,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 53,
+   "j": 29,
+   "probability": 0.04248613921196582,
+   "weight": 0.40533961419994047,
+   "direct": false,
+   "shared": 9
+  },
+  {
+   "i": 53,
+   "j": 32,
+   "probability": 0.010660801239319605,
+   "weight": 0.10170952554312156,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 53,
+   "j": 34,
+   "probability": 0.008517292162753936,
+   "weight": 0.08125934677318297,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 53,
+   "j": 35,
+   "probability": 0.12428002454238413,
+   "weight": 1.1856953381770519,
+   "direct": true,
+   "shared": 5
+  },
+  {
+   "i": 53,
+   "j": 39,
+   "probability": 0.02710580040819811,
+   "weight": 0.2586032735340944,
+   "direct": false,
+   "shared": 8
+  },
+  {
+   "i": 53,
+   "j": 47,
+   "probability": 0.020292488353236188,
+   "weight": 0.1936007731655916,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 53,
+   "j": 58,
+   "probability": 0.007873523517493009,
+   "weight": 0.07511746287542015,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 53,
+   "j": 62,
+   "probability": 0.00615501646529827,
+   "weight": 0.058722021951470346,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 53,
+   "j": 63,
+   "probability": 0.007634358336654788,
+   "weight": 0.07283570407292297,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 53,
+   "j": 72,
+   "probability": 0.008116995341294474,
+   "weight": 0.07744030926623663,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 53,
+   "j": 73,
+   "probability": 0.11927355395567912,
+   "weight": 1.1379310344827587,
+   "direct": true,
+   "shared": 4
+  },
+  {
+   "i": 53,
+   "j": 74,
+   "probability": 0.11857918869524028,
+   "weight": 1.1313064328597227,
+   "direct": true,
+   "shared": 4
+  },
+  {
+   "i": 53,
+   "j": 80,
+   "probability": 0.008097459824784978,
+   "weight": 0.0772539303936907,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 53,
+   "j": 87,
+   "probability": 0.013668442790780565,
+   "weight": 0.13040397245529342,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 56,
+   "j": 27,
+   "probability": 0.5023463822709242,
+   "weight": 0.1682316462276133,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 56,
+   "j": 32,
+   "probability": 0.14977075453451758,
+   "weight": 0.05015698625755192,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 56,
+   "j": 39,
+   "probability": 0.14280081141174716,
+   "weight": 0.047822809985881044,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 56,
+   "j": 64,
+   "probability": 0.20508205178281103,
+   "weight": 0.06868028197434452,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 57,
+   "j": 8,
+   "probability": 0.14931534041945443,
+   "weight": 0.14744195615489714,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 57,
+   "j": 33,
+   "probability": 0.15626391448067287,
+   "weight": 0.1543033499620919,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 57,
+   "j": 37,
+   "probability": 0.1432182432995579,
+   "weight": 0.1414213562373095,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 57,
+   "j": 40,
+   "probability": 0.051679432076165675,
+   "weight": 0.051031036307982884,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 57,
+   "j": 42,
+   "probability": 0.16342471354464785,
+   "weight": 0.1613743060919757,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 57,
+   "j": 52,
+   "probability": 0.07813195724033643,
+   "weight": 0.07715167498104596,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 57,
+   "j": 66,
+   "probability": 0.1582352984792847,
+   "weight": 0.15625,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 57,
+   "j": 77,
+   "probability": 0.0997311004598801,
+   "weight": 0.09847982464479191,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 58,
+   "j": 0,
+   "probability": 0.02117909248183325,
+   "weight": 0.05007830858361344,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 58,
+   "j": 1,
+   "probability": 0.020823115995024476,
+   "weight": 0.04923659639173309,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 58,
+   "j": 2,
+   "probability": 0.0316325839702663,
+   "weight": 0.07479575920067658,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 58,
+   "j": 4,
+   "probability": 0.02328095143411895,
+   "weight": 0.05504818825631803,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 58,
+   "j": 14,
+   "probability": 0.02048450617659469,
+   "weight": 0.04843594796964828,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 58,
+   "j": 17,
+   "probability": 0.02117909248183325,
+   "weight": 0.05007830858361344,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 58,
+   "j": 20,
+   "probability": 0.04310794555907187,
+   "weight": 0.10192943828752511,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 58,
+   "j": 23,
+   "probability": 0.017812070990823325,
+   "weight": 0.042116931514266126,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 58,
+   "j": 28,
+   "probability": 0.019624147913986468,
+   "weight": 0.046401616866730944,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 58,
+   "j": 35,
+   "probability": 0.045621161392086156,
+   "weight": 0.10787197799411874,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 58,
+   "j": 47,
+   "probability": 0.470482833800791,
+   "weight": 1.1124643114231068,
+   "direct": true,
+   "shared": 4
+  },
+  {
+   "i": 58,
+   "j": 53,
+   "probability": 0.031768638722749876,
+   "weight": 0.07511746287542015,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 58,
+   "j": 62,
+   "probability": 0.018033347437641276,
+   "weight": 0.04264014327112208,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 58,
+   "j": 63,
+   "probability": 0.02236761463182818,
+   "weight": 0.05288858853479451,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 58,
+   "j": 67,
+   "probability": 0.015240960313920115,
+   "weight": 0.036037498507822355,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 58,
+   "j": 70,
+   "probability": 0.06877648856263528,
+   "weight": 0.16262312563634834,
+   "direct": false,
+   "shared": 8
+  },
+  {
+   "i": 58,
+   "j": 72,
+   "probability": 0.03567251151102782,
+   "weight": 0.08434823356733,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 58,
+   "j": 80,
+   "probability": 0.039540729962832866,
+   "weight": 0.09349469900084571,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 58,
+   "j": 87,
+   "probability": 0.033372206660934906,
+   "weight": 0.0789091253421713,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 61,
+   "j": 62,
+   "probability": 1.0,
+   "weight": 0.06741998624632421,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 62,
+   "j": 28,
+   "probability": 0.045276956886884386,
+   "weight": 0.03627381250550058,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 62,
+   "j": 47,
+   "probability": 0.20575960454575373,
+   "weight": 0.16484511834894675,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 62,
+   "j": 53,
+   "probability": 0.0732968020883999,
+   "weight": 0.058722021951470346,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 62,
+   "j": 58,
+   "probability": 0.05322340816103651,
+   "weight": 0.04264014327112208,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 62,
+   "j": 61,
+   "probability": 0.0841535973128346,
+   "weight": 0.06741998624632421,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 62,
+   "j": 63,
+   "probability": 0.1935251267570833,
+   "weight": 0.15504341823651058,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 62,
+   "j": 67,
+   "probability": 0.07911908780261367,
+   "weight": 0.06338656910463875,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 62,
+   "j": 70,
+   "probability": 0.05950557932114737,
+   "weight": 0.04767312946227962,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 62,
+   "j": 80,
+   "probability": 0.1368429294599198,
+   "weight": 0.10963225241337866,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 62,
+   "j": 87,
+   "probability": 0.06929690766432677,
+   "weight": 0.0555174907648204,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 63,
+   "j": 47,
+   "probability": 0.19907318449273692,
+   "weight": 0.08178608201095307,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 63,
+   "j": 53,
+   "probability": 0.17728732319791948,
+   "weight": 0.07283570407292297,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 63,
+   "j": 58,
+   "probability": 0.1287346145464892,
+   "weight": 0.05288858853479451,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 63,
+   "j": 62,
+   "probability": 0.3773867905647797,
+   "weight": 0.15504341823651058,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 63,
+   "j": 81,
+   "probability": 0.11751808719807472,
+   "weight": 0.04828045495852676,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 64,
+   "j": 16,
+   "probability": 0.16633873978478755,
+   "weight": 0.0944911182523068,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 64,
+   "j": 26,
+   "probability": 0.2095671137459207,
+   "weight": 0.11904761904761904,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 64,
+   "j": 27,
+   "probability": 0.11977758229390528,
+   "weight": 0.06804138174397717,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 64,
+   "j": 39,
+   "probability": 0.25536666348403686,
+   "weight": 0.14506471329641488,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 64,
+   "j": 52,
+   "probability": 0.12804762158854696,
+   "weight": 0.07273929674533079,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 64,
+   "j": 56,
+   "probability": 0.12090227910280267,
+   "weight": 0.06868028197434452,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 66,
+   "j": 8,
+   "probability": 0.055445518285286065,
+   "weight": 0.29488391230979427,
+   "direct": false,
+   "shared": 8
+  },
+  {
+   "i": 66,
+   "j": 30,
+   "probability": 0.207967952879532,
+   "weight": 1.1060660171779821,
+   "direct": true,
+   "shared": 3
+  },
+  {
+   "i": 66,
+   "j": 33,
+   "probability": 0.2968231706638414,
+   "weight": 1.5786375623578448,
+   "direct": true,
+   "shared": 15
+  },
+  {
+   "i": 66,
+   "j": 37,
+   "probability": 0.227911005210956,
+   "weight": 1.2121320343559643,
+   "direct": true,
+   "shared": 6
+  },
+  {
+   "i": 66,
+   "j": 39,
+   "probability": 0.011572132674853684,
+   "weight": 0.06154574548966636,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 66,
+   "j": 42,
+   "probability": 0.04247934299554913,
+   "weight": 0.22592402852876597,
+   "direct": false,
+   "shared": 7
+  },
+  {
+   "i": 66,
+   "j": 52,
+   "probability": 0.04351930804629335,
+   "weight": 0.23145502494313785,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 66,
+   "j": 57,
+   "probability": 0.029378890710641873,
+   "weight": 0.15625,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 66,
+   "j": 71,
+   "probability": 0.015250833287442185,
+   "weight": 0.08111071056538127,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 66,
+   "j": 77,
+   "probability": 0.055549977704496344,
+   "weight": 0.29543947393437575,
+   "direct": false,
+   "shared": 9
+  },
+  {
+   "i": 66,
+   "j": 84,
+   "probability": 0.014101867541108098,
+   "weight": 0.075,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 67,
+   "j": 18,
+   "probability": 0.3259420861064771,
+   "weight": 0.07207499701564471,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 67,
+   "j": 58,
+   "probability": 0.16297104305323856,
+   "weight": 0.036037498507822355,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 67,
+   "j": 62,
+   "probability": 0.2866507307744149,
+   "weight": 0.06338656910463875,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 67,
+   "j": 73,
+   "probability": 0.2244361400658694,
+   "weight": 0.04962916669854651,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 70,
+   "j": 0,
+   "probability": 0.10859657153434332,
+   "weight": 0.05598925109558543,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 70,
+   "j": 1,
+   "probability": 0.2135425781497759,
+   "weight": 0.11009637651263607,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 70,
+   "j": 4,
+   "probability": 0.07958262013891002,
+   "weight": 0.041030496993110906,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 70,
+   "j": 47,
+   "probability": 0.12194140523065176,
+   "weight": 0.06286946134619315,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 70,
+   "j": 58,
+   "probability": 0.3154232919843191,
+   "weight": 0.16262312563634834,
+   "direct": false,
+   "shared": 8
+  },
+  {
+   "i": 70,
+   "j": 62,
+   "probability": 0.09246664873366486,
+   "weight": 0.04767312946227962,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 70,
+   "j": 87,
+   "probability": 0.06844688422833507,
+   "weight": 0.035289233662029275,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 71,
+   "j": 8,
+   "probability": 0.05884380662673756,
+   "weight": 0.09567297464698797,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 71,
+   "j": 33,
+   "probability": 0.6150515006338848,
+   "weight": 1.0,
+   "direct": true,
+   "shared": 1
+  },
+  {
+   "i": 71,
+   "j": 39,
+   "probability": 0.049125581900007174,
+   "weight": 0.07987230638308716,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 71,
+   "j": 42,
+   "probability": 0.05152334496823497,
+   "weight": 0.0837707816583391,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 71,
+   "j": 52,
+   "probability": 0.12316435190927943,
+   "weight": 0.20025046972870356,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 71,
+   "j": 66,
+   "probability": 0.04988726425071845,
+   "weight": 0.08111071056538127,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 71,
+   "j": 77,
+   "probability": 0.05240414971113758,
+   "weight": 0.08520286456846099,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 72,
+   "j": 2,
+   "probability": 0.14226192209470803,
+   "weight": 0.05783149319662402,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 72,
+   "j": 4,
+   "probability": 0.1396025862582915,
+   "weight": 0.05675043538391658,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 72,
+   "j": 25,
+   "probability": 0.12627529046781208,
+   "weight": 0.05133270023393453,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 72,
+   "j": 53,
+   "probability": 0.19049840553773859,
+   "weight": 0.07744030926623663,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 72,
+   "j": 58,
+   "probability": 0.2074914751342133,
+   "weight": 0.08434823356733,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 72,
+   "j": 98,
+   "probability": 0.19387032050723646,
+   "weight": 0.07881104062391006,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 73,
+   "j": 0,
+   "probability": 0.014085824639479909,
+   "weight": 0.06896551724137931,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 73,
+   "j": 1,
+   "probability": 0.02769814245865885,
+   "weight": 0.1356127007241621,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 73,
+   "j": 2,
+   "probability": 0.031557374170847315,
+   "weight": 0.1545078607873814,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 73,
+   "j": 3,
+   "probability": 0.02919640570839271,
+   "weight": 0.14294833797837264,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 73,
+   "j": 10,
+   "probability": 0.03792724356399763,
+   "weight": 0.18569533817705186,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 73,
+   "j": 14,
+   "probability": 0.0408716042121291,
+   "weight": 0.20011120378952102,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 73,
+   "j": 17,
+   "probability": 0.028171649278959817,
+   "weight": 0.13793103448275862,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 73,
+   "j": 18,
+   "probability": 0.025570542394457083,
+   "weight": 0.12519577145903357,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 73,
+   "j": 20,
+   "probability": 0.035837876565897424,
+   "weight": 0.1754656015858991,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 73,
+   "j": 22,
+   "probability": 0.011184133965278087,
+   "weight": 0.054758567819339354,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 73,
+   "j": 23,
+   "probability": 0.029616201527274667,
+   "weight": 0.1450036976414354,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 73,
+   "j": 24,
+   "probability": 0.018705601299614523,
+   "weight": 0.09158437663089954,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 73,
+   "j": 25,
+   "probability": 0.00933704191805754,
+   "weight": 0.045715032088249445,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 73,
+   "j": 26,
+   "probability": 0.021672710607998646,
+   "weight": 0.1061116218154582,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 73,
+   "j": 29,
+   "probability": 0.04599353861849701,
+   "weight": 0.2251886745555225,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 73,
+   "j": 32,
+   "probability": 0.013849071229329424,
+   "weight": 0.06780635036208105,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 73,
+   "j": 34,
+   "probability": 0.016596771180003272,
+   "weight": 0.08125934677318297,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 73,
+   "j": 35,
+   "probability": 0.21941535469805773,
+   "weight": 1.0742781352708208,
+   "direct": true,
+   "shared": 2
+  },
+  {
+   "i": 73,
+   "j": 39,
+   "probability": 0.026409142625926144,
+   "weight": 0.1293016367670472,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 73,
+   "j": 53,
+   "probability": 0.028171649278959817,
+   "weight": 0.13793103448275862,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 73,
+   "j": 67,
+   "probability": 0.21438093948968767,
+   "weight": 1.0496291666985464,
+   "direct": true,
+   "shared": 2
+  },
+  {
+   "i": 73,
+   "j": 74,
+   "probability": 0.07375118056849556,
+   "weight": 0.361092690364237,
+   "direct": false,
+   "shared": 11
+  },
+  {
+   "i": 74,
+   "j": 0,
+   "probability": 0.01590146879020539,
+   "weight": 0.09847982464479191,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 74,
+   "j": 1,
+   "probability": 0.02605699696479212,
+   "weight": 0.1613743060919757,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 74,
+   "j": 2,
+   "probability": 0.031666735937069514,
+   "weight": 0.19611613513818404,
+   "direct": false,
+   "shared": 8
+  },
+  {
+   "i": 74,
+   "j": 3,
+   "probability": 0.01647989187856748,
+   "weight": 0.10206207261596575,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 74,
+   "j": 7,
+   "probability": 0.013096890020457634,
+   "weight": 0.08111071056538127,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 74,
+   "j": 10,
+   "probability": 0.028544010036920583,
+   "weight": 0.17677669529663687,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 74,
+   "j": 14,
+   "probability": 0.02563327771868208,
+   "weight": 0.15875015875023812,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 74,
+   "j": 17,
+   "probability": 0.187971752458583,
+   "weight": 1.164133041074653,
+   "direct": true,
+   "shared": 5
+  },
+  {
+   "i": 74,
+   "j": 18,
+   "probability": 0.02309324116924951,
+   "weight": 0.14301938838683884,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 74,
+   "j": 20,
+   "probability": 0.032365865133524345,
+   "weight": 0.2004459314343183,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 74,
+   "j": 22,
+   "probability": 0.012625754029045767,
+   "weight": 0.07819290527140305,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 74,
+   "j": 23,
+   "probability": 0.022289127134260085,
+   "weight": 0.13803940759355818,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 74,
+   "j": 24,
+   "probability": 0.018770425374814794,
+   "weight": 0.11624763874381928,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 74,
+   "j": 25,
+   "probability": 0.0070270495079471865,
+   "weight": 0.04351941398892446,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 74,
+   "j": 26,
+   "probability": 0.020388578597800418,
+   "weight": 0.12626906806902635,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 74,
+   "j": 29,
+   "probability": 0.034614696576739476,
+   "weight": 0.21437323142813602,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 74,
+   "j": 32,
+   "probability": 0.015634198178875274,
+   "weight": 0.09682458365518543,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 74,
+   "j": 34,
+   "probability": 0.012490715344053712,
+   "weight": 0.0773565934694095,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 74,
+   "j": 35,
+   "probability": 0.17859571049705972,
+   "weight": 1.1060660171779821,
+   "direct": true,
+   "shared": 3
+  },
+  {
+   "i": 74,
+   "j": 39,
+   "probability": 0.019875497435212188,
+   "weight": 0.12309149097933272,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 74,
+   "j": 53,
+   "probability": 0.02120195838694052,
+   "weight": 0.13130643285972254,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 74,
+   "j": 62,
+   "probability": 0.16146930447490734,
+   "weight": 1.0,
+   "direct": true,
+   "shared": 0
+  },
+  {
+   "i": 74,
+   "j": 73,
+   "probability": 0.05830538556408643,
+   "weight": 0.361092690364237,
+   "direct": false,
+   "shared": 11
+  },
+  {
+   "i": 74,
+   "j": 77,
+   "probability": 0.01590146879020539,
+   "weight": 0.09847982464479191,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 77,
+   "j": 8,
+   "probability": 0.05710247024853853,
+   "weight": 0.3097612370649465,
+   "direct": false,
+   "shared": 8
+  },
+  {
+   "i": 77,
+   "j": 18,
+   "probability": 0.009231610620774211,
+   "weight": 0.05007830858361344,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 77,
+   "j": 30,
+   "probability": 0.19803619019346744,
+   "weight": 1.0742781352708208,
+   "direct": true,
+   "shared": 2
+  },
+  {
+   "i": 77,
+   "j": 32,
+   "probability": 0.012499659869969152,
+   "weight": 0.06780635036208105,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 77,
+   "j": 33,
+   "probability": 0.24410330318376364,
+   "weight": 1.324176359389243,
+   "direct": true,
+   "shared": 8
+  },
+  {
+   "i": 77,
+   "j": 37,
+   "probability": 0.21857522720924,
+   "weight": 1.1856953381770519,
+   "direct": true,
+   "shared": 5
+  },
+  {
+   "i": 77,
+   "j": 39,
+   "probability": 0.03575387419293003,
+   "weight": 0.19395245515057077,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 77,
+   "j": 42,
+   "probability": 0.05624846941486118,
+   "weight": 0.3051285766293647,
+   "direct": false,
+   "shared": 9
+  },
+  {
+   "i": 77,
+   "j": 52,
+   "probability": 0.05228982879237654,
+   "weight": 0.2836543144655877,
+   "direct": false,
+   "shared": 7
+  },
+  {
+   "i": 77,
+   "j": 57,
+   "probability": 0.01815411544111788,
+   "weight": 0.09847982464479191,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 77,
+   "j": 66,
+   "probability": 0.054462346323353644,
+   "weight": 0.29543947393437575,
+   "direct": false,
+   "shared": 9
+  },
+  {
+   "i": 77,
+   "j": 71,
+   "probability": 0.015706594166560336,
+   "weight": 0.08520286456846099,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 77,
+   "j": 74,
+   "probability": 0.01815411544111788,
+   "weight": 0.09847982464479191,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 77,
+   "j": 84,
+   "probability": 0.009682194901929538,
+   "weight": 0.05252257314388902,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 80,
+   "j": 0,
+   "probability": 0.029435330355618114,
+   "weight": 0.051502620262460476,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 80,
+   "j": 22,
+   "probability": 0.023371629736660206,
+   "weight": 0.040893041005476534,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 80,
+   "j": 25,
+   "probability": 0.02926760631024288,
+   "weight": 0.05120915564991892,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 80,
+   "j": 28,
+   "probability": 0.01818281487717788,
+   "weight": 0.031814238148788886,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 80,
+   "j": 35,
+   "probability": 0.03170282102349052,
+   "weight": 0.05547001962252291,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 80,
+   "j": 47,
+   "probability": 0.6706881611303057,
+   "weight": 1.173494479589872,
+   "direct": true,
+   "shared": 6
+  },
+  {
+   "i": 80,
+   "j": 53,
+   "probability": 0.044152995533427164,
+   "weight": 0.0772539303936907,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 80,
+   "j": 58,
+   "probability": 0.05343509393433522,
+   "weight": 0.09349469900084571,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 80,
+   "j": 62,
+   "probability": 0.06265820167931284,
+   "weight": 0.10963225241337866,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 80,
+   "j": 87,
+   "probability": 0.03710534541942937,
+   "weight": 0.06492274731611955,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 81,
+   "j": 3,
+   "probability": 0.33695757842271296,
+   "weight": 0.047377936967913425,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 81,
+   "j": 32,
+   "probability": 0.319666026801174,
+   "weight": 0.044946657497549475,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 81,
+   "j": 63,
+   "probability": 0.34337639477611304,
+   "weight": 0.04828045495852676,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 84,
+   "j": 8,
+   "probability": 0.050169567380085434,
+   "weight": 0.08846517369293828,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 84,
+   "j": 30,
+   "probability": 0.6152318936877696,
+   "weight": 1.0848528137423856,
+   "direct": true,
+   "shared": 3
+  },
+  {
+   "i": 84,
+   "j": 33,
+   "probability": 0.05250427025509152,
+   "weight": 0.09258200997725516,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 84,
+   "j": 37,
+   "probability": 0.06416127806730006,
+   "weight": 0.1131370849898476,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 84,
+   "j": 42,
+   "probability": 0.0732137069079619,
+   "weight": 0.12909944487358058,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 84,
+   "j": 52,
+   "probability": 0.05250427025509152,
+   "weight": 0.09258200997725516,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 84,
+   "j": 66,
+   "probability": 0.0425333201352971,
+   "weight": 0.075,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 84,
+   "j": 77,
+   "probability": 0.029786125571447865,
+   "weight": 0.05252257314388902,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 84,
+   "j": 94,
+   "probability": 0.019895567739954913,
+   "weight": 0.03508232077228117,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 87,
+   "j": 1,
+   "probability": 0.04224326970419166,
+   "weight": 0.04273738431706882,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 87,
+   "j": 2,
+   "probability": 0.06417213333565155,
+   "weight": 0.06492274731611955,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 87,
+   "j": 4,
+   "probability": 0.078715685542025,
+   "weight": 0.07963641376124943,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 87,
+   "j": 18,
+   "probability": 0.031198722310386177,
+   "weight": 0.03156365013686852,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 87,
+   "j": 22,
+   "probability": 0.05117177675812228,
+   "weight": 0.051770327079632236,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 87,
+   "j": 23,
+   "probability": 0.036134847399176384,
+   "weight": 0.036557512506755575,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 87,
+   "j": 24,
+   "probability": 0.03803796647413424,
+   "weight": 0.038482892144202245,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 87,
+   "j": 25,
+   "probability": 0.07120101656140918,
+   "weight": 0.0720338465715163,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 87,
+   "j": 28,
+   "probability": 0.03981095688289693,
+   "weight": 0.040276621015579106,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 87,
+   "j": 35,
+   "probability": 0.04627518343952073,
+   "weight": 0.046816458878452226,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 87,
+   "j": 47,
+   "probability": 0.09649042760275314,
+   "weight": 0.09761906491267601,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 87,
+   "j": 53,
+   "probability": 0.12889628757010366,
+   "weight": 0.13040397245529342,
+   "direct": false,
+   "shared": 6
+  },
+  {
+   "i": 87,
+   "j": 58,
+   "probability": 0.07799680577596543,
+   "weight": 0.0789091253421713,
+   "direct": false,
+   "shared": 5
+  },
+  {
+   "i": 87,
+   "j": 62,
+   "probability": 0.054875617054121306,
+   "weight": 0.0555174907648204,
+   "direct": false,
+   "shared": 3
+  },
+  {
+   "i": 87,
+   "j": 70,
+   "probability": 0.034881231948581386,
+   "weight": 0.035289233662029275,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 87,
+   "j": 80,
+   "probability": 0.06417213333565155,
+   "weight": 0.06492274731611955,
+   "direct": false,
+   "shared": 4
+  },
+  {
+   "i": 87,
+   "j": 98,
+   "probability": 0.04372593830530943,
+   "weight": 0.04423739552038088,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 94,
+   "j": 84,
+   "probability": 0.02726596733287638,
+   "weight": 0.03508232077228117,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 94,
+   "j": 96,
+   "probability": 0.9727340326671235,
+   "weight": 1.2515883608132605,
+   "direct": true,
+   "shared": 12
+  },
+  {
+   "i": 96,
+   "j": 37,
+   "probability": 0.1774965296559848,
+   "weight": 0.06761234037828133,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 96,
+   "j": 42,
+   "probability": 0.16203142195244594,
+   "weight": 0.06172133998483677,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 96,
+   "j": 94,
+   "probability": 0.6604720483915693,
+   "weight": 0.2515883608132604,
+   "direct": false,
+   "shared": 12
+  },
+  {
+   "i": 98,
+   "j": 4,
+   "probability": 0.22342336101860713,
+   "weight": 0.05143444998736397,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 98,
+   "j": 22,
+   "probability": 0.2420731072396333,
+   "weight": 0.05572782125753528,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 98,
+   "j": 72,
+   "probability": 0.3423430713440861,
+   "weight": 0.07881104062391006,
+   "direct": false,
+   "shared": 2
+  },
+  {
+   "i": 98,
+   "j": 87,
+   "probability": 0.19216046039767348,
+   "weight": 0.04423739552038088,
+   "direct": false,
+   "shared": 2
+  }
+ ],
+ "label": "FewRel · 少样本关系分类"
+}

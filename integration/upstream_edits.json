@@ -1,0 +1,1770 @@
+{
+  "version": 1,
+  "upstream_revision": "b0a04dda21d2c45218518512eaba8395852520ef",
+  "files": {
+    "front/src/App.vue": {
+      "base_sha256": "ce2dbd60b1166359addf26c55cfe6025cdbedfca5dfbb072c373236c4125f40e",
+      "sha256": "91353676b504f2d64b2d47da258d26f43ac26313c5021163c91b820ba98fe80f",
+      "line_ending": "lf",
+      "changes": [
+        [
+          2,
+          4,
+          [
+            "import { computed, ref, watch } from \"vue\";",
+            "import { RouterLink, RouterView, useRoute, useRouter } from \"vue-router\";"
+          ]
+        ],
+        [
+          8,
+          9,
+          [
+            "import { access, accessError, accessVersion, isPublicWalk, loadAccess, logOut } from \"./stores/access\";",
+            "import { notifications, pushToast } from \"./stores/notifications\";"
+          ]
+        ],
+        [
+          21,
+          21,
+          [
+            "const signingOut = ref(false);",
+            "",
+            "const privateWorkspace = computed(() => {",
+            "  if (!access.value) return \"\";",
+            "  if (!access.value.enabled) return \"local\";",
+            "  return access.value.user ? `account:${access.value.user.id}` : \"\";",
+            "});",
+            "const canManageSettings = computed(() => Boolean(",
+            "  access.value && (!access.value.enabled || access.value.user?.role === \"admin\"),",
+            "));",
+            "const guestReplay = computed(() =>",
+            "  access.value?.enabled && !access.value.user && isPublicWalk(route.name, route.query.walk),",
+            ");"
+          ]
+        ],
+        [
+          34,
+          36,
+          [
+            "watch(privateWorkspace, (workspace) => {",
+            "  sessions.value = [];",
+            "  selectedSessionKey.value = \"\";",
+            "  pendingRemovalSession.value = null;",
+            "  sessionsLoading.value = false;",
+            "  creatingSession.value = false;",
+            "  deletingSession.value = false;",
+            "  notifications.items.splice(0);",
+            "  if (workspace) void refreshSessions(true);",
+            "}, { immediate: true, flush: \"sync\" });",
+            "",
+            "watch([access, () => route.name], ([state]) => {",
+            "  if (!route.name) return;",
+            "  if (state?.enabled && !state.user && route.name !== \"login\" && !guestReplay.value) {",
+            "    void router.replace({ name: \"login\" });",
+            "  } else if (state && !canManageSettings.value && state.user && route.name === \"settings\") {",
+            "    void router.replace({ name: \"sessions\" });",
+            "  }"
+          ]
+        ],
+        [
+          43,
+          43,
+          [
+            "  if (!privateWorkspace.value) return;",
+            "  const requestVersion = accessVersion();"
+          ]
+        ],
+        [
+          46,
+          46,
+          [
+            "    if (requestVersion !== accessVersion()) return;"
+          ]
+        ],
+        [
+          55,
+          56,
+          [
+            "    if (requestVersion === accessVersion()) handleError(error, \"加载历史会话失败\");"
+          ]
+        ],
+        [
+          57,
+          58,
+          [
+            "    if (requestVersion === accessVersion()) sessionsLoading.value = false;"
+          ]
+        ],
+        [
+          63,
+          64,
+          [
+            "  if (!privateWorkspace.value || creatingSession.value) {"
+          ]
+        ],
+        [
+          67,
+          67,
+          [
+            "  const requestVersion = accessVersion();"
+          ]
+        ],
+        [
+          70,
+          70,
+          [
+            "    if (requestVersion !== accessVersion()) return;"
+          ]
+        ],
+        [
+          74,
+          75,
+          [
+            "    if (requestVersion === accessVersion()) handleError(error, \"创建会话失败\");"
+          ]
+        ],
+        [
+          76,
+          77,
+          [
+            "    if (requestVersion === accessVersion()) creatingSession.value = false;"
+          ]
+        ],
+        [
+          82,
+          82,
+          [
+            "  if (!privateWorkspace.value) return;"
+          ]
+        ],
+        [
+          110,
+          111,
+          [
+            "  if (!privateWorkspace.value || !session || deletingSession.value) {"
+          ]
+        ],
+        [
+          114,
+          114,
+          [
+            "  const requestVersion = accessVersion();"
+          ]
+        ],
+        [
+          121,
+          121,
+          [
+            "    if (requestVersion !== accessVersion()) return;"
+          ]
+        ],
+        [
+          136,
+          137,
+          [
+            "    if (requestVersion === accessVersion()) handleError(error, \"删除会话失败\");"
+          ]
+        ],
+        [
+          138,
+          139,
+          [
+            "    if (requestVersion === accessVersion()) deletingSession.value = false;",
+            "  }",
+            "}",
+            "",
+            "async function signOut() {",
+            "  if (signingOut.value) return;",
+            "  signingOut.value = true;",
+            "  try {",
+            "    await logOut();",
+            "    await router.replace({ name: \"login\" });",
+            "  } catch (error) {",
+            "    handleError(error, \"退出登录失败\");",
+            "  } finally {",
+            "    signingOut.value = false;"
+          ]
+        ],
+        [
+          166,
+          167,
+          [
+            "  <main v-if=\"!access\" class=\"access-status\">",
+            "    <div v-if=\"accessError\" role=\"alert\">",
+            "      <p>{{ accessError }}</p>",
+            "      <button class=\"button secondary\" type=\"button\" @click=\"loadAccess\">重新连接</button>",
+            "    </div>",
+            "    <p v-else role=\"status\">正在连接工作台…</p>",
+            "  </main>",
+            "  <RouterView v-else-if=\"route.name === 'login'\" />",
+            "  <main v-else-if=\"guestReplay\" class=\"guest-replay\">",
+            "    <div class=\"guest-replay-actions\">",
+            "      <RouterLink class=\"button compact secondary\" :to=\"{ name: 'login' }\">登录工作台</RouterLink>",
+            "    </div>",
+            "    <RouterView v-slot=\"{ Component }\">",
+            "      <component :is=\"Component\" key=\"visitor\" v-bind=\"workspaceBindings\" />",
+            "    </RouterView>",
+            "  </main>",
+            "  <div v-else-if=\"privateWorkspace\" class=\"app-shell\" :data-collapsed=\"sidebarCollapsed\">"
+          ]
+        ],
+        [
+          173,
+          173,
+          [
+            "      :account=\"access.user\"",
+            "      :can-manage-settings=\"canManageSettings\"",
+            "      :signing-out=\"signingOut\""
+          ]
+        ],
+        [
+          177,
+          177,
+          [
+            "      @sign-out=\"signOut\""
+          ]
+        ],
+        [
+          181,
+          181,
+          [
+            "          v-if=\"route.name !== 'settings' || canManageSettings\""
+          ]
+        ],
+        [
+          182,
+          182,
+          [
+            "          :key=\"privateWorkspace\""
+          ]
+        ],
+        [
+          186,
+          187,
+          []
+        ],
+        [
+          220,
+          220,
+          [
+            "  <ToastStack />"
+          ]
+        ],
+        [
+          222,
+          222,
+          [
+            "<style scoped>",
+            ".access-status {",
+            "  display: grid;",
+            "  min-height: 100dvh;",
+            "  padding: 24px;",
+            "  place-items: center;",
+            "  text-align: center;",
+            "}",
+            "",
+            ".guest-replay {",
+            "  width: min(100%, 1120px);",
+            "  margin-inline: auto;",
+            "  padding: 16px clamp(10px, 3vw, 28px);",
+            "}",
+            "",
+            ".guest-replay-actions {",
+            "  display: flex;",
+            "  justify-content: flex-end;",
+            "  margin-bottom: 12px;",
+            "}",
+            "</style>",
+            ""
+          ]
+        ]
+      ]
+    },
+    "front/src/api/sessions.ts": {
+      "base_sha256": "fe82231ed1d9c545a3b40389ac226fe650d47da15423b674c45d6096599f107c",
+      "sha256": "51600d0713a9d9f4b79db77228bdf2440a1c8af841e487c4eb7232beb8c4cb69",
+      "line_ending": "lf",
+      "changes": [
+        [
+          10,
+          10,
+          [
+            "import { accessVersion, expireAccess, recheckAccess } from \"../stores/access\";"
+          ]
+        ],
+        [
+          38,
+          38,
+          [
+            "  const version = accessVersion();"
+          ]
+        ],
+        [
+          39,
+          39,
+          [
+            "    cache: \"no-store\","
+          ]
+        ],
+        [
+          52,
+          52,
+          [
+            "    if (response.status === 401) expireAccess(version);"
+          ]
+        ],
+        [
+          86,
+          86,
+          [
+            "  const version = accessVersion();"
+          ]
+        ],
+        [
+          88,
+          88,
+          [
+            "    { cache: \"no-store\" },"
+          ]
+        ],
+        [
+          90,
+          90,
+          [
+            "    if (response.status === 401) expireAccess(version);"
+          ]
+        ],
+        [
+          147,
+          147,
+          [
+            "  const version = accessVersion();"
+          ]
+        ],
+        [
+          167,
+          167,
+          [
+            "    recheckAccess(version);"
+          ]
+        ]
+      ]
+    },
+    "front/src/api/settings.ts": {
+      "base_sha256": "492d36ea1f153d9d8ee7f1ffc03cf2499315b47d3b1c14f2f675cd35b45a2b1d",
+      "sha256": "c4c4f40e02b75acb6f5d5744b098dcd3d714e00cbb0755c589c720667d68e212",
+      "line_ending": "lf",
+      "changes": [
+        [
+          5,
+          5,
+          [
+            "import { accessVersion, expireAccess } from \"../stores/access\";"
+          ]
+        ],
+        [
+          9,
+          9,
+          [
+            "  const version = accessVersion();"
+          ]
+        ],
+        [
+          10,
+          10,
+          [
+            "    cache: \"no-store\","
+          ]
+        ],
+        [
+          22,
+          22,
+          [
+            "    if (response.status === 401) expireAccess(version);"
+          ]
+        ]
+      ]
+    },
+    "front/src/components/AppSidebar.vue": {
+      "base_sha256": "c7f658ba5962a23db876453d1073cf6be482c0c8b0230b697394f08615c45e28",
+      "sha256": "37dfe1da9fe7513f1dd00e1ebb821bfa90899d0269f9a62100c0f50030a2d98c",
+      "line_ending": "lf",
+      "changes": [
+        [
+          5,
+          5,
+          [
+            "  LogOut,"
+          ]
+        ],
+        [
+          15,
+          15,
+          [
+            "import type { Account } from \"../stores/access\";"
+          ]
+        ],
+        [
+          23,
+          23,
+          [
+            "  account: Account | null;",
+            "  canManageSettings: boolean;",
+            "  signingOut: boolean;"
+          ]
+        ],
+        [
+          30,
+          30,
+          [
+            "  signOut: [];"
+          ]
+        ],
+        [
+          140,
+          140,
+          [
+            "        aria-label=\"会话工作台\""
+          ]
+        ],
+        [
+          146,
+          146,
+          [
+            "        v-if=\"canManageSettings\""
+          ]
+        ],
+        [
+          149,
+          149,
+          [
+            "        aria-label=\"系统配置\""
+          ]
+        ],
+        [
+          153,
+          153,
+          [
+            "",
+            "      <RouterLink",
+            "        v-if=\"account\"",
+            "        class=\"nav-item\"",
+            "        :class=\"{ active: route.name === 'account' }\"",
+            "        to=\"/account\"",
+            "        aria-label=\"账号\"",
+            "      >",
+            "        <UserRound :size=\"18\" />",
+            "        <span v-if=\"!collapsed\">账号</span>",
+            "      </RouterLink>",
+            "",
+            "      <button",
+            "        v-if=\"account\"",
+            "        class=\"nav-item sidebar-sign-out\"",
+            "        type=\"button\"",
+            "        aria-label=\"退出登录\"",
+            "        :disabled=\"signingOut\"",
+            "        @click=\"emit('signOut')\"",
+            "      >",
+            "        <LogOut :size=\"18\" />",
+            "        <span v-if=\"!collapsed\">{{ signingOut ? \"正在退出…\" : \"退出登录\" }}</span>",
+            "      </button>"
+          ]
+        ],
+        [
+          254,
+          255,
+          [
+            "      <span v-if=\"account\" class=\"sidebar-user-copy\">",
+            "        <strong>{{ account.username }}</strong>",
+            "        <small>{{ account.role === \"admin\" ? \"管理员\" : \"普通用户\" }}</small>",
+            "      </span>",
+            "      <span v-else class=\"sidebar-user-copy\"><strong>User Name</strong><small>user@example.com</small></span>"
+          ]
+        ],
+        [
+          260,
+          260,
+          [
+            "<style scoped>",
+            ".sidebar-sign-out {",
+            "  width: 100%;",
+            "  background: transparent;",
+            "  text-align: left;",
+            "}",
+            "</style>",
+            ""
+          ]
+        ]
+      ]
+    },
+    "front/src/components/session/RuntimeEventTree.vue": {
+      "base_sha256": "e61a02bead1c6cdf1a01d3cd36d1d0fad78f72536428db1eb9ef5d68e3a9ddaf",
+      "sha256": "a17b2a19271dbf6bccca5987bedd046cd95d22e857abe74e6a6bb07d9d483804",
+      "line_ending": "lf",
+      "changes": [
+        [
+          19,
+          19,
+          [
+            "  walkEventId?: string;"
+          ]
+        ],
+        [
+          133,
+          133,
+          [
+            "      :class=\"{ 'runtime-event-with-walk': event.id === walkEventId }\""
+          ]
+        ],
+        [
+          220,
+          220,
+          [
+            "      <slot v-if=\"event.id === walkEventId\" name=\"walk\" />"
+          ]
+        ],
+        [
+          224,
+          224,
+          [
+            "<style scoped>",
+            ".runtime-event-with-walk {",
+            "  min-width: 0;",
+            "  scroll-margin-block-start: 12px;",
+            "}",
+            ".runtime-event-with-walk > details:not([open]) {",
+            "  row-gap: 0;",
+            "}",
+            ".runtime-event-with-walk > .runtime-event-row,",
+            ".runtime-event-with-walk > details:not([open]) > .runtime-event-row {",
+            "  border-bottom-right-radius: 0;",
+            "  border-bottom-left-radius: 0;",
+            "  box-shadow: none;",
+            "}",
+            "</style>",
+            ""
+          ]
+        ]
+      ]
+    },
+    "front/src/components/session/SessionTimeline.vue": {
+      "base_sha256": "b621c2ffbb04b7df6c75a51272a520f2ce942fe8c9b54b3a5592bb8d05cf30f4",
+      "sha256": "5d26e9106f3d492a2d92d926c535840995339ae5799ac1fb9988d593df2b840e",
+      "line_ending": "lf",
+      "changes": [
+        [
+          1,
+          1,
+          [
+            "import { computed } from \"vue\";"
+          ]
+        ],
+        [
+          7,
+          8,
+          [
+            "const props = defineProps<{"
+          ]
+        ],
+        [
+          11,
+          11,
+          [
+            "  walkTurnId?: string;",
+            "  sample?: { title: string; subtitle: string };"
+          ]
+        ],
+        [
+          16,
+          16,
+          [
+            "",
+            "// A saved turn can still have search artifacts even when its events are absent from the thread snapshot.",
+            "const walkEventId = computed(() => {",
+            "  if (!props.walkTurnId) return undefined;",
+            "  return props.snapshot?.runtimeEvents.find((event) =>",
+            "    !event.parentId && event.raw.turn_id === props.walkTurnId && event.metadata.event_key === \"search\"",
+            "  )?.id;",
+            "});"
+          ]
+        ],
+        [
+          43,
+          44,
+          [
+            "      <div v-if=\"sample\">",
+            "        <h2>{{ sample.title }}</h2>",
+            "        <p class=\"session-timeline-subtitle\">{{ sample.subtitle }}</p>",
+            "      </div>",
+            "      <div v-else>"
+          ]
+        ],
+        [
+          49,
+          49,
+          [
+            "        v-if=\"!sample\""
+          ]
+        ],
+        [
+          54,
+          55,
+          [
+            "    <div v-if=\"!sample && loading\" class=\"session-empty\">"
+          ]
+        ],
+        [
+          59,
+          60,
+          [
+            "    <div v-else-if=\"!sample && !hasTimelineContent(snapshot) && !$slots.walk\" class=\"session-empty session-empty-large\">"
+          ]
+        ],
+        [
+          70,
+          71,
+          [
+            "        <RuntimeEventTree",
+            "          :events=\"snapshot.runtimeEvents\"",
+            "          :walk-event-id=\"walkEventId\"",
+            "          @resume=\"emit('resume')\"",
+            "        >",
+            "          <template #walk><slot name=\"walk\" /></template>",
+            "        </RuntimeEventTree>"
+          ]
+        ],
+        [
+          72,
+          72,
+          [
+            "      <slot v-if=\"!walkEventId\" name=\"walk\" />"
+          ]
+        ]
+      ]
+    },
+    "front/src/router/index.ts": {
+      "base_sha256": "302b730bcab3cf77d71a10763b99486226112cedf1abb4ae6b541ec8be18e101",
+      "sha256": "6c42b863568a8a24b962e93d1bdb7c6127d76229c4bef2bde71ac50abc35b5ef",
+      "line_ending": "lf",
+      "changes": [
+        [
+          2,
+          2,
+          [
+            "import { isPublicWalk, loadAccess } from \"../stores/access\";",
+            "import AccountView from \"../views/AccountView.vue\";",
+            "import LoginView from \"../views/LoginView.vue\";"
+          ]
+        ],
+        [
+          22,
+          22,
+          [
+            "    {",
+            "      path: \"/login\",",
+            "      name: \"login\",",
+            "      component: LoginView,",
+            "    },",
+            "    {",
+            "      path: \"/account\",",
+            "      name: \"account\",",
+            "      component: AccountView,",
+            "    },"
+          ]
+        ],
+        [
+          23,
+          23,
+          [
+            "});",
+            "",
+            "router.beforeEach(async (to) => {",
+            "  const state = await loadAccess();",
+            "  if (!state) return true;",
+            "",
+            "  if (!state.enabled) {",
+            "    return to.name === \"login\" || to.name === \"account\" ? { name: \"sessions\" } : true;",
+            "  }",
+            "",
+            "  if (!state.user) {",
+            "    return to.name === \"login\" || isPublicWalk(to.name, to.query.walk)",
+            "      ? true",
+            "      : { name: \"login\", query: { next: to.fullPath } };",
+            "  }",
+            "",
+            "  if (to.name === \"login\" || (to.name === \"settings\" && state.user.role !== \"admin\")) {",
+            "    return { name: \"sessions\" };",
+            "  }",
+            "  return true;"
+          ]
+        ]
+      ]
+    },
+    "front/src/views/SessionWorkspaceView.vue": {
+      "base_sha256": "cbf288eee049bdb19038d6056b65031fca53f39eaf8508e45244a8392d61866d",
+      "sha256": "0fd5e2e56c5684e06a6e01fd3fca90e2cd1ac46b10a974042c188bb96c112454",
+      "line_ending": "lf",
+      "changes": [
+        [
+          1,
+          2,
+          [
+            "import { computed, nextTick, onBeforeUnmount, ref, shallowRef, watch } from \"vue\";",
+            "import { useRoute, useRouter } from \"vue-router\";"
+          ]
+        ],
+        [
+          16,
+          16,
+          [
+            "import CitationWalk from \"../components/session/CitationWalk.vue\";",
+            "import PaperReadingOrder from \"../components/session/PaperReadingOrder.vue\";",
+            "import type { WalkData } from \"../components/session/citationWalkModel\";"
+          ]
+        ],
+        [
+          55,
+          55,
+          [
+            "const snapshotSessionKey = ref(\"\");",
+            "const route = useRoute();",
+            "const router = useRouter();",
+            "const examples = {",
+            "  rdma: { title: \"RDMA 技术相关论文\", subtitle: \"已完成检索的引文与名次快照\" },",
+            "  fewrel: { title: \"FewRel 标注示例\", subtitle: \"少样本关系分类 · 固定候选论文\" },",
+            "};",
+            "const sampleId = computed(() => {",
+            "  const name = route.query.walk;",
+            "  return name === \"rdma\" || name === \"fewrel\" ? name : \"\";",
+            "});",
+            "const sample = computed(() => sampleId.value ? examples[sampleId.value] : undefined);",
+            "const linkedSession = computed(() => queryString(\"session\"));",
+            "const explicitWalk = computed(() => Boolean(sampleId.value) || (route.query.walk === \"1\" && Boolean(linkedSession.value)));",
+            "const initialPaper = computed(() => explicitWalk.value ? queryString(\"paper\") : \"\");",
+            "const walkPayload = shallowRef<WalkData | null>(null);",
+            "const walkStatus = ref<\"loading\" | \"ready\" | \"empty\" | \"unavailable\" | \"\">(\"\");",
+            "const walkOpen = ref(false);",
+            "const walkVisited = ref(false);",
+            "const walkTurnId = ref(\"\");",
+            "const walkSection = ref<HTMLElement | null>(null);",
+            "const selectedPaperId = ref(\"\");",
+            "const detailAnchor = shallowRef<HTMLElement | null>(null);",
+            "const detailPanel = ref<HTMLDivElement | null>(null);",
+            "const simulationOpen = ref(false);",
+            "const walkVisible = computed(() =>",
+            "  walkStatus.value === \"ready\" || walkStatus.value === \"empty\" || Boolean(explicitWalk.value && walkStatus.value)",
+            ");"
+          ]
+        ],
+        [
+          62,
+          62,
+          [
+            "",
+            "function queryString(key: string) {",
+            "  const value = route.query[key];",
+            "  return typeof value === \"string\" ? value : \"\";",
+            "}",
+            "",
+            "function leaveWalkLink() {",
+            "  const query = { ...route.query };",
+            "  for (const key of [\"walk\", \"paper\", \"session\", \"turn\", \"run\"]) delete query[key];",
+            "  return router.replace({ query });",
+            "}",
+            "",
+            "const walkEndpoint = computed(() => {",
+            "  if (sampleId.value) return `/course-evaluation/results/walk/${sampleId.value}.json`;",
+            "  const snapshot = timelineSnapshot.value;",
+            "  const session = selectedSessionKey.value;",
+            "  if (!session || !snapshot || threadLoading.value || snapshotSessionKey.value !== session) return \"\";",
+            "  const prefix = `/api/sessions/${encodeURIComponent(session)}/paper-rank-walk?`;",
+            "  if (linkedSession.value && linkedSession.value !== session) return \"\";",
+            "  if (explicitWalk.value) {",
+            "    if (queryString(\"turn\")) return prefix + new URLSearchParams({ turn_id: queryString(\"turn\") });",
+            "    if (queryString(\"run\")) return prefix + new URLSearchParams({ run_id: queryString(\"run\") });",
+            "  }",
+            "  const turn = [...snapshot.messages].reverse().find((message) => message.role === \"user\")?.turnId;",
+            "  if (!turn) return \"\";",
+            "  const types = new Set(snapshot.artifacts",
+            "    .filter((artifact) => artifact.metadata?.turn_id === turn)",
+            "    .map((artifact) => artifact.artifact_type));",
+            "  const required = [\"paper_search_manifest\", \"paper_search_raw_results\", \"paper_search_ranked_results\"];",
+            "  return required.every((type) => types.has(type)) ? prefix + new URLSearchParams({ turn_id: turn }) : \"\";",
+            "});",
+            "",
+            "watch(walkEndpoint, async (endpoint, _, onCleanup) => {",
+            "  walkOpen.value = false;",
+            "  walkVisited.value = false;",
+            "  selectedPaperId.value = \"\";",
+            "  detailAnchor.value = null;",
+            "  simulationOpen.value = false;",
+            "  walkTurnId.value = \"\";",
+            "  walkPayload.value = null;",
+            "  walkStatus.value = endpoint ? \"loading\" : \"\";",
+            "  if (!endpoint) return;",
+            "  const controller = new AbortController();",
+            "  onCleanup(() => controller.abort());",
+            "  try {",
+            "    const response = await fetch(endpoint, { signal: controller.signal });",
+            "    if (!response.ok) throw new Error(String(response.status));",
+            "    const data = await response.json();",
+            "    if (controller.signal.aborted) return;",
+            "    walkTurnId.value = !sampleId.value && typeof data.turn_id === \"string\" ? data.turn_id : \"\";",
+            "    if (data.status === \"ready\" && Array.isArray(data.nodes) && Number.isInteger(data.selected_count)) {",
+            "      walkPayload.value = data;",
+            "      walkStatus.value = \"ready\";",
+            "    } else {",
+            "      walkStatus.value = data.status === \"empty\" ? \"empty\" : \"unavailable\";",
+            "    }",
+            "  } catch {",
+            "    if (!controller.signal.aborted) walkStatus.value = \"unavailable\";",
+            "  }",
+            "}, { immediate: true });",
+            "",
+            "function syncDetailAnchor() {",
+            "  detailAnchor.value = walkSection.value?.querySelector<HTMLElement>(\"[data-reading-detail-anchor]\") ?? null;",
+            "}",
+            "",
+            "function scheduleDetailAnchor() {",
+            "  // Old and new rows may clear/register refs in either order; use the committed list.",
+            "  void nextTick(syncDetailAnchor);",
+            "}",
+            "",
+            "async function openDetail(id: string, showSimulation: boolean) {",
+            "  const payload = walkPayload.value;",
+            "  if (!payload) return;",
+            "  selectedPaperId.value = id;",
+            "  walkOpen.value = true;",
+            "  walkVisited.value = true;",
+            "  simulationOpen.value = showSimulation;",
+            "  await nextTick();",
+            "  syncDetailAnchor();",
+            "  await nextTick();",
+            "  if (payload !== walkPayload.value || !walkOpen.value) return;",
+            "  const panel = detailPanel.value;",
+            "  if (!panel) return;",
+            "  panel.focus({ preventScroll: true });",
+            "  const heading = detailAnchor.value?.parentElement ?? panel;",
+            "  const top = heading.getBoundingClientRect().top;",
+            "  if (top < 0 || top > window.innerHeight * 0.6) heading.scrollIntoView({ block: \"start\" });",
+            "}",
+            "",
+            "async function closeDetail() {",
+            "  walkOpen.value = false;",
+            "  await nextTick();",
+            "  const section = walkSection.value;",
+            "  if (!section || walkOpen.value) return;",
+            "  const rows = [...section.querySelectorAll<HTMLButtonElement>(\"button[data-reading-paper]\")];",
+            "  const opener = rows.find((button) => button.dataset.readingPaper === selectedPaperId.value);",
+            "  (opener ?? rows[0] ?? section.querySelector<HTMLButtonElement>(\".reopen-walk\") ?? section).focus();",
+            "}",
+            "",
+            "function explainSelection(id: string) {",
+            "  if (walkOpen.value && id === selectedPaperId.value) void closeDetail();",
+            "  else void openDetail(id, false);",
+            "}",
+            "",
+            "watch([explicitWalk, walkStatus, initialPaper], ([requested, status], [wasRequested]) => {",
+            "  if (!requested) {",
+            "    if (wasRequested) walkOpen.value = false;",
+            "    return;",
+            "  }",
+            "  if (status === \"ready\" && (sampleId.value !== \"rdma\" || initialPaper.value)) {",
+            "    void openDetail(initialPaper.value, true);",
+            "  }",
+            "});"
+          ]
+        ],
+        [
+          78,
+          79,
+          [
+            "const shouldShowWelcomeComposer = computed(() =>",
+            "  !sampleId.value && !threadLoading.value && !shouldShowTimeline.value && !walkVisible.value",
+            ");"
+          ]
+        ],
+        [
+          199,
+          199,
+          [
+            "let pendingLinkedSession = \"\";",
+            "let waitingForInitialList = false;",
+            "let clearingSampleKey = \"\";",
+            "watch([linkedSession, sampleId], ([session, sample]) => {",
+            "  pendingLinkedSession = \"\";",
+            "  clearingSampleKey = \"\";",
+            "  if (sample) {",
+            "    // The shell normally selects the first item after loading history. A standalone",
+            "    // benchmark has no session, so clear that automatic selection only once.",
+            "    waitingForInitialList = !props.sessions.length && !props.selectedKey;",
+            "    clearingSampleKey = props.selectedKey;",
+            "    resetToBlankWorkspace();",
+            "    if (props.selectedKey) emit(\"update:selectedKey\", \"\");",
+            "  } else if (session) {",
+            "    pendingLinkedSession = props.selectedKey === session ? \"\" : session;",
+            "    if (pendingLinkedSession) emit(\"update:selectedKey\", session);",
+            "    void selectSession(session);",
+            "  }",
+            "}, { immediate: true });",
+            ""
+          ]
+        ],
+        [
+          200,
+          202,
+          [
+            "  [() => props.selectedKey, () => props.sessions],",
+            "  async ([sessionKey, sessions], [previousKey, previousSessions]) => {",
+            "    if (sampleId.value) {",
+            "      if (clearingSampleKey && sessionKey === clearingSampleKey) return;",
+            "      clearingSampleKey = \"\";",
+            "      if (waitingForInitialList && previousSessions && sessions !== previousSessions) {",
+            "        waitingForInitialList = false;",
+            "        if (!previousKey && sessionKey && sessionKey === sessions[0]?.key && !props.creatingSession) {",
+            "          emit(\"update:selectedKey\", \"\");",
+            "          return;",
+            "        }",
+            "      }",
+            "      if (!sessionKey) return;",
+            "      await leaveWalkLink();",
+            "    } else if (pendingLinkedSession) {",
+            "      if (sessionKey !== pendingLinkedSession) return;",
+            "      pendingLinkedSession = \"\";",
+            "    } else if (linkedSession.value && linkedSession.value !== sessionKey) {",
+            "      await leaveWalkLink();",
+            "    }",
+            "    if (props.selectedKey !== sessionKey) return;"
+          ]
+        ],
+        [
+          238,
+          238,
+          [
+            "      if (linkedSession.value === sessionKey) void leaveWalkLink();"
+          ]
+        ],
+        [
+          283,
+          283,
+          [
+            "    if (linkedSession.value) await leaveWalkLink();"
+          ]
+        ],
+        [
+          312,
+          312,
+          [
+            "    if (linkedSession.value) await leaveWalkLink();"
+          ]
+        ],
+        [
+          439,
+          439,
+          [
+            "  snapshotSessionKey.value = thread.key;"
+          ]
+        ],
+        [
+          453,
+          454,
+          [
+            "  const sessionKey = selectedSessionKey.value;",
+            "  if (!sessionKey) {"
+          ]
+        ],
+        [
+          456,
+          458,
+          [
+            "  const thread = await fetchSessionThread(sessionKey);",
+            "  if (selectedSessionKey.value === sessionKey) hydrateThread(thread);"
+          ]
+        ],
+        [
+          525,
+          526,
+          [
+            "    <header v-if=\"!sampleId && !shouldShowWelcomeComposer\" class=\"hero-card session-hero-card session-compact-header\">"
+          ]
+        ],
+        [
+          547,
+          548,
+          [
+            "    <section class=\"session-workbench\" :class=\"{ 'session-example-workbench': sampleId }\">"
+          ]
+        ],
+        [
+          569,
+          570,
+          [
+            "            v-else-if=\"shouldShowTimeline || walkVisible || sampleId\""
+          ]
+        ],
+        [
+          573,
+          573,
+          [
+            "            :walk-turn-id=\"walkTurnId\"",
+            "            :sample=\"sample\""
+          ]
+        ],
+        [
+          574,
+          575,
+          [
+            "          >",
+            "            <template v-if=\"walkVisible\" #walk>",
+            "              <section ref=\"walkSection\" class=\"session-citation-walk\" tabindex=\"-1\" aria-label=\"论文先读清单与排序依据\">",
+            "                <template v-if=\"walkPayload\">",
+            "                  <PaperReadingOrder",
+            "                    :data=\"walkPayload\"",
+            "                    :sample=\"sampleId === 'fewrel'\"",
+            "                    :expanded-paper-id=\"walkOpen ? selectedPaperId : undefined\"",
+            "                    @explain=\"explainSelection\"",
+            "                    @detail-anchor=\"scheduleDetailAnchor\"",
+            "                  />",
+            "                  <Teleport :to=\"detailAnchor ?? 'body'\" :disabled=\"!detailAnchor || !walkOpen\">",
+            "                    <div v-if=\"walkVisited\" id=\"citation-walk-panel\" ref=\"detailPanel\" :hidden=\"!walkOpen\"",
+            "                      tabindex=\"-1\" role=\"region\" aria-label=\"所选论文的排序详情\">",
+            "                      <CitationWalk v-model:simulation-open=\"simulationOpen\"",
+            "                        :payload=\"walkPayload\" :initial-paper-id=\"selectedPaperId || initialPaper\"",
+            "                        :active=\"walkOpen\" :in-list-row=\"Boolean(detailAnchor)\"",
+            "                        @select=\"selectedPaperId = $event\" @close=\"closeDetail\" />",
+            "                    </div>",
+            "                  </Teleport>",
+            "                  <button",
+            "                    v-if=\"explicitWalk && !walkPayload.selected_count && walkVisited && !walkOpen\"",
+            "                    type=\"button\"",
+            "                    class=\"reopen-walk\"",
+            "                    aria-controls=\"citation-walk-panel\"",
+            "                    @click=\"openDetail(selectedPaperId, true)\"",
+            "                  >重新查看引文图</button>",
+            "                </template>",
+            "                <p v-else class=\"session-citation-status\" role=\"status\">",
+            "                  {{ walkStatus === \"loading\" ? \"正在读取本次先读清单…\" : walkStatus === \"empty\" ? \"本次检索没有论文通过筛选，先读清单为空。\" : \"未能读取本回合的先读清单。\" }}",
+            "                </p>",
+            "              </section>",
+            "            </template>",
+            "          </SessionTimeline>"
+          ]
+        ],
+        [
+          576,
+          577,
+          [
+            "          <section v-if=\"!sampleId && finalResultMarkdown\" class=\"session-final-result\">"
+          ]
+        ],
+        [
+          588,
+          589,
+          [
+            "          v-if=\"!sampleId && !shouldShowWelcomeComposer\""
+          ]
+        ],
+        [
+          601,
+          602,
+          [
+            "      <aside v-if=\"!sampleId && shouldShowTimeline\" class=\"session-insights\" aria-label=\"任务概览\">"
+          ]
+        ],
+        [
+          660,
+          660,
+          [
+            "<style scoped>",
+            ".session-citation-walk {",
+            "  min-width: 0;",
+            "  border: 1px solid var(--border);",
+            "  border-radius: 11px;",
+            "  background: var(--surface-strong);",
+            "}",
+            ".runtime-event-with-walk > .session-citation-walk {",
+            "  margin-top: -1px;",
+            "  border-radius: 0 0 11px 11px;",
+            "}",
+            ".reopen-walk {",
+            "  margin: 0 12px 8px;",
+            "  padding: 4px;",
+            "  border: 0;",
+            "  border-radius: 6px;",
+            "  background: transparent;",
+            "  color: var(--accent);",
+            "  font-family: inherit;",
+            "  font-size: 0.78rem;",
+            "  font-weight: 650;",
+            "  cursor: pointer;",
+            "}",
+            ".reopen-walk:hover { background: var(--accent-soft); }",
+            ".reopen-walk:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }",
+            ".session-citation-status { margin: 0; padding: 10px 12px; color: var(--text-soft); font-size: .8rem; }",
+            "#citation-walk-panel:not([hidden]) { border-top: 1px solid var(--border); }",
+            "#citation-walk-panel:focus { outline: none; }",
+            ".session-example-workbench { grid-template-columns: minmax(0, 1fr); }",
+            ".session-example-workbench .session-content-area { align-content: start; }",
+            "</style>",
+            ""
+          ]
+        ]
+      ]
+    },
+    "front/src/views/SystemSettingsView.vue": {
+      "base_sha256": "b9e97c618704440ebe3b932a22555afba4033c3770fdd20493b31ddb45c22fd6",
+      "sha256": "38a20881efa8569a098993478686ee56b25def1db3088dcd5da1fe5a23d6ac82",
+      "line_ending": "lf",
+      "changes": [
+        [
+          26,
+          26,
+          [
+            "import { access } from \"../stores/access\";"
+          ]
+        ],
+        [
+          72,
+          72,
+          [
+            "const clearProviderKey = ref(false);"
+          ]
+        ],
+        [
+          123,
+          123,
+          [
+            "const savedProviderKey = computed(() => Boolean(",
+            "  access.value?.enabled && !isCreatingProvider.value && selectedProvider.value?.api_key_hint,",
+            "));"
+          ]
+        ],
+        [
+          159,
+          160,
+          [
+            "    selectedProvider.value.api_key_required",
+            "      ? !clearProviderKey.value && Boolean(providerDraft.api_key || savedProviderKey.value)",
+            "      : true,"
+          ]
+        ],
+        [
+          296,
+          296,
+          [
+            "  clearProviderKey.value = false;"
+          ]
+        ],
+        [
+          330,
+          331,
+          [
+            "      api_key: access.value?.enabled && !clearProviderKey.value",
+            "        ? emptyToUndefined(providerDraft.api_key)",
+            "        : clearProviderKey.value",
+            "          ? \"\"",
+            "          : providerDraft.api_key.trim(),"
+          ]
+        ],
+        [
+          1005,
+          1006,
+          [
+            "                    :disabled=\"savedProviderKey && clearProviderKey\"",
+            "                    :placeholder=\"savedProviderKey ? '已保存，留空沿用' : '输入可用于该 Provider 的密钥'\""
+          ]
+        ],
+        [
+          1011,
+          1011,
+          [
+            "              </label>",
+            "",
+            "              <label v-if=\"savedProviderKey\" class=\"field-group field-group-wide\">",
+            "                <span><input v-model=\"clearProviderKey\" type=\"checkbox\" /> 清除已保存的 API Key</span>"
+          ]
+        ]
+      ]
+    },
+    "src/api/app.py": {
+      "base_sha256": "27d4519aba9a11642b0b2db9573687357d16ab94141bdef91b4b4b5530de32a2",
+      "sha256": "77f103457201aee08a0f2069734ac48242097220809f7546f268cf89c23d2f34",
+      "line_ending": "crlf",
+      "changes": [
+        [
+          2,
+          2,
+          [
+            "import os"
+          ]
+        ],
+        [
+          8,
+          8,
+          [
+            "from urllib.parse import urlencode"
+          ]
+        ],
+        [
+          10,
+          11,
+          [
+            "from fastapi.responses import FileResponse, JSONResponse, RedirectResponse"
+          ]
+        ],
+        [
+          18,
+          18,
+          [
+            "from src.services.paper_rank_accounts import DEFAULT_ACCOUNT_DB, AccountStore"
+          ]
+        ],
+        [
+          23,
+          23,
+          [
+            "from .paper_rank_account_middleware import AccountAccessMiddleware",
+            "from .routers.paper_rank_access import build_access_router"
+          ]
+        ],
+        [
+          108,
+          108,
+          [
+            "    account_store = (",
+            "        AccountStore(DEFAULT_ACCOUNT_DB)",
+            "        if os.getenv(\"PAPER_RANK_ACCOUNTS\") == \"1\"",
+            "        else None",
+            "    )"
+          ]
+        ],
+        [
+          109,
+          109,
+          [
+            "    if account_store is not None:",
+            "        app.add_middleware(AccountAccessMiddleware, store=account_store)",
+            "    app.include_router(build_access_router(account_store))"
+          ]
+        ],
+        [
+          115,
+          115,
+          [
+            "            account_mode=account_store is not None,"
+          ]
+        ],
+        [
+          184,
+          185,
+          [
+            "                \"auth_required\": account_store is not None,"
+          ]
+        ],
+        [
+          188,
+          188,
+          [
+            "    @app.get(\"/course-evaluation/walk\", include_in_schema=False)",
+            "    @app.get(\"/course-evaluation/walk/\", include_in_schema=False)",
+            "    @app.get(\"/course-evaluation/walk/index.html\", include_in_schema=False)",
+            "    async def legacy_walk_bookmark(request: Request) -> RedirectResponse:",
+            "        old = request.query_params",
+            "        session = old.get(\"session\")",
+            "        if session:",
+            "            target = {\"session\": session}",
+            "            turn = old.get(\"turn\") or old.get(\"turn_id\")",
+            "            run = old.get(\"run\") or old.get(\"run_id\")",
+            "            if turn:",
+            "                target[\"turn\"] = turn",
+            "            elif run:",
+            "                target[\"run\"] = run",
+            "            target[\"walk\"] = \"1\"",
+            "        else:",
+            "            target = {\"walk\": \"fewrel\"}",
+            "        if old.get(\"paper\"):",
+            "            target[\"paper\"] = old[\"paper\"]",
+            "        return RedirectResponse(\"/sessions?\" + urlencode(target), status_code=307)",
+            "",
+            "    import mimetypes",
+            "    mimetypes.add_type(\"text/javascript\",\".js\")",
+            "    mimetypes.add_type(\"text/javascript\",\".mjs\")",
+            "    from src.services.paper_rank import project_root",
+            "    course_root=project_root()",
+            "    if course_root:",
+            "        result_dir = course_root / \"results\"",
+            "        if result_dir.is_dir():",
+            "            app.mount(\"/course-evaluation/results\", StaticFiles(directory=result_dir), name=\"course-evaluation-results\")",
+            "        if (result_dir / \"catalog.json\").is_file() and (course_root / \"web/index.html\").is_file():",
+            "            app.mount(\"/course-evaluation\", StaticFiles(directory=course_root / \"web\", html=True), name=\"course-evaluation\")"
+          ]
+        ],
+        [
+          203,
+          204,
+          [
+            "    dist_dir = Path(\"front/dist\").resolve()"
+          ]
+        ],
+        [
+          225,
+          227,
+          [
+            "        candidate = (dist_dir / full_path).resolve()",
+            "        if full_path and candidate.is_relative_to(dist_dir) and candidate.is_file():"
+          ]
+        ]
+      ]
+    },
+    "src/api/routers/sessions.py": {
+      "base_sha256": "c027a1d744cceaa36f6e24dc71a8ccb49629e06faa7b80a5c4c92485f83d5a86",
+      "sha256": "3087c67f53d4734ac09b17ddc71405998f7316a75ca7cbe2acc06b534615981d",
+      "line_ending": "crlf",
+      "changes": [
+        [
+          3,
+          3,
+          [
+            "import re"
+          ]
+        ],
+        [
+          6,
+          7,
+          [
+            "from fastapi import APIRouter, Depends, HTTPException, Request"
+          ]
+        ],
+        [
+          11,
+          11,
+          [
+            "from src.services.paper_rank import session_walk"
+          ]
+        ],
+        [
+          14,
+          14,
+          [
+            "    SessionError,"
+          ]
+        ],
+        [
+          28,
+          28,
+          [
+            "    *,",
+            "    account_mode: bool = False,"
+          ]
+        ],
+        [
+          36,
+          37,
+          [
+            "    def owner_id(request: Request) -> str | None:",
+            "        if not account_mode:",
+            "            return None",
+            "        account = getattr(request.state, \"paper_rank_account\", None)",
+            "        if account is None:",
+            "            raise SessionError(\"请先登录\", 401)",
+            "        return account.id",
+            "",
+            "    async def check_session_access(request: Request) -> None:",
+            "        user_id = owner_id(request)",
+            "        session_key = request.path_params.get(\"session_key\")",
+            "        if user_id is not None and session_key is not None:",
+            "            if not await asyncio.to_thread(repo.is_owned_by, session_key, user_id):",
+            "                raise SessionError(\"会话不存在\", 404)",
+            "",
+            "    router = APIRouter(",
+            "        prefix=\"/api/sessions\", tags=[\"sessions\"], dependencies=[Depends(check_session_access)]",
+            "    )"
+          ]
+        ],
+        [
+          43,
+          44,
+          [
+            "    async def get_sessions(request: Request) -> JsonObject:"
+          ]
+        ],
+        [
+          46,
+          47,
+          [
+            "        return list_sessions(repo, user_id=owner_id(request))"
+          ]
+        ],
+        [
+          52,
+          53,
+          [
+            "        return create_session(repo, await _json_body(request), user_id=owner_id(request))"
+          ]
+        ],
+        [
+          59,
+          59,
+          [
+            "",
+            "    @router.get(\"/{session_key}/paper-rank-walk\")",
+            "    async def get_paper_rank_walk(",
+            "        session_key: str, turn_id: str | None = None, run_id: str | None = None",
+            "    ) -> JsonObject:",
+            "        \"\"\"读取本会话指定检索回合的引文转移概率和最终排序。\"\"\"",
+            "        return await asyncio.to_thread(session_walk, repo, session_key, turn_id, run_id)"
+          ]
+        ],
+        [
+          109,
+          110,
+          [
+            "        from src.services.paper_rank import delete_legacy_selections",
+            "",
+            "        result = delete_session(repo, session_key)",
+            "        delete_legacy_selections(repo, session_key)",
+            "        return result"
+          ]
+        ],
+        [
+          115,
+          116,
+          [
+            "        body = await _json_body(request)",
+            "        if account_mode:",
+            "            # 运行编号由服务端生成，避免用户之间争用同一个 broker 记录。",
+            "            body = {",
+            "                name: body[name]",
+            "                for name in (\"content\", \"turn_id\", \"constraints\", \"resume_from_last_checkpoint\")",
+            "                if name in body",
+            "            }",
+            "            turn_id = body.get(\"turn_id\")",
+            "            if turn_id is not None and (",
+            "                not isinstance(turn_id, str) or not re.fullmatch(r\"[A-Za-z0-9_-]{1,128}\", turn_id)",
+            "            ):",
+            "                raise SessionError(\"无效的回合编号\", 400)",
+            "        return await resolved_run_service.start_run(session_key, body)"
+          ]
+        ],
+        [
+          126,
+          126,
+          [
+            "",
+            "        if account_mode:",
+            "            run = resolved_run_service.broker.get_run(run_id)",
+            "            if run is None or run.session_key != session_key:",
+            "                raise SessionError(\"运行不存在\", 404)"
+          ]
+        ]
+      ]
+    },
+    "src/graph/search_node.py": {
+      "base_sha256": "c9ce69df54e8d64119cb99d0e33fb27100b026c20c093e2bd6c525fc6a1a25e5",
+      "sha256": "c42992a27089bafcf2e5abbd59847b3098a122de8abb28849246cce17de0d1fc",
+      "line_ending": "crlf",
+      "changes": [
+        [
+          18,
+          18,
+          [
+            "from src.services.paper_rank import rank_search_candidates, restore_legacy_search"
+          ]
+        ],
+        [
+          73,
+          73,
+          [
+            "        # 中文注释：State 里的 request 是纯 dict，统一在节点入口取一次。",
+            "        request = state.get(\"request\") or {}",
+            "        request_topic = str(request.get(\"topic\") or \"\")",
+            "        request_constraints = dict(request.get(\"constraints\") or {})",
+            "        context = runtime.context if runtime is not None else None",
+            "        if context and context.thread_id and context.thread_id != f\"{context.session_key}:{context.turn_id}\":",
+            "            restored = await asyncio.to_thread(restore_legacy_search, context, request_constraints)",
+            "            if restored is not None:",
+            "                return restored"
+          ]
+        ],
+        [
+          78,
+          82,
+          []
+        ],
+        [
+          187,
+          189,
+          [
+            "        # 引文重排使用通过语义筛选的完整候选池，随后才按本次检索的篇数取结果。",
+            "        search_results, rank_summary = await asyncio.to_thread(",
+            "            rank_search_candidates, request_topic, semantic_kept, max_results",
+            "        )"
+          ]
+        ],
+        [
+          220,
+          220,
+          [
+            "            \"paper_rank\": rank_summary,"
+          ]
+        ],
+        [
+          234,
+          234,
+          [
+            "            ordering = \"文本与引文关系\" if rank_summary[\"method\"] == \"graph\" else \"来源与文本融合\"",
+            "            rank_message = (",
+            "                f\"语义筛选保留 {len(semantic_kept)} 篇，按{ordering}排序后选出 {len(search_results)} 篇进入阅读\"",
+            "                if semantic_kept else \"语义筛选后没有可进入阅读的候选论文\"",
+            "            )"
+          ]
+        ],
+        [
+          235,
+          236,
+          [
+            "                rank_message,"
+          ]
+        ],
+        [
+          594,
+          594,
+          [
+            "    for key in (\"openalex_id\", \"referenced_works\"):",
+            "        if duplicate_metadata.get(key) and not target_metadata.get(key):",
+            "            target_metadata[key] = duplicate_metadata[key]"
+          ]
+        ]
+      ]
+    },
+    "src/paper_retrieval/connectors/openalex.py": {
+      "base_sha256": "ca03a5ee022e1392ccbcbb569000f88fead876f7a912f057e54bededa2503f0b",
+      "sha256": "02443d935d6e4ed95bdc5fe24dd4c2c3189be1cc92d6a237aed1b40cfb2df2f6",
+      "line_ending": "lf",
+      "changes": [
+        [
+          167,
+          167,
+          [
+            "                \"openalex_id\": openalex_id,",
+            "                \"referenced_works\": [str(ref).rsplit(\"/\",1)[-1] for ref in item.get(\"referenced_works\") or []],"
+          ]
+        ]
+      ]
+    },
+    "src/paper_retrieval/service.py": {
+      "base_sha256": "5e8121f9f15bc94d972d80430aee91422da93bd5a36568a7bbcb8647c2b3ba44",
+      "sha256": "89adb02f9b234ef0c5d408015bf7803f5e47556e2ef4f0b57db9824322262ad6",
+      "line_ending": "lf",
+      "changes": [
+        [
+          334,
+          335,
+          [
+            "        seen: dict[str, PaperDocument] = {}"
+          ]
+        ],
+        [
+          339,
+          339,
+          [
+            "                for field in (\"openalex_id\",\"referenced_works\"):",
+            "                    if paper.metadata.get(field) and not seen[key].metadata.get(field):",
+            "                        seen[key].metadata[field]=paper.metadata[field]"
+          ]
+        ],
+        [
+          340,
+          341,
+          [
+            "            seen[key]=paper"
+          ]
+        ]
+      ]
+    },
+    "src/repositories/sessions/base.py": {
+      "base_sha256": "a8566875f59d616f84d9f7eaa2fff1482c4af0bbb83151e3f345a0e4301ae2ad",
+      "sha256": "873f08e02f135c12cf0c20b486579c239d7c0547e993be49b4685256154469d9",
+      "line_ending": "lf",
+      "changes": [
+        [
+          16,
+          17,
+          [
+            "    def create(",
+            "        self,",
+            "        title: str = \"New chat\",",
+            "        workspace_scope: JsonObject | None = None,",
+            "        *,",
+            "        user_id: str | None = None,",
+            "    ) -> SessionRecord:"
+          ]
+        ],
+        [
+          24,
+          26,
+          [
+            "    def list(self, *, user_id: str | None = None) -> list[JsonObject]:",
+            "        \"\"\"返回指定所有者的会话摘要。内部任务可省略所有者以读取全部摘要。\"\"\"",
+            "",
+            "    def is_owned_by(self, key: str, user_id: str) -> bool:",
+            "        \"\"\"检查会话归属。\"\"\"",
+            "",
+            "        return self.get(key).user_id == user_id"
+          ]
+        ]
+      ]
+    },
+    "src/repositories/sessions/sqlite.py": {
+      "base_sha256": "11c398328b77d495471a2b4f31157a31dbcc1c80e92f58b727234a656a54b386",
+      "sha256": "62b348026788415fe9db44b4b60c3a4a42ba15ab1237c1fcb74c8ff4d879268a",
+      "line_ending": "lf",
+      "changes": [
+        [
+          108,
+          110,
+          [
+            "    def is_owned_by(self, session_id: str, user_id: str) -> bool:",
+            "        \"\"\"核对所有者，不加载消息和产物。\"\"\""
+          ]
+        ],
+        [
+          112,
+          113,
+          [
+            "            return connection.execute(",
+            "                \"SELECT 1 FROM session WHERE id = ? AND user_id = ?\", (session_id, user_id)",
+            "            ).fetchone() is not None",
+            "",
+            "    def list_sessions(self, *, user_id: str | None = None) -> list[JsonObject]:",
+            "        \"\"\"按更新时间倒序返回会话摘要原始数据。\"\"\"",
+            "",
+            "        with self._connection() as connection:",
+            "            if user_id is None:",
+            "                rows = connection.execute(\"SELECT * FROM session ORDER BY updated_at DESC\").fetchall()",
+            "            else:",
+            "                rows = connection.execute(",
+            "                    \"SELECT * FROM session WHERE user_id = ? ORDER BY updated_at DESC\", (user_id,)",
+            "                ).fetchall()"
+          ]
+        ],
+        [
+          710,
+          711,
+          [
+            "    def create(",
+            "        self,",
+            "        title: str = \"New chat\",",
+            "        workspace_scope: JsonObject | None = None,",
+            "        *,",
+            "        user_id: str | None = None,",
+            "    ) -> SessionRecord:"
+          ]
+        ],
+        [
+          721,
+          722,
+          [
+            "            user_id=self.default_user_id if user_id is None else user_id,"
+          ]
+        ],
+        [
+          738,
+          739,
+          [
+            "    def is_owned_by(self, key: str, user_id: str) -> bool:",
+            "        return self.backend.is_owned_by(key, user_id)",
+            "",
+            "    def list(self, *, user_id: str | None = None) -> list[JsonObject]:"
+          ]
+        ],
+        [
+          741,
+          742,
+          [
+            "        rows = self.backend.list_sessions(user_id=user_id)",
+            "        return [self._hydrate_record(item).summary() for item in rows]"
+          ]
+        ]
+      ]
+    },
+    "src/services/sessions.py": {
+      "base_sha256": "4697bfa1a02e2d405c28f9bbcd7741b7babac4e3360af035df5004f5c213fe7d",
+      "sha256": "80c66e45e701ad3651c78db9f1e608c5b224587bcf1d7878fd913e85e9fe34d2",
+      "line_ending": "lf",
+      "changes": [
+        [
+          5,
+          6,
+          [
+            "from typing import TYPE_CHECKING, Any, Callable"
+          ]
+        ],
+        [
+          7,
+          8,
+          [
+            "if TYPE_CHECKING:",
+            "    from src.repositories.sessions.base import SessionRepository"
+          ]
+        ],
+        [
+          65,
+          66,
+          [
+            "def list_sessions(repo: SessionRepository, *, user_id: str | None = None) -> JsonObject:"
+          ]
+        ],
+        [
+          68,
+          69,
+          [
+            "    summaries = repo.list() if user_id is None else repo.list(user_id=user_id)",
+            "    return {\"sessions\": summaries}"
+          ]
+        ],
+        [
+          77,
+          78,
+          [
+            "def create_session(",
+            "    repo: SessionRepository, body: JsonObject | None = None, *, user_id: str | None = None",
+            ") -> JsonObject:"
+          ]
+        ],
+        [
+          81,
+          82,
+          [
+            "    title = str(body.get(\"title\") or \"New chat\")",
+            "    if user_id is None:",
+            "        record = repo.create(title=title, workspace_scope=body.get(\"workspace_scope\"))",
+            "    else:",
+            "        record = repo.create(title=title, user_id=user_id)"
+          ]
+        ]
+      ]
+    },
+    "src/services/settings.py": {
+      "base_sha256": "6c782d75644ff2f11afc46817fea0f56ea10c7f3714dd9b60ee43309230a61d1",
+      "sha256": "d2c40f9935b4806d8416b4b4796018966db8fc68e4ab96de18d4c9791821fd09",
+      "line_ending": "lf",
+      "changes": [
+        [
+          4,
+          4,
+          [
+            "import os"
+          ]
+        ],
+        [
+          661,
+          662,
+          [
+            "            \"api_key\": None if os.getenv(\"PAPER_RANK_ACCOUNTS\") == \"1\" else provider_config.api_key,"
+          ]
+        ]
+      ]
+    }
+  }
+}

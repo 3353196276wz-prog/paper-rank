@@ -1,0 +1,69 @@
+{
+  "topic": "citation graph for research papers",
+  "provenance": "Handwritten, fictional examples for offline use. All titles, abstracts, identifiers and reference links are synthetic. The W-prefixed placeholders only illustrate the input format.",
+  "search_results": [
+    {
+      "id": "demo-reading-order",
+      "openalex_id": "W000000000000000001",
+      "url": "urn:example:demo-reading-order",
+      "title": "Choosing a reading order with a citation graph",
+      "abstract": "A student supplies a research question. Candidate papers receive a starting weight from their titles, then exchange weight over citation links.",
+      "year": 2025,
+      "referenced_works": ["W000000000000000006", "W000000000000000091"]
+    },
+    {
+      "id": "demo-graph-index",
+      "openalex_id": "W000000000000000002",
+      "url": "urn:example:demo-graph-index",
+      "title": "A citation graph index for research papers",
+      "abstract": "An index maps each paper to its outgoing references so that a reader can find related work without searching again.",
+      "year": 2024,
+      "referenced_works": ["W000000000000000006", "W000000000000000092"]
+    },
+    {
+      "id": "demo-shared-references",
+      "openalex_id": "W000000000000000003",
+      "url": "urn:example:demo-shared-references",
+      "title": "Shared references in a research paper collection",
+      "abstract": "Two papers can be related even when neither cites the other. This example groups papers that refer to the same earlier works.",
+      "year": 2023,
+      "referenced_works": ["W000000000000000091", "W000000000000000092"]
+    },
+    {
+      "id": "demo-browsing",
+      "openalex_id": "W000000000000000004",
+      "url": "urn:example:demo-browsing",
+      "title": "Browsing research papers by citation links",
+      "abstract": "A reader explores a directed graph by opening one reference at a time and periodically returning to the topic.",
+      "year": 2024,
+      "referenced_works": ["W000000000000000006", "W000000000000000003"]
+    },
+    {
+      "id": "demo-similarity",
+      "openalex_id": "W000000000000000005",
+      "url": "urn:example:demo-similarity",
+      "title": "Comparing text similarity and citation overlap",
+      "abstract": "A small collection of research papers illustrates how vocabulary and shared bibliographies lead to different neighbors.",
+      "year": 2022,
+      "referenced_works": ["W000000000000000091", "W000000000000000092"]
+    },
+    {
+      "id": "demo-restarts",
+      "openalex_id": "W000000000000000006",
+      "url": "urn:example:demo-restarts",
+      "title": "Restart rules for guided reading",
+      "abstract": "A walker occasionally returns to a distribution of starting points. Iteration gives the long-run frequency at each document.",
+      "year": 2019,
+      "referenced_works": []
+    },
+    {
+      "id": "demo-abstract-search",
+      "openalex_id": "W000000000000000007",
+      "url": "urn:example:demo-abstract-search",
+      "title": "Searching research papers by abstract",
+      "abstract": "This recent item matches a reading question by words in its abstract. Its bibliography is unavailable in this collection.",
+      "year": 2025,
+      "referenced_works": []
+    }
+  ]
+}

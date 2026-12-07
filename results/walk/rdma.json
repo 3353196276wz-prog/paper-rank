@@ -1,0 +1,336 @@
+{
+  "status": "ready",
+  "selected_count": 5,
+  "walk_probability": 0.75,
+  "restart_probability": 0.25,
+  "graph_share": 0.35,
+  "steps": 65,
+  "residual": 8.738515466788499e-11,
+  "topic": "RDMA 技术相关论文",
+  "nodes": [
+    {
+      "title": "LW-RDMA: design and implementation of a lightweight RDMA API for InfiniBand-based clusters",
+      "prior": 0.082774287137046,
+      "stationary": 0.04337399889919288,
+      "source_rank": 1,
+      "text_rank": 1,
+      "fusion_rank": 1,
+      "final_rank": 1,
+      "id": "rdma-1"
+    },
+    {
+      "title": "Evaluation of TCP Congestion Control for Public High-Performance Wide-Area Networks",
+      "prior": 0.052623975558901546,
+      "stationary": 0.0275751363969331,
+      "source_rank": 2,
+      "text_rank": 21,
+      "fusion_rank": 6,
+      "final_rank": 6,
+      "id": "rdma-2"
+    },
+    {
+      "title": "Long-distance RDMA-acceleration Frameworks",
+      "prior": 0.0700397814236543,
+      "stationary": 0.03670107599162474,
+      "source_rank": 3,
+      "text_rank": 3,
+      "fusion_rank": 2,
+      "final_rank": 2,
+      "id": "rdma-3"
+    },
+    {
+      "title": "RFP: A Remote Fetching Paradigm for RDMA-Accelerated Systems",
+      "prior": 0.05072881311684676,
+      "stationary": 0.026582065039648203,
+      "source_rank": 4,
+      "text_rank": 15,
+      "fusion_rank": 8,
+      "final_rank": 8,
+      "id": "rdma-4"
+    },
+    {
+      "title": "rFaaS: Enabling High Performance Serverless with RDMA and Leases",
+      "prior": 0.04721200081150031,
+      "stationary": 0.0376164973290402,
+      "source_rank": 5,
+      "text_rank": 17,
+      "fusion_rank": 12,
+      "final_rank": 21,
+      "id": "rdma-5"
+    },
+    {
+      "title": "A Primer on RecoNIC: RDMA-enabled Compute Offloading on SmartNIC",
+      "prior": 0.05121659016604721,
+      "stationary": 0.02683766181887559,
+      "source_rank": 6,
+      "text_rank": 10,
+      "fusion_rank": 7,
+      "final_rank": 7,
+      "id": "rdma-6"
+    },
+    {
+      "title": "ByteDance Jakiro: Enabling RDMA and TCP over Virtual Private Cloud",
+      "prior": 0.05713048837694155,
+      "stationary": 0.034507332232141745,
+      "source_rank": 7,
+      "text_rank": 5,
+      "fusion_rank": 3,
+      "final_rank": 16,
+      "id": "rdma-7"
+    },
+    {
+      "title": "CoRD: Converged RDMA Dataplane for High-Performance Clouds",
+      "prior": 0.04925312114733584,
+      "stationary": 0.025808797590601604,
+      "source_rank": 8,
+      "text_rank": 9,
+      "fusion_rank": 9,
+      "final_rank": 9,
+      "id": "rdma-8"
+    },
+    {
+      "title": "High Performance Design for HDFS with Byte-Addressability of NVM and RDMA",
+      "prior": 0.039659549553865955,
+      "stationary": 0.07432502746592846,
+      "source_rank": 9,
+      "text_rank": 19,
+      "fusion_rank": 14,
+      "final_rank": 14,
+      "id": "rdma-9"
+    },
+    {
+      "title": "Collie: Finding Performance Anomalies in RDMA Subsystems",
+      "prior": 0.04805507225456281,
+      "stationary": 0.02518101602758697,
+      "source_rank": 10,
+      "text_rank": 8,
+      "fusion_rank": 11,
+      "final_rank": 11,
+      "id": "rdma-10"
+    },
+    {
+      "title": "Using RDMA efficiently for key-value services",
+      "prior": 0.054197449911161065,
+      "stationary": 0.12525340941969698,
+      "source_rank": 11,
+      "text_rank": 4,
+      "fusion_rank": 5,
+      "final_rank": 5,
+      "id": "rdma-11"
+    },
+    {
+      "title": "RDMA Performance Isolation With Justitia",
+      "prior": 0.04914723298762106,
+      "stationary": 0.025753311846395767,
+      "source_rank": 12,
+      "text_rank": 6,
+      "fusion_rank": 10,
+      "final_rank": 10,
+      "id": "rdma-12"
+    },
+    {
+      "title": "Towards a Lightweight RDMA Para-Virtualization for HPC",
+      "prior": 0.0395877025438046,
+      "stationary": 0.020744086430048762,
+      "source_rank": 13,
+      "text_rank": 13,
+      "fusion_rank": 15,
+      "final_rank": 15,
+      "id": "rdma-13"
+    },
+    {
+      "title": "Swift: Rethinking RDMA Control Plane for Elastic Computing",
+      "prior": 0.04574902389559773,
+      "stationary": 0.02397263909747057,
+      "source_rank": 14,
+      "text_rank": 7,
+      "fusion_rank": 13,
+      "final_rank": 13,
+      "id": "rdma-14"
+    },
+    {
+      "title": "Revisiting network support for RDMA",
+      "prior": 0.03717945063905649,
+      "stationary": 0.12864113458132376,
+      "source_rank": 15,
+      "text_rank": 14,
+      "fusion_rank": 17,
+      "final_rank": 12,
+      "id": "rdma-15"
+    },
+    {
+      "title": "RDMAvisor: Toward Deploying Scalable and Simple RDMA as a Service in Datacenters",
+      "prior": 0.055448160293726324,
+      "stationary": 0.029055018493369583,
+      "source_rank": 16,
+      "text_rank": 2,
+      "fusion_rank": 4,
+      "final_rank": 4,
+      "id": "rdma-16"
+    },
+    {
+      "title": "Congestion Control for Large-Scale RDMA Deployments",
+      "prior": 0.03755500064551161,
+      "stationary": 0.16292781983628074,
+      "source_rank": 17,
+      "text_rank": 12,
+      "fusion_rank": 16,
+      "final_rank": 3,
+      "id": "rdma-17"
+    },
+    {
+      "title": "rFaaS: Enabling High Performance Serverless with RDMA and Leases",
+      "prior": 0.03251846994669664,
+      "stationary": 0.01703978528182577,
+      "source_rank": 18,
+      "text_rank": 18,
+      "fusion_rank": 20,
+      "final_rank": 20,
+      "id": "rdma-18"
+    },
+    {
+      "title": "High Performance Pipelined Process Migration with RDMA",
+      "prior": 0.03320851705431885,
+      "stationary": 0.01740137223740828,
+      "source_rank": 19,
+      "text_rank": 16,
+      "fusion_rank": 19,
+      "final_rank": 19,
+      "id": "rdma-19"
+    },
+    {
+      "title": "Securing High-Performance Data Transfers: Implementing AES Encryption in RDMA Systems",
+      "prior": 0.03685426593958952,
+      "stationary": 0.01931175665273587,
+      "source_rank": 20,
+      "text_rank": 11,
+      "fusion_rank": 18,
+      "final_rank": 18,
+      "id": "rdma-20"
+    },
+    {
+      "title": "Experiences and Benefits of Running RDMA Hadoop and Spark on SDSC Comet",
+      "prior": 0.0298610465962139,
+      "stationary": 0.07139105733187084,
+      "source_rank": 21,
+      "text_rank": 20,
+      "fusion_rank": 21,
+      "final_rank": 17,
+      "id": "rdma-21"
+    }
+  ],
+  "edges": [
+    {
+      "i": 4,
+      "j": 6,
+      "probability": 0.04407893125005933,
+      "weight": 0.04961389383568338,
+      "direct": false,
+      "shared": 2
+    },
+    {
+      "i": 4,
+      "j": 10,
+      "probability": 0.8884392625187748,
+      "weight": 1.0,
+      "direct": true,
+      "shared": 0
+    },
+    {
+      "i": 4,
+      "j": 14,
+      "probability": 0.06748180623116577,
+      "weight": 0.075955452531275,
+      "direct": false,
+      "shared": 3
+    },
+    {
+      "i": 6,
+      "j": 4,
+      "probability": 0.37797159307958533,
+      "weight": 0.04961389383568338,
+      "direct": false,
+      "shared": 2
+    },
+    {
+      "i": 6,
+      "j": 14,
+      "probability": 0.6220284069204147,
+      "weight": 0.08164965809277261,
+      "direct": false,
+      "shared": 2
+    },
+    {
+      "i": 8,
+      "j": 20,
+      "probability": 1.0,
+      "weight": 0.13801311186847084,
+      "direct": false,
+      "shared": 2
+    },
+    {
+      "i": 10,
+      "j": 16,
+      "probability": 1.0,
+      "weight": 0.07151985398521515,
+      "direct": false,
+      "shared": 2
+    },
+    {
+      "i": 14,
+      "j": 4,
+      "probability": 0.03208056292937393,
+      "weight": 0.075955452531275,
+      "direct": false,
+      "shared": 3
+    },
+    {
+      "i": 14,
+      "j": 6,
+      "probability": 0.03448556893961656,
+      "weight": 0.08164965809277261,
+      "direct": false,
+      "shared": 2
+    },
+    {
+      "i": 14,
+      "j": 10,
+      "probability": 0.42236023695816455,
+      "weight": 1.0,
+      "direct": true,
+      "shared": 1
+    },
+    {
+      "i": 14,
+      "j": 16,
+      "probability": 0.5110736311728449,
+      "weight": 1.2100420126042015,
+      "direct": true,
+      "shared": 6
+    },
+    {
+      "i": 16,
+      "j": 10,
+      "probability": 0.25401115162199117,
+      "weight": 0.07151985398521515,
+      "direct": false,
+      "shared": 2
+    },
+    {
+      "i": 16,
+      "j": 14,
+      "probability": 0.7459888483780088,
+      "weight": 0.21004201260420147,
+      "direct": false,
+      "shared": 6
+    },
+    {
+      "i": 20,
+      "j": 8,
+      "probability": 1.0,
+      "weight": 0.13801311186847084,
+      "direct": false,
+      "shared": 2
+    }
+  ]
+}

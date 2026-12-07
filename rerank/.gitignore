@@ -1,0 +1,9 @@
+# Download caches and regenerable data. The LLM judgement cache is the part that must be kept:
+# re-creating it needs a model, everything else here is rebuilt from code plus the network.
+__pycache__/
+cache/sources/
+cache/openalex/
+cache/llm/tasks/
+data/
+output/dev/
+output/rankings/

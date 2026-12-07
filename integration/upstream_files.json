@@ -1,0 +1,253 @@
+{
+  "upstream_revision": "b0a04dda21d2c45218518512eaba8395852520ef",
+  "upstream_archive_sha256": "df13188932eaa9ec2aa4da2451b145021b17c89b8b4ba7b8b0eb46d8ecd41d0a",
+  "files": [
+    {
+      "path": "front/src/App.vue",
+      "base_sha256": "ce2dbd60b1166359addf26c55cfe6025cdbedfca5dfbb072c373236c4125f40e",
+      "previous_sha256": "f0deec841263b1eb5373a02ca6f543311c627abf47028236fa0dd8b145edbd3d",
+      "sha256": "91353676b504f2d64b2d47da258d26f43ac26313c5021163c91b820ba98fe80f"
+    },
+    {
+      "path": "front/src/api/sessions.ts",
+      "base_sha256": "fe82231ed1d9c545a3b40389ac226fe650d47da15423b674c45d6096599f107c",
+      "sha256": "51600d0713a9d9f4b79db77228bdf2440a1c8af841e487c4eb7232beb8c4cb69"
+    },
+    {
+      "path": "front/src/api/settings.ts",
+      "base_sha256": "492d36ea1f153d9d8ee7f1ffc03cf2499315b47d3b1c14f2f675cd35b45a2b1d",
+      "sha256": "c4c4f40e02b75acb6f5d5744b098dcd3d714e00cbb0755c589c720667d68e212"
+    },
+    {
+      "path": "front/src/components/AppSidebar.vue",
+      "base_sha256": "c7f658ba5962a23db876453d1073cf6be482c0c8b0230b697394f08615c45e28",
+      "sha256": "37dfe1da9fe7513f1dd00e1ebb821bfa90899d0269f9a62100c0f50030a2d98c"
+    },
+    {
+      "path": "front/src/components/session/CitationWalk.vue",
+      "base_sha256": null,
+      "previous_sha256": "87944a5a4e1847e1c94237c92ba5368279eac52f8100808afb6aa29421e66abc",
+      "previous_sha256s": [
+        "c1f89c711cb68b0199c438103e98c213983e5d6d6caa4677fc01762f26cb03d1",
+        "c39a7e4c4ef34da0216877969ce091d85797d16b756d949cfb6f01f9f852d443",
+        "e0501d507f5b84deece480a72bd0384fdd67f4c875b8c9b21de54fa8fd0ccc90",
+        "f1c1dc3ee6d9ca90a55f4ba81b14b5f75cb1c6ab414f54d144d4b594a1c90a9c"
+      ],
+      "sha256": "01139104962be11a1194eb6e1cf1f3fba155d221410137e9704d97047ef20917"
+    },
+    {
+      "path": "front/src/components/session/CitationWalkGraph.vue",
+      "base_sha256": null,
+      "previous_sha256": "3d875b1068674ce9ed33ea0a2aaddf2027b082d5e831859d390dde7a784cfbff",
+      "previous_sha256s": [
+        "838193ccb66de7ceccf678f72f2deed7bf5a2fca7691b849802eb3893a273c9f"
+      ],
+      "sha256": "b0b43f71683753d7d654c9294806dcc1eb8c112ae012672e710cebf65b40cf22"
+    },
+    {
+      "path": "front/src/components/session/PaperReadingOrder.vue",
+      "base_sha256": null,
+      "previous_sha256": "4578e6b8a5f7e6736b7f6d2e163690ec6a05a677aa3193868e35b2b8350643f7",
+      "previous_sha256s": [
+        "996fbad95d3cb288ae633f7a4377942d73ede2f77655a68f799dcf36e7ae16b0"
+      ],
+      "sha256": "2e12623d9053176f280492f590c8f32638240f22d08472a28a040a182379c2fd"
+    },
+    {
+      "path": "front/src/components/session/RuntimeEventTree.vue",
+      "base_sha256": "e61a02bead1c6cdf1a01d3cd36d1d0fad78f72536428db1eb9ef5d68e3a9ddaf",
+      "previous_sha256": "aa025f95abbb332393c83a70f447633daec8e13bbe5de936c75f813db2bb395a",
+      "previous_sha256s": [
+        "f7e7f06eb06f1865200083ec486f7ce72e0b4c8f573d51119c25734d6b335e4b"
+      ],
+      "sha256": "a17b2a19271dbf6bccca5987bedd046cd95d22e857abe74e6a6bb07d9d483804"
+    },
+    {
+      "path": "front/src/components/session/SessionTimeline.vue",
+      "base_sha256": "b621c2ffbb04b7df6c75a51272a520f2ce942fe8c9b54b3a5592bb8d05cf30f4",
+      "previous_sha256": "330dfaa359e7484894ce59c1de3fba095fbd3fff4c7a404ea428e175a054666e",
+      "previous_sha256s": [
+        "6e08027ad5c0fc8183da601ead984a4995627bbe6521b2cfde99159f936b43ba"
+      ],
+      "sha256": "5d26e9106f3d492a2d92d926c535840995339ae5799ac1fb9988d593df2b840e"
+    },
+    {
+      "path": "front/src/components/session/citationWalkModel.ts",
+      "base_sha256": null,
+      "sha256": "dc855e99a1dcd2b29525d1582bac55ff59411c03ac59f6eb682f1dfbce876b27"
+    },
+    {
+      "path": "front/src/components/session/readingOrderExplanation.ts",
+      "base_sha256": null,
+      "previous_sha256": "6e2a6a7912781cfcd1d2c09483d6bb93f099a6e09d59a0482dee74a499d397cb",
+      "sha256": "f8b2acb6aca57aa0c932bfa83704280b1cef00123962d61b42dd2d21573c23bd"
+    },
+    {
+      "path": "front/src/router/index.ts",
+      "base_sha256": "302b730bcab3cf77d71a10763b99486226112cedf1abb4ae6b541ec8be18e101",
+      "sha256": "6c42b863568a8a24b962e93d1bdb7c6127d76229c4bef2bde71ac50abc35b5ef"
+    },
+    {
+      "path": "front/src/stores/access.ts",
+      "base_sha256": null,
+      "sha256": "051fa2a15ab0d582a1aea34dd6c0a332418cda36b9cd5a78cf6fc4dfb1602c03"
+    },
+    {
+      "path": "front/src/views/AccountView.vue",
+      "base_sha256": null,
+      "sha256": "c99584eaf6b97e2de5f9a504fd080363d0a68facaa12ed3bd72acea9fd14e99a"
+    },
+    {
+      "path": "front/src/views/LoginView.vue",
+      "base_sha256": null,
+      "sha256": "a577771273052c20747c0844b171a35581e8cb0c4511865c202369fb2ebae284"
+    },
+    {
+      "path": "front/src/views/SessionWorkspaceView.vue",
+      "base_sha256": "cbf288eee049bdb19038d6056b65031fca53f39eaf8508e45244a8392d61866d",
+      "previous_sha256": "21e044ee5dd688934888662d88e68e322625c69f9e5445d0c668c603912c2367",
+      "previous_sha256s": [
+        "3b533dd40587ab3855fe1ff99605dcb5e7b6d3597b0837fca3be9650b1d6451c",
+        "535008e3536d1140dda97342324450780505039c66578cd7024245df5c354096",
+        "80db153eef61dbf481bfc0dbf92026fbd6259dc51e69fee770ee40ab4b92cb5c",
+        "8be947a3e672375adf6c6955a0364caffa4360d49791a798e5cb29ae077207f9",
+        "afa934766ee5f59a619ea7f910fd71864ef0c41ca738e09347ece8db10aab981",
+        "b017723ebc9f5db8746bffccf35d81457d028032637164f6c20689ac69204466",
+        "c15b84985d08c63c2af42c046f4128246ef8f447c09cddd414d9db67adae60ee",
+        "ecf2cc4d4db857c5404b3dffccc89485b82935b12031fa6ea76c735df44a2633"
+      ],
+      "sha256": "0fd5e2e56c5684e06a6e01fd3fca90e2cd1ac46b10a974042c188bb96c112454"
+    },
+    {
+      "path": "front/src/views/SystemSettingsView.vue",
+      "base_sha256": "b9e97c618704440ebe3b932a22555afba4033c3770fdd20493b31ddb45c22fd6",
+      "previous_sha256": "bbe4b1ea12e925857a2dcd3302988def612f71819191db39a155cf6d8365b08f",
+      "sha256": "38a20881efa8569a098993478686ee56b25def1db3088dcd5da1fe5a23d6ac82"
+    },
+    {
+      "path": "src/api/app.py",
+      "base_sha256": "27d4519aba9a11642b0b2db9573687357d16ab94141bdef91b4b4b5530de32a2",
+      "previous_sha256": "02e99d013ba4623c2a3e3e319424765a9e8f51a4d150116238e02f75524e684f",
+      "previous_sha256s": [
+        "19a35bf4b5b9d4d0b32145841533bdde7d3bb6f982519b2f913b3e0ff2b299d5",
+        "5a235f92f90fa1b2b44aa04c08e0afa5d50cdba45156fd55b33b8880943216fa",
+        "60149cff7bb260fcb237da8c17b7446767a41ecd284bcd1cce71d435a5d136e3"
+      ],
+      "sha256": "77f103457201aee08a0f2069734ac48242097220809f7546f268cf89c23d2f34"
+    },
+    {
+      "path": "src/api/paper_rank_account_middleware.py",
+      "base_sha256": null,
+      "sha256": "dba178997ca20dfbbc45f36968ae2f422a44ad0a3f594671418217fbcb60772f"
+    },
+    {
+      "path": "src/api/routers/paper_rank_access.py",
+      "base_sha256": null,
+      "sha256": "d05150c4c05f8602af95bd7295fe4f25a84dea77dbfbcb4d1f7f642a40e49aad"
+    },
+    {
+      "path": "src/api/routers/sessions.py",
+      "base_sha256": "c027a1d744cceaa36f6e24dc71a8ccb49629e06faa7b80a5c4c92485f83d5a86",
+      "previous_sha256": "7c84c22a0ef8809a43c62a77177f971787e8b064f9f52fd56ec6a2f58c87a07b",
+      "previous_sha256s": [
+        "b226e1f42a1024eff716d1b1085b881bfdd765274c9ced5c8e1a691778555415",
+        "c42af6d7678c5ee170ea1e190ab5d388a80da6b0d02cdc85eca1b9076ce84b98"
+      ],
+      "sha256": "3087c67f53d4734ac09b17ddc71405998f7316a75ca7cbe2acc06b534615981d"
+    },
+    {
+      "path": "src/graph/search_node.py",
+      "base_sha256": "c9ce69df54e8d64119cb99d0e33fb27100b026c20c093e2bd6c525fc6a1a25e5",
+      "previous_sha256": "70f893a0b40adf8711ade451dfea2726ad27be840099b0295b0d65468afd495f",
+      "sha256": "c42992a27089bafcf2e5abbd59847b3098a122de8abb28849246cce17de0d1fc"
+    },
+    {
+      "path": "src/paper_retrieval/connectors/openalex.py",
+      "base_sha256": "ca03a5ee022e1392ccbcbb569000f88fead876f7a912f057e54bededa2503f0b",
+      "sha256": "02443d935d6e4ed95bdc5fe24dd4c2c3189be1cc92d6a237aed1b40cfb2df2f6"
+    },
+    {
+      "path": "src/paper_retrieval/service.py",
+      "base_sha256": "5e8121f9f15bc94d972d80430aee91422da93bd5a36568a7bbcb8647c2b3ba44",
+      "sha256": "89adb02f9b234ef0c5d408015bf7803f5e47556e2ef4f0b57db9824322262ad6"
+    },
+    {
+      "path": "src/repositories/sessions/base.py",
+      "base_sha256": "a8566875f59d616f84d9f7eaa2fff1482c4af0bbb83151e3f345a0e4301ae2ad",
+      "sha256": "873f08e02f135c12cf0c20b486579c239d7c0547e993be49b4685256154469d9"
+    },
+    {
+      "path": "src/repositories/sessions/sqlite.py",
+      "base_sha256": "11c398328b77d495471a2b4f31157a31dbcc1c80e92f58b727234a656a54b386",
+      "sha256": "62b348026788415fe9db44b4b60c3a4a42ba15ab1237c1fcb74c8ff4d879268a"
+    },
+    {
+      "path": "src/services/paper_rank.py",
+      "base_sha256": null,
+      "previous_sha256": "13ef1fd43b38e4eedd64dadae4531055e0c4dc0888a6679c77a2d5ab669eef87",
+      "previous_sha256s": [
+        "5eefcbbeb7bb0b6b7c45df2b4dd0b579ed8e640586c4e0c2987adf76610dc6a9",
+        "e0a9f24dc76aa9a2d76cfe15c89de9b8b41f82dc19aebf7cf526eea7835ad777"
+      ],
+      "sha256": "1856433bd32bd0e451268c7faca86be30a672a59c8fbb473cf425169fd21e384"
+    },
+    {
+      "path": "src/services/paper_rank_accounts.py",
+      "base_sha256": null,
+      "sha256": "a47241177037d0d93edeceb1eef9b5964ccb07d2e8e06c30dd2f076431d7c57b"
+    },
+    {
+      "path": "src/services/sessions.py",
+      "base_sha256": "4697bfa1a02e2d405c28f9bbcd7741b7babac4e3360af035df5004f5c213fe7d",
+      "previous_sha256": "cd31179a598cb376ea51674488ee94867badb8c98d48349de9459e2101f3550c",
+      "sha256": "80c66e45e701ad3651c78db9f1e608c5b224587bcf1d7878fd913e85e9fe34d2"
+    },
+    {
+      "path": "src/services/settings.py",
+      "base_sha256": "6c782d75644ff2f11afc46817fea0f56ea10c7f3714dd9b60ee43309230a61d1",
+      "sha256": "d2c40f9935b4806d8416b4b4796018966db8fc68e4ab96de18d4c9791821fd09"
+    }
+  ],
+  "retired": [
+    {
+      "path": "front/src/api/ranking.ts",
+      "base_sha256": null,
+      "previous_sha256": "d5d85553347248354bbce6b71b9f8b66c53b8165dead37c87dbf71ae2de3d19f"
+    },
+    {
+      "path": "front/src/components/session/PaperRankingPanel.vue",
+      "base_sha256": null,
+      "previous_sha256": "b42ddf92a3bdd2470099e890c439ce3edd6faeb209e71eb0bb22e7b2c3c5c277"
+    },
+    {
+      "path": "front/src/main.ts",
+      "base_sha256": "2adc74fa9efbdcef02b6bddbd6e9dcdf3f1c2f61d5cb81d08fc0f591e8e4d722",
+      "previous_sha256": "c1914844f68d57d518482487b7bb6ea554c67b9b0e80bcfaac68e09579766c33"
+    },
+    {
+      "path": "front/src/ranking.css",
+      "base_sha256": null,
+      "previous_sha256": "70924a471bbdc8c3439386e753cdb921a7029bcae8ad617e631a03baef2cb0ef"
+    },
+    {
+      "path": "front/src/styles.css",
+      "base_sha256": "ffa87c0b34f1032cb8250427c68b166ff1baf3c305288997935a1d54eb124515",
+      "previous_sha256": "ecbab85bec0a21a57eb9e3b6f2e97ab32bd4db509b34371e67d07fe9e22c261d"
+    },
+    {
+      "path": "front/src/types/ranking.ts",
+      "base_sha256": null,
+      "previous_sha256": "2e758a29ff7a7b8031657593af0b00ed6d1dfecdea4e10dd49bb3c60254227ae"
+    },
+    {
+      "path": "front/src/types/sessions.ts",
+      "base_sha256": "2dd6e24ec9099c7117933fb112dbb6200a5d477d433d9ed1b6694f3d2352bbde",
+      "previous_sha256": "9f47a7cfb1e03b3ce45900fbe0a0de4862ab9b09be23a94f6b9ea7900a8a2233"
+    },
+    {
+      "path": "src/api/routers/paper_rank.py",
+      "base_sha256": null,
+      "previous_sha256": "c564ba18c15d8c02594406a009b62d34fd30cc234cc0f13c37525b47c7d59663"
+    }
+  ]
+}

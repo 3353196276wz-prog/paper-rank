@@ -1,0 +1,19 @@
+[Unit]
+Description=Paper-Agent classroom workspace
+StartLimitIntervalSec=60
+StartLimitBurst=3
+
+[Service]
+Type=simple
+WorkingDirectory=%h/apps/paper-rank
+ExecStart=/usr/bin/python3 workbench.py serve --installed-only --port 8786
+Restart=on-failure
+RestartSec=5
+UMask=0077
+Environment=WEB_CONCURRENCY=1
+CPUQuota=100%
+MemoryHigh=768M
+MemoryMax=1G
+
+[Install]
+WantedBy=default.target
